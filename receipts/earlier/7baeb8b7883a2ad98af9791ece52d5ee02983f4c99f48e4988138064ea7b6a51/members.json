@@ -1,0 +1,997 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "d39edec8ff711d11e8dfbd81f170e8672828352d36d0582f276d4291d55e795c",
+        "event.json": "027d06a36bcec45a5ebfdaeb6fb38d52e2659eefc3cd7b6e7c473f68cf1677fe"
+      },
+      "id": "027d06a36bcec45a5ebfdaeb6fb38d52e2659eefc3cd7b6e7c473f68cf1677fe",
+      "index": 60,
+      "salt": "ef4796f46302a660662b3101f55952bbdeb83862260a5aae1f87bad79311210c",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "eae25e9d20890e539cbf3e6247462b6bfe3e969d24b31847391e94c9a99936e6",
+      "5aaf59e5a54292ddf749c50f0ca811459f63551990c352d481f6fca895e13059",
+      "35cb26fa1708ef2e02920c7fcb3cf7ed8ad13f5720614c3094ecaf88c6c2eb05",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/switch-applications.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "75c45221c3c853cbc292d8518e85503e6d4113b5920c34ebcd25369641e851d7",
+        "event.json": "02d4ddd5b738ea62ae6d2b9ee1092dcd530f85027daea85d3cdc38723b0324c9"
+      },
+      "id": "02d4ddd5b738ea62ae6d2b9ee1092dcd530f85027daea85d3cdc38723b0324c9",
+      "index": 96,
+      "salt": "a5f4628227fee15dd69fcd1b56687dfffe57ff9878123f92979091ad6774cc0a",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "36d172269825a1ace3a70402ea32d624ed335078288515bb48ba39a7785db6d0",
+      "2a1fcc04abd6167cd77ab3893fef343ceea88dd6073d3e85aca7608b226462de",
+      "ee7f78d4c9a4dd74ac8ad24eb3bd77363d65a064c07545cf6df41c4fec69b0b1",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Compiler.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "50c91842a419137b15d47b222cf9de71f55d5d4f6bed91ae9983c9bfb9252767",
+        "event.json": "038ddc8bb37be9b2dc12762f147a9dda3822d371c34e8c94e3e75c5f3fa0b1c0"
+      },
+      "id": "038ddc8bb37be9b2dc12762f147a9dda3822d371c34e8c94e3e75c5f3fa0b1c0",
+      "index": 63,
+      "salt": "47c8e74f7a3d87bfefb16e821bbdb938c30cc3d6c9e684cf2179ca76728a1131",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "5eb613f637d57c454d8bfcb54eddc7f817b1dd03be84f02dec8e33965a88458a",
+      "6e5813f14806a4c5be46d964de5ce42a6fdd7ab1350fd0c50e8aceb3c21abcd7",
+      "35cb26fa1708ef2e02920c7fcb3cf7ed8ad13f5720614c3094ecaf88c6c2eb05",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/switch.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "42e134403999c7a0fcfa4330cfaa7bc85a7e3a007b88d98e4cb37d94954180ce",
+        "event.json": "07f53118ec8bff36b01c5d45964a978d479a4b5d2ba0677f85bfa14432da0026"
+      },
+      "id": "07f53118ec8bff36b01c5d45964a978d479a4b5d2ba0677f85bfa14432da0026",
+      "index": 65,
+      "salt": "ca5643a45919b889c04f7321070b34a597f507ef025f07912b1f5bd247367abd",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "f265e0efbe10b1d5ff3f9bf3a72eee25772204d317a91daf13f85903e2dff7f9",
+      "796b309505c2e459db3166198f291b63a59ccb5b387acf2ccf60bd7b7dfceedb",
+      "9e7225f3b0c9db020dac09e161de6f4e783c2398a7dda2b67e003b02812e9059",
+      "2509948b3d354e3f524d8b751973cb7b1595f830a059c7ff2f95d12c7b5146eb",
+      "7859d6559316fc536df950344310fe5b964ca3e7efe9106481286dcb1eed1873",
+      "edc137c65119c9aec7551c5ce8e2280e162e1d8324cb6e74be867d0a9b775331",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-power-lifting/Arithmetic.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "de6fdd3cc59efeb84e408fa26f6f18c71a4738969d25d65b5b365b7f51a940b9",
+        "event.json": "0812b0f457cfcc7355127a073b1201f84bafa1e9ed1626972c8c363f87885ad3"
+      },
+      "id": "0812b0f457cfcc7355127a073b1201f84bafa1e9ed1626972c8c363f87885ad3",
+      "index": 59,
+      "salt": "eedadc3bebb4e574be50ce822de328dff2d25777016be664a2e0bf7ad039000c",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "c8d7175781cb6835424870386c1d38ec191c23217bb690c2658878c09d9503ef",
+      "989440b983228154ddc4c926229c740bf3788ff1f3146d1b92e5d8f5042b3809",
+      "1d816323f29e03d019dccb4d48501b1d461908abad170283a6c9d7aad16ddfed",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/slim.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "a4d49e44fa1a0b37e9012f5452bb8a7c07e6adc3c866e7fccfca063f0bf35ebf",
+        "event.json": "08c60348f34c02e332870f347b1845486c6a61348f99b96f701a959ed1dc23e1"
+      },
+      "id": "08c60348f34c02e332870f347b1845486c6a61348f99b96f701a959ed1dc23e1",
+      "index": 106,
+      "salt": "74d2468e6e6cd70528f28cec68b925484c64d806e982ecec016f6ef57af7a85d",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "270b2ef19ce9e3b62daef8dacd6d1a023a9e2fd3744d050d094a6508cb1b17f1",
+      "c16fdc0cdb7e19c57b999f92340f1268f236fe33a16859d0671219a61de2d882",
+      "8c143c77c15e1053ed3973fec6f00e10d9051c81c33b2e67eb51b9146b9cc1ef",
+      "6a97f6701dcbb1aea9fa01a77155218fb2e4560b13b47116786183ec463b07c9",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Main.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "0996a504a7f352836ab5003f0ef1f3724121a2c7ae5be7a5ed7fe5fa39dbb576",
+        "event.json": "0931fb4636c2b67593b18e6272b1b94380d5b7c836f7a1994d41d2ded8f8e70b"
+      },
+      "id": "0931fb4636c2b67593b18e6272b1b94380d5b7c836f7a1994d41d2ded8f8e70b",
+      "index": 39,
+      "salt": "867b081222407ed295eb44f2822c3c9f2871ac9734dbca34bfc1193d43a7bf78",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "64877df493d54b0fa2141d4a22ca6c403f2dc9af872100af341ef950516fb883",
+      "a04e58dcbe2d3660b4ff3694573519b95fd340c4bc6b9ca94a6b43889c3a557c",
+      "0b1f4a5905fadaaee0aca15e5bc15efa1d09224fd84a52ba547649fe808812c9",
+      "5125ebcef0dbdff87642b87beaa6df13b4043be1ae65c2c5260a982ed5db284a",
+      "e9d04dd2ef4ef4e1677572f78d56ee8c2d98ea461a0db3e0544fb3a1262c27b3",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting/TwoColors.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "d8a525b5b354856e421a6f70493726649a3b4564604773a76bc4664908bb9e0e",
+        "event.json": "0d71bb142d7fb6782cd49277035b798d33bb774cb74f3fa0bf0a1684c72e4334"
+      },
+      "id": "0d71bb142d7fb6782cd49277035b798d33bb774cb74f3fa0bf0a1684c72e4334",
+      "index": 34,
+      "salt": "7285540449181b531d4e82c9237060f57e54ccb12f5c68f00a509d8070797a16",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "4e81436a2d1a14bb4851edc1e0bcaeed64e543814d90521e617147d875a2047f",
+      "3b168d145c9e57fd7edfa15b42cdce730be53c36725971bb033292dc4189bb9c",
+      "2d7d44ce9a1247d133750f2f880ac5b5a0cd9de1ba2259b0546188e4d871516a",
+      "5125ebcef0dbdff87642b87beaa6df13b4043be1ae65c2c5260a982ed5db284a",
+      "e9d04dd2ef4ef4e1677572f78d56ee8c2d98ea461a0db3e0544fb3a1262c27b3",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/packing.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "7c7b58249ab1117d06603e3dc1bb40ccca7d1cb19316c59de8880837d26680ff",
+        "event.json": "12021ccbbf6c4c21f60c51a231c7a6f1d55ce26002a1a1578c0c645405ecad8d"
+      },
+      "id": "12021ccbbf6c4c21f60c51a231c7a6f1d55ce26002a1a1578c0c645405ecad8d",
+      "index": 146,
+      "salt": "67f3287b4941f2c3f8472583c0abd0b3aeef11199bdd127b13ca9602db654dcb",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "888f7afb9b9ea2c38451fe90278fc730db07d33cf6e499b99da56aa1d4edd08f",
+      "efa681a04f664633a9ed42f1cd010cd5b6231ac1e1c0cb104e9277235533645e",
+      "d6eb3474378672a42b76637ad3ebb69ae8a7fe6bab1e9f4da18bf1856c49901a",
+      "4e4eb65ad896d3ad117886efa10604ec343bdfb8aee2fd7a4ace85524d0c5c35",
+      "f18155c1d4e404154619ca1efe7e15b12e80aa6ed489eb2e984f54a45fbf1aba",
+      "88684dd6e26218b82e6c86bfe0c83c8e63c93818e28ba548cfe1c985cd9f36c8"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/tristochastic.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "665361e317a4220753c85a1d0d6805ae9df5771a1e4b61dadea2c2b84ecf8a6a",
+        "event.json": "197122fdd08399db3d0043129b6afc33556bb51bd831d696ab16abef2718fbf6"
+      },
+      "id": "197122fdd08399db3d0043129b6afc33556bb51bd831d696ab16abef2718fbf6",
+      "index": 72,
+      "salt": "dec17357bc903d2b58e6cce9ff6a89fd21be1c7a6d0fba04ce1c34291520d08f",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "6cf0857db63fb582b529518ca4a199795c1d5f86e2fdfd77fef26f3ecba91a56",
+      "18637dfb3a570babbbcfe41e822b7c49cad420daec8584b6fa9b6b29527061e3",
+      "e28cecfcabfe9f5070a759672e4026e9d781e33e803332ff8e930d36b2d59e6e",
+      "e270954c3c5490951e907c9fb6f7162a6cf9ded7b35e249ca7985f27a40aa69b",
+      "7859d6559316fc536df950344310fe5b964ca3e7efe9106481286dcb1eed1873",
+      "edc137c65119c9aec7551c5ce8e2280e162e1d8324cb6e74be867d0a9b775331",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/2026-12-11-signature-lifting.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "517868c52f138cd26f136a74ba8b1ff1e32ee3ca1ea8e08eee976266f6744dbd",
+        "event.json": "1e21db63b25e3c98e65cbe144cb23f68fea6e1a919ddd792a962fe0c77e4d9ad"
+      },
+      "id": "1e21db63b25e3c98e65cbe144cb23f68fea6e1a919ddd792a962fe0c77e4d9ad",
+      "index": 115,
+      "salt": "37888713409b007d3b5394707061369c823b39479c004185aff304a9c634b9e5",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "e22f473e28a1842a3370a8a7b7c51ab72e6e9ebfcd1c8d836f06700061307694",
+      "c7fbf5177cd50614e58b6b1690dab661193e60a27bb8d54cc283a8464fb3c821",
+      "38c5d250e9a223f4f3ba2660e8ef0928f830b5aa3472eee709053dffc4dd92cb",
+      "80f11e85b2825428380b71fa78968ca89daa15f93b3440193ff06e7437674c35",
+      "4281cbd74f02a6a7654b847c27e6bc736705edd4b4a40705d414d986f9f8c7ea",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Routing.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "6f94dc36a2f5871fc7863dc471d7bc07d07b3ee3b9a3f57b8f37bbfa0e4570ae",
+        "event.json": "232f75635912a1781dee154fc38193d0201b20454906648d9ca52e6ef30741e1"
+      },
+      "id": "232f75635912a1781dee154fc38193d0201b20454906648d9ca52e6ef30741e1",
+      "index": 61,
+      "salt": "d7d459edc46e65b674e7b687b6d782f9b90bb2c4f53df1c1dce5ddc04b4c4b12",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "f47f2ca9d3255eac142a7e6cb72436cd6f04b4f636b202bed3448d6ffb86dda9",
+      "5aaf59e5a54292ddf749c50f0ca811459f63551990c352d481f6fca895e13059",
+      "35cb26fa1708ef2e02920c7fcb3cf7ed8ad13f5720614c3094ecaf88c6c2eb05",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/switch-contractible.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b00db6723894e57e6eb97cf824114e2718cc12eb11bfd4566fb86a5bfe4171fa",
+        "event.json": "278fd076560f59cceceba589ae3ad6e7a6d3b30a06ad123bf4df00c4c2c6fd2c"
+      },
+      "id": "278fd076560f59cceceba589ae3ad6e7a6d3b30a06ad123bf4df00c4c2c6fd2c",
+      "index": 4,
+      "salt": "365681dbd4f0ac2608de48b4c86c006a26e61d5a7b86c265b8984f10e729986d",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "706f743e5415d92bf7ace72ac465ad0c0cda8a5bd879a6b74b0d70fdab70090e",
+      "e7051b2ceac5d76fc9fbc7cdce0faef355c5f1633f3e009f47dfd03bde8b4a77",
+      "bdf73de65cc25865a5e2ad9bae810a551d8d581363f60cd3837fd6fb851a80dd",
+      "28443800206e242beffb9ddfe248edf71523688698fae0896dfd01053083934e",
+      "7665f9672cbd111d747a6c27dce10431937bdf70135f4d0b663e197f44a9905b",
+      "ca1180c09e2e1154a354bf0afd65c10209c4692de07645aae6fb1f21f05e6e58",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting/Pivot.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "7d6723674371a1e85513f9246d96eeb889ddee4644bbcdb3684e9423d730fefa",
+        "event.json": "33cbfa26c98322c35001c789deb69b477fa994a96d445e2fae7b827909408ee1"
+      },
+      "id": "33cbfa26c98322c35001c789deb69b477fa994a96d445e2fae7b827909408ee1",
+      "index": 103,
+      "salt": "0532338b99ccc20db184b2018ebbc3508b98893d1888779467751e8c49e3c253",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "cadce3b6aff0a4836e7da63bb47c594c8f2ef888bcabc6ea975841647cd4abfd",
+      "0687e23f31365e5cadd7adb8108b45dd8100b4004a135df0c9beee58f524ba4b",
+      "d46e0bfa7a21e744f6e035ed650b7c92f800ed1ea673f9004fff0743263fd5e7",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Incidence.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "975c0011a906440c92d2e5e4150c3d9d0f1b8fd04ea4b034e4ef9425fb0c076d",
+        "event.json": "375825cd1496aa949a5e80526e4010a0b25f4dc00e97bbeeac30e9eb098e92ae"
+      },
+      "id": "375825cd1496aa949a5e80526e4010a0b25f4dc00e97bbeeac30e9eb098e92ae",
+      "index": 54,
+      "salt": "90f573afa9492c052e9ef94c3677425f95ce3907a458e1ac538049d3efbb3bf4",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "f785607044f46f0f83cb32e69080ab5392f470f7cbc74b9240b10691549a7d82",
+      "2496b7c7f18f9934ea8e9e9251c676cac12b9ecd6933efe4b0947f3ef233a8eb",
+      "8760e164d4650b91def370504395d73eb942f54a6f86bb7f01b6439b29a8f22b",
+      "c9071ae99bc5ac240cedd884b0dfbf5e28534fbb393d378aa30f73ee5ce90432",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/binary.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "13c359c5b4632dfa53c1f44453f4f070522cb4c69d2a49f7f3f8f0cfd3b20926",
+        "event.json": "39792181f0618eda535e70350627c73f0800d39b28e2f2872e05725cb3fbbc93"
+      },
+      "id": "39792181f0618eda535e70350627c73f0800d39b28e2f2872e05725cb3fbbc93",
+      "index": 58,
+      "salt": "7bdc25d12617f6cde5bc4e86a778c4aaf6c6b31e3f6c94be38e0aec42d8fda93",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "7b2f6d2047aa6c498892d60e4208be42a213aa2f6318c95d6f679a0815def9c2",
+      "989440b983228154ddc4c926229c740bf3788ff1f3146d1b92e5d8f5042b3809",
+      "1d816323f29e03d019dccb4d48501b1d461908abad170283a6c9d7aad16ddfed",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/power-lifting.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ae20a27a772f6864349072c4749e1316bec9cf0007df918ff0f267612a64c592",
+        "event.json": "3fd99ec1abd28e783457fe8bea914677f68a9b1b18278eed0405d662e706eecf"
+      },
+      "id": "3fd99ec1abd28e783457fe8bea914677f68a9b1b18278eed0405d662e706eecf",
+      "index": 3,
+      "salt": "76fcafef0cffc556d89fe85c519d4217e69277dbf9698e2efd888dce7354eca3",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "1050f09fde8f4d6bdf1e9f3a6960a01ae3d44a10cbf2aea45454a8c2f7ef6a9d",
+      "cf5c65ce7afe8332fea70f72821d5a1102eba2edfa3152077a2e94a21aae1c4e",
+      "ce84ad5a69d5f284c29b5b401368f7f90dc9ae17cb4ae37011da01309a205568",
+      "28443800206e242beffb9ddfe248edf71523688698fae0896dfd01053083934e",
+      "7665f9672cbd111d747a6c27dce10431937bdf70135f4d0b663e197f44a9905b",
+      "ca1180c09e2e1154a354bf0afd65c10209c4692de07645aae6fb1f21f05e6e58",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting/MultiLatin.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "7568c7d7f2f9a99b3ba72e92c924c311b11d8f4fc4e30b7a262251b0f2f01bd0",
+        "event.json": "4f1016445b72ef7da76b03382d4642d5f3ac631847e334fb191ea51fe9ee702c"
+      },
+      "id": "4f1016445b72ef7da76b03382d4642d5f3ac631847e334fb191ea51fe9ee702c",
+      "index": 99,
+      "salt": "e900ea8b7ee09c728475bedf4b1361d7fd7008b8dfc2c194eb479ccf50adbd0e",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "62ee1d52c26da687973f9e869900aec8eecf6490ca0d8f350fe70badff77e644",
+      "c0972f06a5a2524aa1edf5de0ad9c910fb077eae4bc9326fbaf427b0a116b55c",
+      "ee7f78d4c9a4dd74ac8ad24eb3bd77363d65a064c07545cf6df41c4fec69b0b1",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/DiskLip.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "c721ebe4d127eba0ffae2039158beae9a11aaa5e2daf8dd17395d08400c5b3fe",
+        "event.json": "505dba546a49efd6f9d18776879941b958fc169a38e9642bcb2b21486b5fa8c5"
+      },
+      "id": "505dba546a49efd6f9d18776879941b958fc169a38e9642bcb2b21486b5fa8c5",
+      "index": 95,
+      "salt": "17714b2e51a1b58a994014e230510bce0c0ed7e78ba63ca062ec0ebe0f5c56ac",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "cc09c6083d17394bddb86a3d37e7a4a1234d78f0cfd28e621458bb367dc930a0",
+      "5ae41d244f239f146f77c20d695710490a5d21883f680b44cd31855b7ad1ab0d",
+      "8ae65d3c78a48a16b6ccdcec776f603971e70c5fbc84a0d701a87c4686458bfb",
+      "792a46863762ba058682af2f647d12ddb0c44801b06bb0d51fdbe7952ddf028c",
+      "33e6cb8b0ed0c7dadefcaceaf4c4f3adb225efda4179a0c918797725af777a0c",
+      "edc137c65119c9aec7551c5ce8e2280e162e1d8324cb6e74be867d0a9b775331",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Code.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "910b7ffe4ad0802f5b8454b5ec4e3de50687fe4f4510d5c239de76838ee62a21",
+        "event.json": "5288cf257a6a9db3e89c13c548b610891af17dd6e58f162d45829161354ac576"
+      },
+      "id": "5288cf257a6a9db3e89c13c548b610891af17dd6e58f162d45829161354ac576",
+      "index": 109,
+      "salt": "c90fac3e390a00ccbdcac4c8b39c648731f70b892678607bfa7027abfc070ce5",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "599f15a68b20a7df3e9444f0db77108ac80bfc04e6c381369feb8a6c55c2072c",
+      "3d378e3171e0a499d363b5d87d78969f8c8a47049fbd22f96e8ef19300e1fe6b",
+      "0da009f9c559baa30eab7708ff5b8cd3ce495359e5287a26005978d3c83392b4",
+      "6a97f6701dcbb1aea9fa01a77155218fb2e4560b13b47116786183ec463b07c9",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Preparation.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ab9d93b5a736183bf23bc0f7909e96885462e06b4695b6ea512f1ccaef2857e2",
+        "event.json": "56db26dc9af3ee2bf4f88374e21702a57f91130bd61882cbf29f5d06ce753341"
+      },
+      "id": "56db26dc9af3ee2bf4f88374e21702a57f91130bd61882cbf29f5d06ce753341",
+      "index": 2,
+      "salt": "a9020ddd012bf6f756b58487299a0f950f08de27c71bba495ffd7e93db33c1f2",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "26a29c6f05edf9aa4f5241b01a635039b3fe9c5df6142aff8a42c342b0fe4f92",
+      "cf5c65ce7afe8332fea70f72821d5a1102eba2edfa3152077a2e94a21aae1c4e",
+      "ce84ad5a69d5f284c29b5b401368f7f90dc9ae17cb4ae37011da01309a205568",
+      "28443800206e242beffb9ddfe248edf71523688698fae0896dfd01053083934e",
+      "7665f9672cbd111d747a6c27dce10431937bdf70135f4d0b663e197f44a9905b",
+      "ca1180c09e2e1154a354bf0afd65c10209c4692de07645aae6fb1f21f05e6e58",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting/AllObstructions.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "d2d8f50fff2bdca219ef679fdf58768b7a0f84b118a8d45070b4dde16524b488",
+        "event.json": "5e57ad002fb80454a44cc8241d74fd93e1fa09dfb4913628f5ff0a4e53d141ef"
+      },
+      "id": "5e57ad002fb80454a44cc8241d74fd93e1fa09dfb4913628f5ff0a4e53d141ef",
+      "index": 92,
+      "salt": "88e6588d6168536839c6a93a9cd13e1b76a2a71d1073e6ddc36f187290e568a3",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "f0be5391b79aca2a0f7567ad5e42a77c4e9986c727bdfa9477358f2ad3a201b7",
+      "93c2c485cc95d95af8dd77a9626902e2f0c9b8c3e89159d88d8243a6bf29a52b",
+      "8ae65d3c78a48a16b6ccdcec776f603971e70c5fbc84a0d701a87c4686458bfb",
+      "792a46863762ba058682af2f647d12ddb0c44801b06bb0d51fdbe7952ddf028c",
+      "33e6cb8b0ed0c7dadefcaceaf4c4f3adb225efda4179a0c918797725af777a0c",
+      "edc137c65119c9aec7551c5ce8e2280e162e1d8324cb6e74be867d0a9b775331",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Assembly.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "c43b8c50b1dfde921db37fb547d3dc4989bb7625fbc9539e86571eaeb92a0e97",
+        "event.json": "69e051f5476e5b49b462ab4b35b52471350d1ee1fccda553e59f070c777fd3b6"
+      },
+      "id": "69e051f5476e5b49b462ab4b35b52471350d1ee1fccda553e59f070c777fd3b6",
+      "index": 102,
+      "salt": "230326168ca87322596b5418536d1c9a4a242dc1dcf575a30663d3f66fa80af6",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "53f65b60368937888b3cd2927545dbbd84628a4427c442e631518bbfb8c49b20",
+      "0687e23f31365e5cadd7adb8108b45dd8100b4004a135df0c9beee58f524ba4b",
+      "d46e0bfa7a21e744f6e035ed650b7c92f800ed1ea673f9004fff0743263fd5e7",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/HardFamily.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "3984447bc1bef7d4ba5fdc4f84400d500675fc8ca679e4d72e6e4ebe63286261",
+        "event.json": "759ab819ab9d7a98267120238785af8a0b2170ae1f8fd8ccb483947cf2f07bdd"
+      },
+      "id": "759ab819ab9d7a98267120238785af8a0b2170ae1f8fd8ccb483947cf2f07bdd",
+      "index": 62,
+      "salt": "a8d31a230c29050342e4cca10ad82a55e8ed037f5e8544462e635497e8f27cb2",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "fc2075d4cd8c16a6c63e9eed37be3da54fb17ecb344cedb8c92fb226574981ea",
+      "6e5813f14806a4c5be46d964de5ce42a6fdd7ab1350fd0c50e8aceb3c21abcd7",
+      "35cb26fa1708ef2e02920c7fcb3cf7ed8ad13f5720614c3094ecaf88c6c2eb05",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/switch-review.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "85814c488f0d5c092e3be440db020c8c598e2e82f45f1b540482392b99700020",
+        "event.json": "828d68691997bc15649fcc0eaabc76da2b5cf97cf1e2cc524657e05c1c536633"
+      },
+      "id": "828d68691997bc15649fcc0eaabc76da2b5cf97cf1e2cc524657e05c1c536633",
+      "index": 98,
+      "salt": "c464c3610f50a97d52844c5e4bc7f66bb60cb0ae0c3760f3d09afa5fe9da7943",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "e56744354d67e714873c77b22bcd0ddbc4087f9862c47129284f1a634554b270",
+      "c0972f06a5a2524aa1edf5de0ad9c910fb077eae4bc9326fbaf427b0a116b55c",
+      "ee7f78d4c9a4dd74ac8ad24eb3bd77363d65a064c07545cf6df41c4fec69b0b1",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/DiskGeometry.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ed79b08e789f96236e8b36d76d56a0e42e23f33d6a29c2f9c1a6771fa1bb248b",
+        "event.json": "89d3e410ab09574f9203b0e7d5f1be8af941fecba1965ebd3b8dd1556652c888"
+      },
+      "id": "89d3e410ab09574f9203b0e7d5f1be8af941fecba1965ebd3b8dd1556652c888",
+      "index": 116,
+      "salt": "4e7a622724e977271084c3bfac435b57600be607fb1a160f61fdff07a2f0d2a8",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "032d5fe0dd01406f5a4f9f1631c48c752319915c97ad1b35195a2dd6edbb7180",
+      "57d9afcf767c0c652a331098b30c979a90aba39bb29a3265835fb1d3ead3f197",
+      "a40fd82c0448c11694933108b73babf8502d299977a2a0e59c928908011974f4",
+      "80f11e85b2825428380b71fa78968ca89daa15f93b3440193ff06e7437674c35",
+      "4281cbd74f02a6a7654b847c27e6bc736705edd4b4a40705d414d986f9f8c7ea",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/SeedTransfer.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "f3eab4cd9584a661957c56983b07ad41a86c7b7f03584626eaa3fc664b6a0ada",
+        "event.json": "901724c9f987dd903d2f686b3ea228995cd66a0e79504d3081152b963c9ab3b5"
+      },
+      "id": "901724c9f987dd903d2f686b3ea228995cd66a0e79504d3081152b963c9ab3b5",
+      "index": 97,
+      "salt": "1979ffd2307abff369ab337309cf15110cf93ce10ea701300609b4feaafcf30f",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "7ca2cd8f700b4ed11b1a9e15bc1ce5c62f5a390962f9a2f04daf2c8a0680b3dc",
+      "2a1fcc04abd6167cd77ab3893fef343ceea88dd6073d3e85aca7608b226462de",
+      "ee7f78d4c9a4dd74ac8ad24eb3bd77363d65a064c07545cf6df41c4fec69b0b1",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Contractible.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "6e4ee2afead388f41f3a51ec8f1c37b5f55e5cf3e006bc90a2561e59e74554a3",
+        "event.json": "92d7311a128bbbb7b1dd52e66d07ca615d6ca54a4149b5aa83db1b4ef4f0255e"
+      },
+      "id": "92d7311a128bbbb7b1dd52e66d07ca615d6ca54a4149b5aa83db1b4ef4f0255e",
+      "index": 154,
+      "salt": "8a238ba1b7f358b34da365788466b2aad1314766907044a4a7a31cc1f54aff32",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "d5a9c4ab8ac4f704515ff8113fbb4a81f57819042d6ef2028c11648729f03eaf",
+      "fbf81a83a486fb567d6ab42e0c1fdecc02ef6c132b5eeea7aa1d645faef57e8f",
+      "c211ec6f2c947877571abf38335df27b676ecdf1d47472a0c7e496cb4fcdef91",
+      "9b9843602b9f265b3eb21abbec3002e81f1bf2cac88b58ad10bf5e85208a441c",
+      "f18155c1d4e404154619ca1efe7e15b12e80aa6ed489eb2e984f54a45fbf1aba",
+      "88684dd6e26218b82e6c86bfe0c83c8e63c93818e28ba548cfe1c985cd9f36c8"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-yu-proof-lean/Slim.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "21a5cf02b7f230a0288110a2c8815e6336d4d11cb4db952b46a17805c88cf3ea",
+        "event.json": "9e7501f172a777dee10338975b76b8425f2767b8a105a2549875015141392fc9"
+      },
+      "id": "9e7501f172a777dee10338975b76b8425f2767b8a105a2549875015141392fc9",
+      "index": 56,
+      "salt": "91d7f929ee07460f66b082800fe959da8bf74b990c6b7265a1926f7eb6ce063d",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "554839458e76e2ce9130a931a00c1d29fb03d6edc7a871133642c4784bd03c49",
+      "7886693f0ea694a9d9e6e164c620e6c1eecb8e0292a7009601685923e3400148",
+      "1d816323f29e03d019dccb4d48501b1d461908abad170283a6c9d7aad16ddfed",
+      "9d187fde43d4b7bbefbc4f4cc8336d0473653a57f4de87b6cb2321280e92258a",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/joint.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "c46507a469e0dd8c0bd1a58c76f584cb7019227265f3241b05bf83d2c140371f",
+        "event.json": "b7521583b2861b45b0741955489a49ddb4673bccf8b21281ec23b4dc2f629e39"
+      },
+      "id": "b7521583b2861b45b0741955489a49ddb4673bccf8b21281ec23b4dc2f629e39",
+      "index": 101,
+      "salt": "525b1ccf2f41cd326bebb701a297b31c9f3418b4a78ac8b5d2b476a2f4436cf3",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "09b9a23655d9461ebad57b9e5be5723fa1f3a5f25eb781f1e1357bc82a4c44d2",
+      "e01b9fdc1a79945a7a6647e2dd1745b0a8c13ccdc8f1089555c77922177f88e8",
+      "d46e0bfa7a21e744f6e035ed650b7c92f800ed1ea673f9004fff0743263fd5e7",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/HardBridge.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.pdf": "07eb24ca41ef388fac224248d84a87ba6172b3a7c9c01067d2a30bcab51f29c1",
+        "event.json": "b825d420e061a2c8d01fcce5970d91c9ae7fdf24afdf57cda112aabef568331f"
+      },
+      "id": "b825d420e061a2c8d01fcce5970d91c9ae7fdf24afdf57cda112aabef568331f",
+      "index": 55,
+      "salt": "6120caaad0c2f2fb010148fb1a90d57e532af7eefbc93282c53d5346c8a48d91",
+      "size": 158,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "4050741892912db10ffb53dd65a3c5ea003b3be6a085a21182b3daa9154b99d8",
+      "2496b7c7f18f9934ea8e9e9251c676cac12b9ecd6933efe4b0947f3ef233a8eb",
+      "8760e164d4650b91def370504395d73eb942f54a6f86bb7f01b6439b29a8f22b",
+      "c9071ae99bc5ac240cedd884b0dfbf5e28534fbb393d378aa30f73ee5ce90432",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.pdf": "papers/signature-lifting/extensions.pdf"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "7fe790261f653211d90a9fb694a7ca79687658cf4a4003b9d0221e25b4041635",
+        "event.json": "bee6c87abcfaf83a1b875576fac6c17693542314bbead490db73f742157fb66d"
+      },
+      "id": "bee6c87abcfaf83a1b875576fac6c17693542314bbead490db73f742157fb66d",
+      "index": 33,
+      "salt": "a75f265bead6b17c6c6486daf3ca62d960f2aa37d6ba97d23a9b2810b5ccbdba",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "c027bca356d929678766422575f75325e44d17b35484909ff81a90e0b04545c0",
+      "c618d68a9f5361f6f3702c8d8177b0b5ba09e5c8c46cfa0516bad3f59a23db68",
+      "2d7d44ce9a1247d133750f2f880ac5b5a0cd9de1ba2259b0546188e4d871516a",
+      "5125ebcef0dbdff87642b87beaa6df13b4043be1ae65c2c5260a982ed5db284a",
+      "e9d04dd2ef4ef4e1677572f78d56ee8c2d98ea461a0db3e0544fb3a1262c27b3",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-latin-study-paper/Amplification.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "814c2f81465bb02e9822e66b91d188879e4666341ac1eee39946af4bbef10bcc",
+        "event.json": "c8997647e9091d532ca8611a95df091dcc474e4a6c96118de6bbdae13c37113f"
+      },
+      "id": "c8997647e9091d532ca8611a95df091dcc474e4a6c96118de6bbdae13c37113f",
+      "index": 50,
+      "salt": "78639ffee97e72d01e4244a3cefe577be3c983a752a075099310aca2b789c651",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "55952a51004bf35cd7f09120186ecf4f0216f956f9212983dc93786a775c83a8",
+      "7cf94fc163ed0511204b2a06b1a802625d6c8e9def24bc6a9766bb1738bda7b1",
+      "3c3f04d45ebfceaf4688b6f3783d4128f9d59169021df57728617d1d08707bf3",
+      "c9071ae99bc5ac240cedd884b0dfbf5e28534fbb393d378aa30f73ee5ce90432",
+      "5310b77daea1afccad51a928d661c970ed71b0c027c4d91df9eaae41467c603c",
+      "32404b7fa0594bbe68644c5373611dd9be00142d63877121756da962c145d06b",
+      "ef6adfdfed7e6baae1f1b14fb4007cd9a80e4fc7c8cba208adc72875c3c9ba11",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-latin-study-yu/Clause.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "8d43c7666f9d9e83d67ea516adfdcfe3dfc1c8302fed44cb769b016db19ee120",
+        "event.json": "cc061a74785872dfb743e6909d8f9804718f13388f50b1b1b3d7ae058d4e56ca"
+      },
+      "id": "cc061a74785872dfb743e6909d8f9804718f13388f50b1b1b3d7ae058d4e56ca",
+      "index": 100,
+      "salt": "cf5842b641c94ac44ab15930ce2f4ecc14c9f3256ea295cb82bded98552f95e9",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "69752c7747440862b51008b3039452539be8ea1f2e22bd84304642b8b76fe7df",
+      "e01b9fdc1a79945a7a6647e2dd1745b0a8c13ccdc8f1089555c77922177f88e8",
+      "d46e0bfa7a21e744f6e035ed650b7c92f800ed1ea673f9004fff0743263fd5e7",
+      "bde277e984d01e5e07b70b7321f3bd9cced2eb7f2d908e89481c21d33e015691",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Gluing.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "5c880050e527ad9809b136b9e6e33ff36d2a45a5dd39039a40894a904fc765dc",
+        "event.json": "d344237411235a1efd8366d71ad08e485e0b80607fc8525f362ac387a25f76f7"
+      },
+      "id": "d344237411235a1efd8366d71ad08e485e0b80607fc8525f362ac387a25f76f7",
+      "index": 117,
+      "salt": "2e004087948addcda92df00e92949f1448b2d215219293d319217a137b891055",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "cc13f772d0795defe7a2f887dc7332e46b00b8fa91d198d1061dd9785f82633d",
+      "57d9afcf767c0c652a331098b30c979a90aba39bb29a3265835fb1d3ead3f197",
+      "a40fd82c0448c11694933108b73babf8502d299977a2a0e59c928908011974f4",
+      "80f11e85b2825428380b71fa78968ca89daa15f93b3440193ff06e7437674c35",
+      "4281cbd74f02a6a7654b847c27e6bc736705edd4b4a40705d414d986f9f8c7ea",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Tagged.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "35bc1e0c86fa58567479a62342df2330ea335224b5b53121fc075aeff30bb5b8",
+        "event.json": "d69973616d25c76e448ecf5686ed7a4dfc586b8f6ab4c0ceac1bedd553c925ff"
+      },
+      "id": "d69973616d25c76e448ecf5686ed7a4dfc586b8f6ab4c0ceac1bedd553c925ff",
+      "index": 104,
+      "salt": "53c6c714178b80668db20cdf0d4963354dae8b8f53d52896607768fedc5859e8",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "0e6c6b32cd535c2de0e02de900dd707dbb177d6d0d525d447ba0e6108322e87c",
+      "6790b2fcf6e8cad985bd6caa35462e244676919064a1fef0d266e78314abb60a",
+      "8c143c77c15e1053ed3973fec6f00e10d9051c81c33b2e67eb51b9146b9cc1ef",
+      "6a97f6701dcbb1aea9fa01a77155218fb2e4560b13b47116786183ec463b07c9",
+      "d2afb03f775fce0564af9942fdb35e897bacb2b4048cb4e4d87f10a5e7431860",
+      "028f633dec3048d08f143ba8c4ea4c44c4fd0652edad7a476f1f3736862a8100",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-review/Lipschitz.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "af8b7dbb02e409dd1ee900b89a89c933e6e4af25acad5ed1155c980f6a2070bf",
+        "event.json": "f928f3e7896043f5c0476ca3666cb2992181da5ea2266a8550efe833aa8237d8"
+      },
+      "id": "f928f3e7896043f5c0476ca3666cb2992181da5ea2266a8550efe833aa8237d8",
+      "index": 86,
+      "salt": "c90beec0a733b415364a77371de6aad0a8384e02af6597dd4cbdea2109a15464",
+      "size": 158,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "44453db4774c97df52c1d79966939382cd033238a16c7c873263d644e7307c1a",
+      "9a82f3b5d316ac784897b186807bfb77cde2e662e51bac78a3f4c11acd5adaef",
+      "082a14b689af90abbfd1b410f0cf18cfb81f02ea9a6509b11d02375b21a899b8",
+      "693eea68fb09ed6df07bbf42e24c0446dea0e6d26e84a8693746bc9797502f2f",
+      "33e6cb8b0ed0c7dadefcaceaf4c4f3adb225efda4179a0c918797725af777a0c",
+      "edc137c65119c9aec7551c5ce8e2280e162e1d8324cb6e74be867d0a9b775331",
+      "d417ccd8a0e2ac73dc46a1af7db124f0f44ce23f2674d7ee153f6d1dc9780c4b",
+      "b1596667ae309b8c31996f0d1dd6850607ec894f29377b6c9da9b608d459efb9"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/signature-lifting-switch-adversarial/Obstruction.lean"
+    }
+  }
+]

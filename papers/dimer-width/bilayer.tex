@@ -1,0 +1,611 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.04in,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Superpolynomial recurrence order for domino tilings of two-layer strips},pdfauthor={nickplayscrypto}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\T}{^{\top}}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\textsc{Bilayer domino tilings}\hfill Working paper\qquad}
+\title{\bfseries Superpolynomial recurrence order for\\domino tilings of two-layer strips}
+\author{nickplayscrypto\\[-2pt]\small Independent Researcher}
+\date{\small Working paper \enspace$\cdot$\enspace 12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For fixed width $w$, the number of domino tilings of a $2\times w\times n$
+box satisfies a linear recurrence in $n$. How small can its order be?
+We prove that at widths $w=3^k-1$, every homogeneous real constant-coefficient
+recurrence, even one valid only on a tail, has order at least
+$2\prod_{i=1}^{k-1}(2\cdot3^i+1)$. Thus no polynomial in the width
+bounds the order. The estimate persists when each domino crossing the
+two layers is given the same positive weight that is a ratio of odd
+integers. The proof recovers a family of independent sequences by marking
+the boundary before reducing the counts modulo two. We compute the rank of
+this family at every even width. For every positive weight the order is
+at least $\lfloor w/2\rfloor+1$. Outside a finite algebraic exceptional set
+at each width, a planar specialization gives a quadratic bound, improved
+to $3^{w/2}$ when $w+1$ is an odd prime other than seven.
+\end{abstract}
+
+\section{The order problem}
+Let $P_j$ be the path on $j$ vertices. Give the open box
+$P_2\square P_w\square P_n$ edge weight $a>0$ in the first direction
+and weight one in the other two. Write $Z_{w,n}(a)$ for the sum of the
+products of edge weights over its perfect matchings, with $Z_{w,0}(a)=1$.
+We take $w\ge1$. Choosing the edges between layers deletes the same
+vertices from two labelled planar rectangles. Each remaining rectangle
+is tiled independently. This also describes two dimer coverings with
+shared vacancies, each vacancy having activity $a$.
+
+Let $r_w(a)$ be the least $r$ for which there exist real $c_j$ and
+$N\ge0$ such that
+\begin{equation}\label{rec}
+ Z_{w,n+r}(a)=\sum_{j=0}^{r-1}c_j Z_{w,n+j}(a)
+ \qquad(n\ge N).
+\end{equation}
+A finite transfer matrix guarantees existence. The width, activity, delay
+and coefficients may vary between instances. Our main result concerns
+one fixed activity across infinitely many widths.
+
+\begin{theorem}\label{main}
+Let $a$ be a positive ratio of odd integers. For every $k\ge1$,
+\[
+ r_{3^k-1}(a)\ \ge\ 2\prod_{i=1}^{k-1}(2\cdot3^i+1)
+ \ \ge\ 2^k3^{k(k-1)/2}.
+\]
+In particular the unweighted order $r_w(1)$ admits no polynomial upper
+bound in $w$.
+\end{theorem}
+
+Indeed the logarithm of the last expression grows quadratically in $k$,
+whereas $\log w$ grows linearly. The conclusion applies to the degree
+of the reduced denominator of $\sum_{n\ge0} Z_{w,n}(a)x^n$. Multiplication
+by $1-\sum_{j<r}c_j x^{r-j}$ makes the series a polynomial, and conversely
+a denominator normalized at zero gives a recurrence on a tail.
+Cayley--Hamilton also bounds the order above by the dimension of any
+fixed real linear representation $u\T M^n v$ on a tail. The result
+places no comparable restriction on nonlinear algorithms.
+
+\paragraph{Earlier results.}
+Karavaev and Perepechko \cite[pp.~93--94, Table~1]{KP} reconstructed
+recurrences for precisely these unweighted boxes, reporting orders
+$2,3,10,21,76,213,750,2425,8524$ at widths one through nine.
+Their table is a starting point for the order question. A recurrence
+gives an upper bound, and proving minimality requires a lower bound.
+The box counts are also catalogued in \cite{OEIS}. Desai, Pujari and
+Damle \cite{DPD} study a bilayer dimer model with an interlayer fugacity.
+Here we set the in-plane interaction to zero and use free boundaries.
+The general classification by the number of edges within a layer for
+$H\square K_2$ appears in Hynds and Cole \cite{HC}.
+For one planar layer Stanley \cite{Stanley} gives a product formula
+and studies the denominator. Guo and Tao \cite{GT} exhibit collisions
+of planar roots and supply a proof of the prime case reported by Stanley.
+We use that arithmetic input only in Section~\ref{generic}.
+
+The finite-field equation used below also appears in Zaidenberg's study
+of binary harmonic functions \cite[Theorem~3.11 and Appendix~2]{Zai}.
+It relates a transverse root of unity to a longitudinal one. A large
+multiplicative order on its own would say little about linear rank. Our
+step is to retain enough boundary data to isolate \emph{every} signed
+product of the longitudinal roots. This yields an exact rank formula
+for a projection of the walk in characteristic two.
+
+\section{From a scalar recurrence to boundary counts}
+A mask is a subset of the $2w$ sites of a column. An incoming mask $A$
+and an outgoing mask $B$ specify the longitudinal dimers meeting it.
+Let $T_{A,B}$ be zero if $A\cap B\ne\varnothing$, and otherwise the
+weighted number of perfect matchings inside the remaining sites of the
+column. Let $e$ be the empty-mask vector and put $v_n=T^ne$.
+Gluing columns gives $Z_{w,n}(a)=e\T v_n$. The coordinate $v_n(B)$
+counts fillings of $n$ columns with the sites of $B$ occupied externally
+on the right. This follows from the same gluing since $T=T\T$.
+
+\begin{lemma}\label{lift}
+The order $r_w(a)$ equals the real rank of the matrix $V$ with columns
+$v_0,v_1,\ldots$. If the ring $\Z[a]$ admits a homomorphism to a field
+$K$, the rank over $K$ of any projection onto a subset of the rows of
+the resulting matrix is at most $r_w(a)$.
+\end{lemma}
+\begin{proof}
+Complement the column labels of $T$. An entry $T_{A,C^c}$ vanishes
+unless $A\subseteq C$, and $T_{A,A^c}=1$ by the empty internal
+filling. An order extending inclusion makes this matrix triangular, so
+$T$ is invertible. For a recurrence \eqref{rec} set
+$p(x)=x^r-\sum_{j<r}c_j x^j$. Symmetry gives, for every $h\ge0$,
+\[
+ \langle v_h,T^N p(T)e\rangle=e\T T^{N+h}p(T)e=0.
+\]
+The vector $T^N p(T)e$ itself lies in the span of the $v_j$. Positive definiteness over $\R$ makes it zero. Invertibility
+removes $T^N$. Thus all columns lie in the span of the first $r$.
+Conversely the first dependence of successive columns propagates by
+multiplication by $T$ and gives a scalar recurrence starting at zero.
+
+Every entry of $V$ belongs to $\Z[a]$. A finite minor with nonzero
+image was nonzero before applying the homomorphism. This proves the
+rank assertion without reducing any real recurrence coefficient.
+\end{proof}
+
+For an odd numerator and denominator the reduction $a\mapsto1$ to
+$\F_2$ exists. In fact the proof of Theorem~\ref{main} applies whenever
+this homomorphism exists. For example, evaluation at one followed by
+reduction modulo two works for every positive transcendental $a$. We will only need the projected boundary
+matrix for this lower bound. Reducing a scalar Gram matrix could lose rank, since a
+nonzero vector in characteristic two may have zero self-pairing.
+
+\section{Two reflections and a marked determinant}\label{fold}
+Take $w=2m$ and work in characteristic two with $a=1$. Retain masks
+that are identical in the two layers and invariant under reversal of
+the $2m$ rows. Index them by $S\subseteq[m]=\{1,\ldots,m\}$, the
+selected rows in the first half of one layer. Write $b_n(S)$ for the
+corresponding entry of $v_n$ modulo two and $\rho_w$ for the rank of
+the matrix $[b_n(S)]_{S\subseteq[m],\ n\ge0}$, where the row index runs over those
+subsets. Extension of the field preserves this rank.
+
+\begin{lemma}\label{folding}
+The coordinate $b_n(S)$ counts, modulo two, monomer--dimer coverings
+on an $m$ by $n$ rectangle. Remove the last-column sites in $S$ and
+allow monomers only in rows $1,\ldots,m-1$. At length zero take
+$b_0(S)$ to be one for $S=\varnothing$ and zero otherwise.
+\end{lemma}
+\begin{proof}
+Swapping the layers preserves the outgoing mask. Nonfixed fillings
+occur in pairs. A fixed filling has the same planar edges on both
+layers, and a unique interlayer dimer at each remaining unused site.
+This leaves a planar matching with monomers on $2m$ rows.
+
+Now reflect this planar rectangle across the gap between rows $m$ and
+$m+1$. Nonfixed configurations again cancel. Every dimer wholly on
+the first side forces its mirror. For each free site on row $m$, the
+two possible completions at the mirror are a pair of monomers or a
+single edge crossing the gap. These choices are independent at distinct
+columns. Any free seam site therefore forces even multiplicity.
+A site already occupied externally has no such choice. All remaining
+half-fillings extend uniquely, as asserted.
+\end{proof}
+
+Let $B$ be the adjacency matrix of $P_m$ plus
+$\diag(1,\ldots,1,0)$, with $m-1$ ones. Set $X=\diag(x_1,\ldots,x_m)$
+and define the polynomials
+\[
+ F_0(t)=0,\qquad F_1(t)=1,\qquad F_{j+1}(t)=tF_j(t)+F_{j-1}(t).
+\]
+\begin{lemma}\label{marked}
+For every $n\ge0$,
+\begin{equation}\label{det}
+ \sum_{S\subseteq[m]} b_n(S)\prod_{j\in S}x_j
+     =\det\big(F_{n+1}(B)+X F_n(B)\big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $n=0$ both sides are one. For $n\ge1$ form the symmetric block
+tridiagonal matrix with diagonal blocks $B$, except for the last
+block $B+X$, and with neighboring blocks $I$. In the determinant
+expansion, reverse the cycle containing the least vertex on a cycle
+of length at least three, whenever such a cycle exists. This pairs
+equal terms. Only fixed points and transpositions remain. Transpositions
+use grid edges of weight one. A fixed point chooses either a permitted
+monomer or a marked last-column site. Taking the coefficient of
+$\prod_{j\in S}x_j$ implements exactly the deletion in Lemma~\ref{folding}.
+
+To evaluate the determinant replace $B$ throughout by $C=B+zI$.
+Over the rational function field each $F_h(C)$ for $h\ge1$ is invertible,
+since its leading term in $z$ is $z^{h-1}I$. Successive pivots before
+the last one are $F_{h+1}(C)F_h(C)^{-1}$, by the recurrence and the
+Schur complement formula in characteristic two. The last pivot has
+the additional summand $X$. The previous determinants multiply to
+$\det F_n(C)$. Multiplying the last pivot on the \emph{right} by
+$F_n(C)$ gives $F_{n+1}(C)+XF_n(C)$. The equality is now polynomial
+and specializes at $z=0$, including cases with singular intermediate
+pivots. No commutation of $X$ with $B$ is needed.
+\end{proof}
+
+For example, $m=n=2$ gives $B^2+I=B$ and $\det B=1$, hence the
+polynomial $(1+x_1)(1+x_2)$. Identifying both marks would erase the
+two singleton coefficients. Keeping them separate makes the next
+change of basis invertible.
+
+\section{An exact rank formula for every even width}\label{ranksec}
+All computations in this section take place over $\overline{\F}_2$.
+For each inverse pair of nonidentity $(2m+1)$st roots of unity choose
+one representative $\zeta_i$, and set $t_i=1+\zeta_i+\zeta_i^{-1}$.
+For each $i$ with $t_i\ne0$, choose either solution of
+$\beta_i+\beta_i^{-1}=t_i$. Put
+\[
+ \Gamma_w=\left\{\prod_{i:\,t_i\ne0}\beta_i^{\epsilon_i}:
+                   \epsilon_i\in\{-1,1\}\right\},
+ \qquad \delta_w=\begin{cases}
+ 1&3\mid w+1,\\
+ 0&3\nmid w+1 .
+ \end{cases}
+\]
+The set uses distinct values of the products and includes the empty
+product when appropriate. Its definition is independent of root choices.
+
+\begin{theorem}\label{rho}
+For $w=2m$ the projected rank is $\rho_w=2^{\delta_w}|\Gamma_w|$.
+The first $\rho_w$ columns already have this rank. For every activity
+in Theorem~\ref{main}, $r_w(a)\ge\rho_w$.
+\end{theorem}
+\begin{proof}
+For a representative $\zeta$ put $u_j=\zeta^j+\zeta^{-j}$. Then
+$u_0=0$, $u_{m+1}=u_m$ and
+$u_{j-1}+u_{j+1}=(\zeta+\zeta^{-1})u_j$.
+Consequently $(u_1,\ldots,u_m)\T$ is an eigenvector of $B$ for
+$1+\zeta+\zeta^{-1}$. It is nonzero since $u_1\ne0$.
+The eigenvalues are distinct because the sum of a root and its inverse
+determines their unordered pair. There are $m$ pairs, since $2m+1$
+is odd. The eigenvectors form a basis and are mutually orthogonal
+for the standard bilinear form by symmetry of $B$. If one had zero
+self-pairing, it would be orthogonal to the entire space, contradicting
+nondegeneracy. Normalize using square roots to obtain an eigenvector
+matrix $Q$ with $Q\T Q=I$.
+
+Conjugate the determinant \eqref{det} by $Q$. It becomes
+\[
+ \det\left(\diag(F_{n+1}(t_i))+
+         Q\T XQ\,\diag(F_n(t_i))\right).
+\]
+Selecting the second summand in columns $I$ contributes the principal
+minor $(Q\T X Q)_{I,I}$ through its determinant, multiplied by
+\[
+ g_I(n)=\prod_{i\in I} F_n(t_i)\prod_{i\notin I} F_{n+1}(t_i).
+\]
+Cauchy--Binet, applied to that minor and then to $Q\T Q$, gives
+\begin{align}
+ b_n(S)&=\sum_{|I|=|S|} C_{S,I}\,g_I(n),
+ & C_{S,I}&=\det(Q_{S,I})^2,\label{compound}\\
+ \sum_{|S|=q}C_{S,I}C_{S,J}
+   &=\left(\sum_{|S|=q}\det Q_{S,I}\det Q_{S,J}\right)^2
+     =\mathbf{1}_{I=J} &&(|I|=|J|=q).\notag
+\end{align}
+The second line uses additivity of squaring. Each block of $C$ is
+therefore invertible. The sequences $g_I$ and $b_\bullet(S)$ have
+the same span, even after restriction to any fixed set of lengths.
+
+For $t_i\ne0$ the two roots are distinct and
+\[
+ \begin{pmatrix}F_n(t_i)\\ F_{n+1}(t_i)\end{pmatrix}
+ =\frac{1}{t_i}\begin{pmatrix}1&1\\ \beta_i&\beta_i^{-1}\end{pmatrix}
+ \begin{pmatrix}\beta_i^n\\\beta_i^{-n}\end{pmatrix}.
+\]
+This matrix is invertible. Applying the changes of basis one coordinate
+at a time to all the products $g_I$ preserves their span, even if some
+products coincide. A zero $t_i$ occurs precisely for a primitive cube
+root, hence in exactly $\delta_w$ coordinates. Its two sequences
+$F_n(0),F_{n+1}(0)$ indicate odd and even $n$, respectively.
+
+Write $h=|\Gamma_w|$. Without a zero eigenvalue the resulting sequences
+are $\gamma^n$ for $\gamma\in\Gamma_w$. They are independent on
+$n=0,\ldots,h-1$ by Vandermonde. With a zero eigenvalue each sequence
+occurs separately on each parity. Within $0\le n<2h$ the two blocks
+are Vandermonde matrices on the distinct $\gamma^2$, with the odd
+block also scaled by nonzero $\gamma$. Thus all $2h$ rows are
+independent. The stated rank and the lower bound follow from
+Lemma~\ref{lift}.
+\end{proof}
+
+\section{Widths one less than a power of three}\label{powers}
+Suppose $w+1=3^k$. The pair of order three contributes $\delta_w=1$.
+Group the remaining pairs by exact order $3^{i+1}$, $1\le i<k$.
+We show that each group supplies a full cyclic subgroup in
+$\Gamma_w$, and that successive groups supply distinct prime factors.
+
+\begin{lemma}\label{split}
+Fix $i\ge1$, set $d=3^i$ and let $\zeta$ have order $3d$.
+Then $t=1+\zeta+\zeta^{-1}$ has degree $d$ over $\F_2$, and
+$Y^2+tY+1$ splits over $\F_{2^d}$. Either root $\beta$ has degree $d$.
+\end{lemma}
+\begin{proof}
+The order of $2$ modulo $3^{i+1}$ is $2d$. Indeed
+$v_3(4^{3^j}-1)=j+1$ starting at $j=0$, since cubing a number
+congruent to one modulo three increases that valuation by one.
+The order is even by reduction modulo three, and divides $2d$.
+The first positive exponent giving $\pm1$ is $d$, since $-1$ is the unique
+element of order two modulo this odd prime power. Thus
+$s=\zeta+\zeta^{-1}$ has $d$ distinct Frobenius conjugates, exhausting
+the $d$ inverse pairs of order $3d$. Adding one preserves the degree.
+
+For splitting define $D_0=0,D_1=X,D_{j+1}=XD_j+D_{j-1}$ in
+$\F_2[X]$. Substitution gives
+$D_j(u+u^{-1})=u^j+u^{-j}$, hence $D_{ab}=D_a\circ D_b$.
+Since $\zeta^d$ has order three, $P(X)=D_d(X)+1$ is monic of
+degree $d$ and vanishes at $s$. It is therefore the minimal polynomial.
+Now $D_3=X^3+X$ has both value and derivative zero at one.
+Using $D_d=D_{d/3}\circ D_3$ and $D_j(0)=0$ gives $P(1)=1$
+and $P'(1)=0$. Logarithmic differentiation yields
+\[
+ \tr_{\F_{2^d}/\F_2}(1/t)
+  =\sum_{j=0}^{d-1}\frac{1}{1+s^{2^j}}
+  =\frac{P'(1)}{P(1)}=0 .
+\]
+Squaring preserves the trace. The image of $b\mapsto b^2+b$
+is the trace-zero space, since the kernel has size two and
+$\tr(1)=1$ for odd $d$. Solve $b^2+b=1/t^2$ in this field
+and take $\beta=tb$. Both $\beta$ and its inverse belong to this
+field, and each generates it because $t=\beta+\beta^{-1}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For the orbit in Lemma~\ref{split} denote the multiplicative order of
+$\beta$ by $M_i$. We have $M_i\mid 2^d-1$ and $\ord_{M_i}(2)=d$,
+the latter by the degree of $\beta$. We may choose the roots for
+the orbit to be $\beta^{2^j}$, $0\le j<d$. Their signed products
+have exponents
+\[
+ \sum_{j=0}^{d-1}\epsilon_j2^j=-(2^d-1)+2h,\qquad 0\le h<2^d .
+\]
+All these choices occur by binary expansion. The progression covers
+every residue modulo the odd number $M_i$. Thus this orbit supplies
+the entire subgroup generated by $\beta$. All the roots lie in a
+common finite field with cyclic multiplicative group. The product
+of the subgroups has order $L=\lcm_{1\le i<k}M_i$, with $L=1$ for
+an empty family. Theorem~\ref{rho} now gives
+\begin{equation}\label{lcm}
+ r_{3^k-1}(a)\ \ge\ \rho_{3^k-1}=2L.
+\end{equation}
+
+The order of $2$ modulo $M_i$ is the least common multiple of its
+orders modulo the prime powers exactly dividing $M_i$. Since $d$
+is a power of three, some such prime power $\ell_i^e$ has order
+$d$. Here $\ell_i\ne3$, since $d$ is odd and $3\nmid 2^d-1$.
+The kernel of reduction of the unit group from $\ell_i^e$ to $\ell_i$
+has $\ell_i$-power order. Hence $\ord_{\ell_i}(2)=3^i$.
+These primes are distinct for different $i$. Also $\ell_i-1$ is
+even and divisible by $3^i$, so $\ell_i\ge2\cdot3^i+1$.
+Their product divides $L$. Inserting these bounds in \eqref{lcm}
+proves both inequalities, including $k=1$.
+\end{proof}
+
+\paragraph{Example at width eight.}
+Here $k=2$ and the nonzero orbit has $d=3$. The polynomial for
+$s$ is $X^3+X+1$. Lemma~\ref{split} puts $\beta$ in $\F_8^\times$.
+It cannot be one, so its order is seven. The eight signed exponents
+$-7,-5,\ldots,5,7$ give all seven residues, with zero repeated.
+The remaining eigenvalue is zero. Thus the sixteen projected
+coordinates already have rank fourteen on $n=0,\ldots,13$.
+
+The argument uses one new prime per orbit. It makes no assumption
+that $\beta$ is primitive. Exponential growth in the width at activity
+one would follow on this subsequence from $\log L\ge c\,3^k$ for a
+fixed $c>0$, which the prime argument does not establish.
+
+\section{All positive activities and generic activities}\label{generic}
+We return to arbitrary $w$ and write $m=\lfloor w/2\rfloor$.
+The following two arguments use the same real rank lemma, but
+neither needs a reduction into a finite field.
+
+\begin{proposition}\label{linear}
+For every $a>0$ one has $r_w(a)\ge m+1$.
+\end{proposition}
+\begin{proof}
+Give a site in layer $\ell\in\{0,1\}$ and row $j\in\{1,\ldots,w\}$
+the sign $(-1)^{\ell+j}$. Write $\phi(A)$ for the sum of the signs of
+a mask in the top $m$ rows. For a legal step from $A$ to $B$ the
+quantity $\phi(A)+\phi(B)$ has absolute value at most one. Indeed
+the total sign of the top rows is zero and internal edges there join
+opposite signs. At most one edge per layer crosses the middle cut, and
+if both cross, their contributions cancel. Starting from the empty
+mask, $|\phi|$ can thus be at most $t$ after $t$ steps.
+
+For $0\le t\le m$ form a mask $A_t$ by marking the site of sign
+$(-1)^t$ in rows $1,\ldots,t$ and of the opposite sign in rows
+$2m-t+1,\ldots,2m$. Then $|\phi(A_t)|=t$. For $0\le t<m$, the step from $A_t$ to
+$A_{t+1}$ covers the previously marked rows by the two masks
+together. In each gap from row $j$ to $j+1$, for
+$t+1\le j\le 2m-t-1$, place a dimer starting at sign $(-1)^t$
+in row $j$. It ends at the opposite sign below. These dimers cover
+both sites of every interior row of the remaining interval and the
+one unmarked site at each end. Cover row $2m+1$, if present, by an
+interlayer edge. Thus $v_t(A_t)>0$ by positivity, whereas
+$v_j(A_t)=0$ for $j<t$. These coordinates exhibit a triangular
+minor of size $m+1$ in Lemma~\ref{lift}.
+\end{proof}
+
+\begin{theorem}\label{gen}
+For each width $w$ there is a finite set $E_w$ of algebraic numbers
+such that, for $a>0$ outside $E_w$,
+\[
+ r_w(a)\ge m(m+1)+1,\qquad
+ r_w(a)\ge 3^m\quad\text{if $w+1$ is an odd prime other than $7$.}
+\]
+One countable exceptional set of algebraic numbers suffices simultaneously
+for all widths.
+\end{theorem}
+\begin{proof}
+For $s\ge1$ consider
+\[
+ H_s(a)=\det[Z_{w,2(i+j)}(a)]_{0\le i,j<s}\in\Z[a].
+\]
+The matrix is the real Gram matrix of $e,T^2e,\ldots,T^{2s-2}e$.
+Hence $H_s(a)\ne0$ forces $r_w(a)\ge s$. To show the polynomial
+is nonzero we evaluate it at zero, where the two layers decouple.
+
+Write $c_j=\cos(j\pi/(w+1))$ and $u_j=c_j+\sqrt{1+c_j^2}$,
+$1\le j\le m$. Stanley's formula \cite[p.~82, (2)]{Stanley}
+for a planar rectangle, at even lengths and squared, gives
+\[
+ Z_{w,2n}(0)=
+ \prod_{j=1}^m\left(\frac{u_j^{2n+1}+u_j^{-(2n+1)}}
+                              {u_j+u_j^{-1}}\right)^2
+ =\sum_{\lambda\in\Lambda} a_\lambda\lambda^n ,
+ \qquad
+ \Lambda=\left\{\prod_{j=1}^m u_j^{4e_j}: e_j\in\{-1,0,1\}\right\}.
+\]
+All $a_\lambda$ are positive, even when bases coincide before grouping.
+The Hankel matrix is a Vandermonde matrix times a positive diagonal
+matrix times its transpose. Thus $H_s(0)>0$ for $s\le|\Lambda|$.
+
+Sort the numbers $4\log u_j$ as $0<x_1<\cdots<x_m$ and write
+$P_j=\sum_{h\le j}x_h$, $P_0=0$. In $(P_{j-1},P_j]$ the $j$ subset
+sums $P_j$ and $P_j-x_h$ for $h<j$ are distinct. Including zero,
+there are at least $1+m(m+1)/2$ subset sums. They and their
+negatives lie in $\log\Lambda$, giving the quadratic bound.
+
+Suppose $p=w+1$ is an odd prime other than seven. We use the
+square-class assertion proved by Guo and Tao \cite[proof of
+Theorem~6, pp.~3--4, (6)]{GT}. Over
+$K=\Q(\zeta_p+\zeta_p^{-1})$, where $\zeta_p=\exp(2\pi\mathrm{i}/p)$,
+the elements $4(1+c_j^2)=6+\zeta_p^j+\zeta_p^{-j}$ are independent
+in $K^\times/(K^\times)^2$. Indeed their proof shows that their
+principal ideals are pairwise coprime and each absolute norm is
+the nonsquare $p$th Pell number, so each has a prime ideal of odd
+valuation occurring in no other factor. Here $K$ contains all $c_j$
+since $\exp(\pi\mathrm{i}/p)=-\zeta_p^{(p+1)/2}$. Dropping the square
+factor four preserves independence.
+
+Consequently the sign of any one square root $\sqrt{1+c_j^2}$ can be
+changed while fixing $K$ and the other roots. To recall why, adjoining
+independent square classes doubles the degree at each step. If a
+ground-field element becomes a square on adjoining $\sqrt b$, write
+its square root as $x+y\sqrt b$ over the preceding field. The cross
+term forces $x=0$ or $y=0$, so the element or its quotient by $b$
+was already a square there. Descent rules out any skipped doubling
+by independence. Thus all sign choices give automorphisms.
+
+The $j$th flip sends $u_j$ to $-u_j^{-1}$. Apply it to an equality
+between two ternary products and divide by the original equality.
+This gives $u_j^{8(e_j-e'_j)}=1$, so $e_j=e'_j$ since $u_j>1$.
+All $3^m$ bases are distinct. Taking the roots of the corresponding
+nonzero determinant polynomials gives $E_w$, and their union over
+widths is countable.
+\end{proof}
+
+Specialization does not decide whether $a=1$ is exceptional. The
+argument in Sections~\ref{fold}--\ref{powers} works at the prescribed
+weight and does not use the planar identity or prime-width theorem.
+
+\section{Finite checks and proof status}\label{checks}
+Table~\ref{tab} separates the exact projected rank from the size of
+the real recurrence. At width eight, for example, the projection has
+rank fourteen, whereas the order reported in \cite{KP} is $2425$.
+
+\begin{table}[ht]
+\centering
+\caption{Bounds at $w=3^k-1$. The last column states how the projected
+rank was checked. The empty product at $k=1$ gives $L=1$.}
+\label{tab}
+\small
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$w$ & $m+1$ & Theorem~\ref{main}, first bound & $\rho_w=2L$ & Check\\
+\midrule
+2   & 2   & 2        & 2          & Full and folded transfers\\
+8   & 5   & 14       & 14         & Both transfers and field order\\
+26  & 14  & 266      & 1,022      & Folded transfer and field orders\\
+80  & 41  & 14,630   & $2^{28}-2$ & Field orders\\
+242 & 122 & 2,384,690 & $2^{82}-2$ & Field orders\\
+728 & 365 & 1,161,344,030 & $2^{244}-2$ & Field orders\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $d=3,9,27,81,243$ the companion code checks the order
+$M_i=2^d-1$ directly. In $\F_2[X]/(D_d(X)+1)$, writing $t=1+X$,
+we have $D_h(t)=0$ exactly when $\beta^h=1$, since
+$\beta^{2h}=1$ is equivalent to $\beta^h=1$ in characteristic two.
+The script tests the proposed order and its quotient by each prime
+divisor. It verifies factorizations by multiplication and primality
+by trial division or an element of order $p-1$ modulo the candidate
+$p$. The five orders form a divisibility chain. These finite
+calculations explain the values in the table without extrapolating
+primitivity to later levels.
+
+At widths $2,4,6,8,10$ a direct walk on the box checks the two folds
+against the half-strip transfer through its first dependent column.
+An additional test at width eight constructs $Q$ over $\F_{64}$ and
+checks \eqref{compound} for all $16$ masks at lengths zero through
+$28$. It uses the determinant modulo two of the \emph{full} box
+adjacency matrix after removing the marked vertices. At widths one
+through six the companion also verifies the first six orders in
+\cite{KP} at $a=1$. It identifies masks related by layer exchange or
+row reversal, checks equality of transition sums into each orbit,
+and tests independence of successive columns modulo $1000000007$.
+The proposed dependence at the next column is checked over the
+integers. Orbit-constant vectors are determined by their representatives,
+so Lemma~\ref{lift} proves minimality for these finite certificates.
+
+\paragraph{Formal scope.}
+The Lean~4 supplement proves the all-positive bound
+(Proposition~\ref{linear}) and the real recurrence lifting step.
+It verifies the two per-width deductions in Theorem~\ref{gen} from
+explicit planar and square-class hypotheses. The formal simultaneous
+result gives the quadratic bound at all widths and the exponential
+bound on an unbounded subsequence. Independent integer certificates prove
+generic bounds $3,3,9,9,19$ at widths two through six with neither
+external hypothesis. Theorems~\ref{main} and \ref{rho} are proved
+here by conventional arguments. They are outside the Lean development,
+as are the finite-field and unit-weight computations.
+
+\paragraph{Provenance and disclosure.}
+Two examples of separating labelled contributions in the OpenAI
+mathematics manuscripts \cite{ideas} motivated retaining all boundary
+labels. No result in either manuscript is assumed. AI assistance was
+substantial in the mathematical derivations, programming, formalization,
+drafting and preliminary review. This working paper awaits human
+verification and revision.
+
+\begin{thebibliography}{9}
+\raggedright\setlength{\itemsep}{3pt}
+\bibitem{DPD}
+N.~Desai, S.~Pujari and K.~Damle.
+Bilayer Coulomb phase of two dimensional dimer models: Absence of
+power-law columnar order.
+\href{https://arxiv.org/abs/2011.04506}{arXiv:2011.04506v3}, 2021.
+
+\bibitem{GT}
+X.~Guo and Z.~Tao.
+Counterexamples to Stanley's conjecture on dimer coverings.
+\href{https://arxiv.org/abs/2605.28195}{arXiv:2605.28195v1}, 2026.
+
+\bibitem{HC}
+E.~Hynds and M.~B.~Cole.
+\href{https://ajmonline.org/2005/hynds.pdf}{Perfect matchings---enumeration and properties of extendability}.
+\emph{Alabama Journal of Mathematics}, Spring/Fall 2005.
+
+\bibitem{KP}
+A.~M.~Karavaev and S.~N.~Perepechko.
+The dimer problem on two-layer rectangular grid graphs (in Russian).
+\emph{Proceedings of the XVIII International Conference on Computational
+Mechanics and Modern Applied Software Systems}, MAI, Moscow, 2013,
+\href{http://www.cmmass.ru/files/cmmass2013_web.pdf#page=93}{pp.~92--94}.
+ISBN~\mbox{978-5-4316-0130-9}.
+
+\bibitem{OEIS}
+OEIS Foundation.
+\emph{The On-Line Encyclopedia of Integer Sequences},
+\href{https://oeis.org/A181206}{A181206},
+\href{https://oeis.org/A028450}{A028450} and
+\href{https://oeis.org/A028451}{A028451}.
+
+\bibitem{ideas}
+OpenAI mathematics repository.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L622-L664}{\emph{The abc conjecture}, discussion of distinguished positions}
+and
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L1308-L1329}{\emph{The extended Riemann hypothesis for Dedekind zeta functions}, paragraph on isolating a coefficient}.
+December 2026, revision \texttt{0a7d702}.
+
+\bibitem{Stanley}
+R.~P.~Stanley.
+\href{https://math.mit.edu/~rstan/pubs/pubfiles/64.pdf}{On dimer coverings of rectangles of fixed width}.
+\emph{Discrete Applied Mathematics} \textbf{12} (1985), 81--87.
+
+\bibitem{Zai}
+M.~Zaidenberg. Periodic binary harmonic functions.
+\href{https://arxiv.org/abs/math-ph/0608027}{arXiv:math-ph/0608027}, 2006.
+\end{thebibliography}
+\end{document}

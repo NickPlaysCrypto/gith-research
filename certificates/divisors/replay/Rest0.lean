@@ -1,0 +1,521 @@
+module
+public import Factor
+import Power
+import W11592
+import W14400
+import W15312
+import W15420
+import W15536
+import W15720
+import W15936
+import W16016
+import W16116
+import W16368
+import W16440
+import W16496
+import W16568
+import W16632
+import W16672
+import W16676
+import W16800
+import W16812
+import W17016
+import W17100
+import W17192
+import W17488
+import W17496
+import W17588
+import W17600
+import W17640
+import W17660
+import W17706
+import W17720
+import W17732
+import W17736
+import W17752
+import W17766
+import W17892
+import W17972
+import W18002
+import W18032
+import W18120
+import W18180
+import W18200
+import W18352
+import W18452
+import W18548
+import W18576
+import W18672
+import W18720
+import W18780
+import W18816
+import W18836
+import W18860
+import W18966
+import W19010
+import W19052
+import W19072
+import W19170
+import W19232
+import W19350
+import W19356
+import W19376
+import W19460
+import W19470
+import W19620
+import W19712
+import W19796
+import W19832
+import W19850
+import W19876
+import W19920
+import W19992
+import W20000
+import W20010
+import W20022
+import W20072
+import W20088
+import W20112
+import W20148
+import W20200
+import W20216
+import W20332
+import W20360
+import W20368
+import W20420
+import W20478
+import W20512
+import W20820
+import W20898
+import W20936
+import W20988
+import W21000
+import W21046
+import W21096
+import W21110
+import W21116
+import W21136
+import W21138
+import W21152
+import W21180
+import W21282
+import W21336
+import W21428
+import W21456
+import W21468
+import W21492
+import W21500
+import W21632
+import W21660
+import W21672
+import W21710
+import W21800
+import W21882
+import W21928
+import W21932
+import W21956
+import W22140
+import W22302
+import W22340
+import W22368
+import W22400
+import W22468
+import W22472
+import W22512
+import W22548
+import W22572
+import W22578
+import W22776
+import W22792
+import W22806
+import W22868
+import W22872
+import W22900
+import W22940
+import W23040
+import W23052
+import W23096
+import W23296
+import W23312
+import W23366
+import W23436
+import W23616
+import W23620
+import W23646
+import W23760
+import W23788
+import W23852
+import W23880
+import W23952
+import W24050
+import W24056
+import W24088
+import W24116
+import W24126
+import W24128
+import W24162
+import W24180
+import W24212
+import W24216
+import W24230
+import W24260
+import W24302
+import W24372
+import W24400
+import W24440
+import W24450
+import W24470
+import W24580
+import W24592
+import W24736
+import W24752
+import W24810
+import W24860
+import W24906
+import W24966
+import W25016
+import W25128
+import W25146
+import W25160
+import W25232
+import W25256
+import W25316
+import W25380
+import W25496
+import W25568
+import W25606
+import W25632
+import W25672
+import W25676
+import W25722
+import W25818
+import W26020
+import W26120
+import W26180
+import W26192
+import W26220
+import W26232
+import W26240
+import W26272
+import W26310
+import W26320
+import W26388
+import W26402
+import W26446
+import W26492
+import W26560
+import W26576
+import W26586
+import W26636
+import W26646
+import W26680
+import W26682
+import W26756
+import W26916
+import W26936
+import W26952
+import W26968
+import W27056
+import W27076
+import W27168
+import W27228
+import W27240
+import W27252
+import W27260
+import W27306
+import W27320
+import W27368
+import W27392
+import W27420
+import W27482
+import W27506
+import W27510
+import W27532
+import W27560
+import W27588
+import W27652
+import W27676
+import W27722
+import W27870
+import W27912
+import W27942
+import W27986
+import W28000
+import W28010
+import W28052
+import W28068
+import W28090
+import W28110
+import W28112
+import W28122
+import W28200
+import W28228
+import W28230
+import W28260
+import W28280
+import W28322
+import W28380
+import W28400
+import W28460
+namespace Sun.Compact
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+public theorem rem0 : Safe 0x100000000000000100001000000000000004000000000100001000000050000001000000000000000000040140000400001000100000000004010004000000000040000001000000000040000000000000000000000000000000000004000000000010000010000000000000001000000100000010000044000004000000000000001000000100000100000000000100040000000000101001001000000000000001000000000000000000000010000100000000000000000000010001000100001000000000000000000000000000000000000000100000000000000000050000000040100000000000040100010000000000000000100000000000400000000004001000000000000000010040000000010000000101001000000100100000000000000100000000000000000000000010000000000000000000000000000000000000000000000000040000000000000000000000040000000000110000000001000000400000000100000000000000000100000000000000000000000000001000000000000000100000000000000100000100000000000000000100040001000000000000000000000000000100000000000040000000000000040000000000100000000000040000000000000100010000000000000000000000000000000000010010000000000000000000000000004000040100000000010000001000000000000000004000000000100000004001100000001000040000000140100000010000000104000000000000000000000001000000000000000001000000100000000000000010000001000000000000000000000000000040000011000000000000000000000000000000000000000000001000000000000000004000000000000100010000000000000000000000000000000000000000000000000100000000001001000000000000000000000000100000000010000001100000000000000040010001000000000000000000000000000000000000000000000000041000001000000001000000000110000000000000000100000001000000100000000040000000000000000000000000000000000000001000000000000000000000000000000000000000000000100000110000000000040000000000000000000100000000000000000000004000000001001000000100000000000000000000000000000000101000001001000000100000000000000000000001000000000000040000000000000000000000001000000100050000104001000000000000400000000001001000000000000100000000040000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000010000000040000000000000100000000000010100000010000000000000000000000000000100010000000000001000000001000001000100000000000040040101000000000000000001000000000010000004000100000000100000000000000000000100000000000000000000001000000000000000000000000000000000000040100000000000000000000100001040000000000000000000000000000100000000000000040000000000000000000000010000100000000004000000000040000000000000000000000000100000100001000000001000000000000001000000000001000000000000000000000001000000100000000000000000000000100000000000000000000000010000000000000000000000000000000000000100001000000000000001000000000000000000000100000004000000100000000000000000001000000000000000000000000000000040010001100100040000000000100001000000000100100000000000000000000001010000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000001000000000000000000001000000000000000000000000000000000000000000000000001001000000000000000000000000000000110000000001000000000000000100000000000000000100000000000001000000000000000001000000000000000000000000000000000000000000000000000000000000001000000000000000000000000100000000000000000001000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000100000000000000000000000000001000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  repack (combine (combine (combine (combine (combine (combine (combine (combine (certify w11592 (by decide))
+  (certify w14400 (by decide)))
+  (combine (certify w15312 (by decide))
+  (certify w15420 (by decide))))
+  (combine (combine (certify w15536 (by decide))
+  (certify w15720 (by decide)))
+  (combine (certify w15936 (by decide))
+  (certify w16016 (by decide)))))
+  (combine (combine (combine (certify w16116 (by decide))
+  (certify w16368 (by decide)))
+  (combine (certify w16440 (by decide))
+  (certify w16496 (by decide))))
+  (combine (combine (certify w16568 (by decide))
+  (certify w16632 (by decide)))
+  (combine (certify w16672 (by decide))
+  (certify w16676 (by decide))))))
+  (combine (combine (combine (combine (certify w16800 (by decide))
+  (certify w16812 (by decide)))
+  (combine (certify w17016 (by decide))
+  (certify w17100 (by decide))))
+  (combine (combine (certify w17192 (by decide))
+  (certify w17488 (by decide)))
+  (combine (certify w17496 (by decide))
+  (certify w17588 (by decide)))))
+  (combine (combine (combine (certify w17600 (by decide))
+  (certify w17640 (by decide)))
+  (combine (certify w17660 (by decide))
+  (certify w17706 (by decide))))
+  (combine (combine (certify w17720 (by decide))
+  (certify w17732 (by decide)))
+  (combine (certify w17736 (by decide))
+  (certify w17752 (by decide)))))))
+  (combine (combine (combine (combine (combine (certify w17766 (by decide))
+  (certify w17892 (by decide)))
+  (combine (certify w17972 (by decide))
+  (certify w18002 (by decide))))
+  (combine (combine (certify w18032 (by decide))
+  (certify w18120 (by decide)))
+  (combine (certify w18180 (by decide))
+  (certify w18200 (by decide)))))
+  (combine (combine (combine (certify w18352 (by decide))
+  (certify w18452 (by decide)))
+  (combine (certify w18548 (by decide))
+  (certify w18576 (by decide))))
+  (combine (combine (certify w18672 (by decide))
+  (certify w18720 (by decide)))
+  (combine (certify w18780 (by decide))
+  (certify w18816 (by decide))))))
+  (combine (combine (combine (combine (certify w18836 (by decide))
+  (certify w18860 (by decide)))
+  (combine (certify w18966 (by decide))
+  (certify w19010 (by decide))))
+  (combine (combine (certify w19052 (by decide))
+  (certify w19072 (by decide)))
+  (combine (certify w19170 (by decide))
+  (certify w19232 (by decide)))))
+  (combine (combine (combine (certify w19350 (by decide))
+  (certify w19356 (by decide)))
+  (combine (certify w19376 (by decide))
+  (certify w19460 (by decide))))
+  (combine (combine (certify w19470 (by decide))
+  (certify w19620 (by decide)))
+  (combine (certify w19712 (by decide))
+  (certify w19796 (by decide))))))))
+  (combine (combine (combine (combine (combine (combine (certify w19832 (by decide))
+  (certify w19850 (by decide)))
+  (combine (certify w19876 (by decide))
+  (certify w19920 (by decide))))
+  (combine (combine (certify w19992 (by decide))
+  (certify w20000 (by decide)))
+  (combine (certify w20010 (by decide))
+  (certify w20022 (by decide)))))
+  (combine (combine (combine (certify w20072 (by decide))
+  (certify w20088 (by decide)))
+  (combine (certify w20112 (by decide))
+  (certify w20148 (by decide))))
+  (combine (combine (certify w20200 (by decide))
+  (certify w20216 (by decide)))
+  (combine (certify w20332 (by decide))
+  (certify w20360 (by decide))))))
+  (combine (combine (combine (combine (certify w20368 (by decide))
+  (certify w20420 (by decide)))
+  (combine (certify w20478 (by decide))
+  (certify w20512 (by decide))))
+  (combine (combine (certify w20820 (by decide))
+  (certify w20898 (by decide)))
+  (combine (certify w20936 (by decide))
+  (certify w20988 (by decide)))))
+  (combine (combine (combine (certify w21000 (by decide))
+  (certify w21046 (by decide)))
+  (combine (certify w21096 (by decide))
+  (certify w21110 (by decide))))
+  (combine (combine (certify w21116 (by decide))
+  (certify w21136 (by decide)))
+  (combine (certify w21138 (by decide))
+  (certify w21152 (by decide)))))))
+  (combine (combine (combine (combine (combine (certify w21180 (by decide))
+  (certify w21282 (by decide)))
+  (combine (certify w21336 (by decide))
+  (certify w21428 (by decide))))
+  (combine (combine (certify w21456 (by decide))
+  (certify w21468 (by decide)))
+  (combine (certify w21492 (by decide))
+  (certify w21500 (by decide)))))
+  (combine (combine (combine (certify w21632 (by decide))
+  (certify w21660 (by decide)))
+  (combine (certify w21672 (by decide))
+  (certify w21710 (by decide))))
+  (combine (combine (certify w21800 (by decide))
+  (certify w21882 (by decide)))
+  (combine (certify w21928 (by decide))
+  (certify w21932 (by decide))))))
+  (combine (combine (combine (combine (certify w21956 (by decide))
+  (certify w22140 (by decide)))
+  (combine (certify w22302 (by decide))
+  (certify w22340 (by decide))))
+  (combine (combine (certify w22368 (by decide))
+  (certify w22400 (by decide)))
+  (combine (certify w22468 (by decide))
+  (certify w22472 (by decide)))))
+  (combine (combine (combine (certify w22512 (by decide))
+  (certify w22548 (by decide)))
+  (combine (certify w22572 (by decide))
+  (certify w22578 (by decide))))
+  (combine (combine (certify w22776 (by decide))
+  (certify w22792 (by decide)))
+  (combine (certify w22806 (by decide))
+  (certify w22868 (by decide)))))))))
+  (combine (combine (combine (combine (combine (combine (combine (certify w22872 (by decide))
+  (certify w22900 (by decide)))
+  (combine (certify w22940 (by decide))
+  (certify w23040 (by decide))))
+  (combine (combine (certify w23052 (by decide))
+  (certify w23096 (by decide)))
+  (combine (certify w23296 (by decide))
+  (certify w23312 (by decide)))))
+  (combine (combine (combine (certify w23366 (by decide))
+  (certify w23436 (by decide)))
+  (combine (certify w23616 (by decide))
+  (certify w23620 (by decide))))
+  (combine (combine (certify w23646 (by decide))
+  (certify w23760 (by decide)))
+  (combine (certify w23788 (by decide))
+  (certify w23852 (by decide))))))
+  (combine (combine (combine (combine (certify w23880 (by decide))
+  (certify w23952 (by decide)))
+  (combine (certify w24050 (by decide))
+  (certify w24056 (by decide))))
+  (combine (combine (certify w24088 (by decide))
+  (certify w24116 (by decide)))
+  (combine (certify w24126 (by decide))
+  (certify w24128 (by decide)))))
+  (combine (combine (combine (certify w24162 (by decide))
+  (certify w24180 (by decide)))
+  (combine (certify w24212 (by decide))
+  (certify w24216 (by decide))))
+  (combine (combine (certify w24230 (by decide))
+  (certify w24260 (by decide)))
+  (combine (certify w24302 (by decide))
+  (certify w24372 (by decide)))))))
+  (combine (combine (combine (combine (combine (certify w24400 (by decide))
+  (certify w24440 (by decide)))
+  (combine (certify w24450 (by decide))
+  (certify w24470 (by decide))))
+  (combine (combine (certify w24580 (by decide))
+  (certify w24592 (by decide)))
+  (combine (certify w24736 (by decide))
+  (certify w24752 (by decide)))))
+  (combine (combine (combine (certify w24810 (by decide))
+  (certify w24860 (by decide)))
+  (combine (certify w24906 (by decide))
+  (certify w24966 (by decide))))
+  (combine (combine (certify w25016 (by decide))
+  (certify w25128 (by decide)))
+  (combine (certify w25146 (by decide))
+  (certify w25160 (by decide))))))
+  (combine (combine (combine (combine (certify w25232 (by decide))
+  (certify w25256 (by decide)))
+  (combine (certify w25316 (by decide))
+  (certify w25380 (by decide))))
+  (combine (combine (certify w25496 (by decide))
+  (certify w25568 (by decide)))
+  (combine (certify w25606 (by decide))
+  (certify w25632 (by decide)))))
+  (combine (combine (combine (certify w25672 (by decide))
+  (certify w25676 (by decide)))
+  (combine (certify w25722 (by decide))
+  (certify w25818 (by decide))))
+  (combine (combine (certify w26020 (by decide))
+  (certify w26120 (by decide)))
+  (combine (certify w26180 (by decide))
+  (certify w26192 (by decide))))))))
+  (combine (combine (combine (combine (combine (combine (certify w26220 (by decide))
+  (certify w26232 (by decide)))
+  (combine (certify w26240 (by decide))
+  (certify w26272 (by decide))))
+  (combine (combine (certify w26310 (by decide))
+  (certify w26320 (by decide)))
+  (combine (certify w26388 (by decide))
+  (certify w26402 (by decide)))))
+  (combine (combine (combine (certify w26446 (by decide))
+  (certify w26492 (by decide)))
+  (combine (certify w26560 (by decide))
+  (certify w26576 (by decide))))
+  (combine (combine (certify w26586 (by decide))
+  (certify w26636 (by decide)))
+  (combine (certify w26646 (by decide))
+  (certify w26680 (by decide))))))
+  (combine (combine (combine (combine (certify w26682 (by decide))
+  (certify w26756 (by decide)))
+  (combine (certify w26916 (by decide))
+  (certify w26936 (by decide))))
+  (combine (combine (certify w26952 (by decide))
+  (certify w26968 (by decide)))
+  (combine (certify w27056 (by decide))
+  (certify w27076 (by decide)))))
+  (combine (combine (combine (certify w27168 (by decide))
+  (certify w27228 (by decide)))
+  (combine (certify w27240 (by decide))
+  (certify w27252 (by decide))))
+  (combine (combine (certify w27260 (by decide))
+  (certify w27306 (by decide)))
+  (combine (certify w27320 (by decide))
+  (certify w27368 (by decide)))))))
+  (combine (combine (combine (combine (combine (certify w27392 (by decide))
+  (certify w27420 (by decide)))
+  (combine (certify w27482 (by decide))
+  (certify w27506 (by decide))))
+  (combine (combine (certify w27510 (by decide))
+  (certify w27532 (by decide)))
+  (combine (certify w27560 (by decide))
+  (certify w27588 (by decide)))))
+  (combine (combine (combine (certify w27652 (by decide))
+  (certify w27676 (by decide)))
+  (combine (certify w27722 (by decide))
+  (certify w27870 (by decide))))
+  (combine (combine (certify w27912 (by decide))
+  (certify w27942 (by decide)))
+  (combine (certify w27986 (by decide))
+  (certify w28000 (by decide))))))
+  (combine (combine (combine (combine (certify w28010 (by decide))
+  (certify w28052 (by decide)))
+  (combine (certify w28068 (by decide))
+  (certify w28090 (by decide))))
+  (combine (combine (certify w28110 (by decide))
+  (certify w28112 (by decide)))
+  (combine (certify w28122 (by decide))
+  (certify w28200 (by decide)))))
+  (combine (combine (combine (certify w28228 (by decide))
+  (certify w28230 (by decide)))
+  (combine (certify w28260 (by decide))
+  (certify w28280 (by decide))))
+  (combine (combine (certify w28322 (by decide))
+  (certify w28380 (by decide)))
+  (combine (certify w28400 (by decide))
+  (certify w28460 (by decide)))))))))) (by decide +kernel)
+#print axioms rem0
+end Sun.Compact

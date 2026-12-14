@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the record identifier and the original authors of any underlying work alongside this archive."
+title: "Ghost in the Harness research archive"
+authors:
+  - name: "NickPlaysCrypto"
+version: "2026.12.14"
+date-released: 2026-12-14
+repository-code: "https://github.com/NickPlaysCrypto/gith-research"
+url: "https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14"
+keywords:
+  - mathematics
+  - Lean
+  - reproducible research
+  - timestamping

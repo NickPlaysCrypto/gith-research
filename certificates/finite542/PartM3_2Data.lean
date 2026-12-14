@@ -1,0 +1,49 @@
+import Core5
+
+open Finset
+namespace OMA.Finite542Modular
+def wP_M3_2_0 : ℕ := 0x3d000f4002570095c025701c44071101c44071101144045101144045101144024500914024500234008d00234008d01f1c000002438090e024380319010b4042d010b4042d010b40000011f4047d047d411f504d4413510605c1817000000000043f007a001e8007a001e8007a000000000003ec80fb2012c4000005be816fa05be816fa000000000000000000078302a26000000000073541cd500000000005e74179d05e740d041134844d20000000001046c16b605ad816b606b481ad261a8186a0
+def wP_M3_2_1 : ℕ := 0x87400000000000000003c00000000000000000000000000000000000005c70000000000000000000000000000000003b80000000f20100800000000011be01cd000000000000000000018940000000000000000000000002070000000000000000000000000000000000000000000000000000000000000000c7dc000000000000006b481ad261a82d79c
+def wP_M3_2_2 : ℕ := 0x2bf038b0000000058038d0000000000000000c7000000000000000000000000000022a808aa00000000000000000000000000005f80089b00000000003220000000000000004aec04690000000000000000000000000000dd5c0cf2000000000010702f7261a8205cf
+def wP_M3_2_3 : ℕ := 0xa0cc00000000000000000013886d0330d40
+def wP_M3_2_4 : ℕ := 0x3d000f4002570095c025701c44071101c44071101144045101144045101144024500914024500234008d00234008d01f1c000000aa80000000000000000000000000000000000000000000000000000000103049c812720525c113e00000000002dc00000000000000000000000000000000006100184000000000054e816fa05be816fa000000000024080ae103f8c29be0a1e428790b990389d046b8126005d083e2305d081e270e5dc397701b2400001244000000000017730f20400006678186a0
+def wP_M3_2_5 : ℕ := 0x2af0000000000000002f600000000000000000001c8400000000000000000000000000000000000000000000000001046c000000000000000000000061a830d40
+def wP_M3_2_6 : ℕ := 0x61000000000000000093800000000000000000000000000000000000000000000000000dd5c0000000000000014b0518361a82a5f4
+def wP_M3_2_7 : ℕ := 0xce400000000000000000000000000000000000000000000000000dd5c000000000000000000138861a830d40
+def wFn_M3_2 (di : ℕ) : ℕ := match di with | 0 => wP_M3_2_0 | 1 => wP_M3_2_1 | 2 => wP_M3_2_2 | 3 => wP_M3_2_3 | 4 => wP_M3_2_4 | 5 => wP_M3_2_5 | 6 => wP_M3_2_6 | 7 => wP_M3_2_7 | _ => 0
+def cert_M3_2 : PCert := ⟨8, 160, 441, 99999, 96320581274608, wFn_M3_2⟩
+set_option maxRecDepth 25000 in
+theorem residue0 : directCovU cert_M3_2 0 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue1 : directCovU cert_M3_2 1 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue2 : directCovU cert_M3_2 2 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue3 : directCovU cert_M3_2 3 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue4 : directCovU cert_M3_2 4 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue5 : directCovU cert_M3_2 5 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue6 : directCovU cert_M3_2 6 cert_M3_2.uSwHi = true := by decide +kernel
+
+set_option maxRecDepth 25000 in
+theorem residue7 : directCovU cert_M3_2 7 cert_M3_2.uSwHi = true := by decide +kernel
+
+theorem cov_M3_2_raw : directCovOk cert_M3_2 = true := by
+  change directCovOk.go cert_M3_2 8 = true
+  simp only [directCovOk.go, residue0, residue1, residue2, residue3, residue4, residue5, residue6, residue7, if_true]
+
+theorem cov_M3_2 : CovProp cert_M3_2 := covProp_of_direct (Or.inr (Or.inl rfl)) (by decide) (by decide) cov_M3_2_raw
+theorem iUb_M3_2 : iAvgUBNat cert_M3_2 = 2982730659500668547 := by decide +kernel
+def cached_M3_2 : List (ℕ × ℕ × ℤ) := eval% (buildDcList cert_M3_2 (nBOf cert_M3_2.uMax) 1)
+set_option maxRecDepth 25000 in
+theorem cached_M3_2_checked : (buildDcList cert_M3_2 (nBOf cert_M3_2.uMax) 1) = cached_M3_2 := by decide +kernel
+
+end OMA.Finite542Modular

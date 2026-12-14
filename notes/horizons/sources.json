@@ -1,0 +1,151 @@
+{
+  "schema": "physics-sources.v1",
+  "program_id": "nested-horizons",
+  "provenance_warning": "Audits cover only the cited full-text inputs and formulae. Remaining conceptual parallels are leads only. Formal proofs have no literature dependencies.",
+  "sources": [
+    {
+      "id": "G20",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "GRAVITY Collaboration (2020), S2 precession",
+      "url": "https://arxiv.org/abs/2004.07187",
+      "caveat": "PDF p. 13, Table E.1. One joint osculating fit gives M=4.261 million solar, R0=8246.7 pc, a=125.058 mas, e=0.884649, period 16.0455 yr and precession factor 1.10 ± 0.19. Read as a consistency check with correlated inputs.",
+      "canonical_metadata": {
+        "arxiv_id": "2004.07187v1",
+        "author_credit": "GRAVITY Collaboration",
+        "title": "Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:fd662d1b585106220dd19922963038adf2a0bfdddd2b10f03ea9191addc19398",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "G22",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "GRAVITY Collaboration (2022), multi-star mass distribution",
+      "url": "https://arxiv.org/abs/2112.07478",
+      "caveat": "PDF p. 5, §4. Central point mass in GR with multiple S-stars gives M=4.297 million solar and R0=8277 pc. Used for Galactic scales only.",
+      "canonical_metadata": {
+        "arxiv_id": "2112.07478v1",
+        "author_credit": "GRAVITY Collaboration",
+        "title": "Mass distribution in the Galactic Center based on interferometric astrometry of multiple stellar orbits"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:541a6bcd46fdcb76a399e166f01742abafa3f3afbb528013a00c7e91d37651e4",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "MW",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "Eilers et al. (2019), Milky Way circular velocity",
+      "url": "https://arxiv.org/abs/1810.09466",
+      "caveat": "PDF pp. 1, 6, Eq. (7). Axisymmetric Jeans analysis gives 229 km/s near the Sun with few percent systematics. Representative circular speed, not the actual solar velocity or a joint Galactic fit.",
+      "canonical_metadata": {
+        "arxiv_id": "1810.09466v2",
+        "author_credit": "Anna-Christina Eilers et al.",
+        "title": "The Circular Velocity Curve of the Milky Way from 5 to 25 kpc"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:747d90e298903e502c5c92d205f7b19b07a93d6e33b12914bd3d00d44e215064",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "CMB",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "Planck Collaboration, 2018 results VI",
+      "url": "https://arxiv.org/abs/1807.06209",
+      "caveat": "PDF p. 62, conclusions. H0=67.4 km/s/Mpc and Omega_m=0.315 from base flat LCDM. Used as reference inputs, not unique model-independent values.",
+      "canonical_metadata": {
+        "arxiv_id": "1807.06209v4",
+        "author_credit": "Planck Collaboration",
+        "title": "Planck 2018 results. VI. Cosmological parameters"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "PSR",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "Zhu et al. (2019), J1713+0747 symmetry tests",
+      "url": "https://arxiv.org/abs/1802.09206",
+      "caveat": "PDF p. 4, Table 1 and Eq. (4). 67.8251299228 d. After Shklovskii and Galactic terms, residual (0.03 ± 0.15) × 10^-12 s/s before GR quadrupole term −6 × 10^-18 s/s. No alternate timing solution re-fit.",
+      "canonical_metadata": {
+        "arxiv_id": "1802.09206v1",
+        "author_credit": "W. W. Zhu et al.",
+        "title": "Tests of Gravitational Symmetries with Pulsar Binary J1713+0747"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:bfd1907783987beacfe24b601fe8cbe0a94d6e0e0993da5ba5761b03ed19ffa1",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "TIDE",
+      "status": "VERIFIED_SOURCE",
+      "verified": true,
+      "reported_reference": "Carrera and Giulini, global expansion and local dynamics",
+      "url": "https://arxiv.org/abs/0810.2712",
+      "caveat": "PDF p. 8, Eqs. (12a,b). Slow two-body approximation with specified scale factor, tidal term (a''/a)R, L conserved. Not a mandatory local flow inside a galaxy.",
+      "canonical_metadata": {
+        "arxiv_id": "0810.2712v2",
+        "author_credit": "Matteo Carrera and Domenico Giulini",
+        "title": "Influence of global cosmological expansion on local dynamics and kinematics"
+      },
+      "primary_text_checked": true,
+      "verification_receipt": "pdf-sha256:491a441264920baad41c06f22faf6b9878a52a4284d46983b10b72703bd0d990",
+      "audit_date": "2026-12-14"
+    },
+    {
+      "id": "AH",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Faraoni, Cosmological apparent and trapping horizons",
+      "url": "https://arxiv.org/abs/1106.4427",
+      "caveat": "FLRW horizon distinctions only. A global horizon needs extra information."
+    },
+    {
+      "id": "BH",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Popławski, Gravitational Collapse with Torsion and Universe in a Black Hole",
+      "url": "https://arxiv.org/abs/2307.12190",
+      "caveat": "Speculative torsion bounce, a different mechanism."
+    },
+    {
+      "id": "BHU",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Gaztañaga, The Cosmological Constant as Event Horizon",
+      "url": "https://arxiv.org/abs/2202.00641",
+      "caveat": "Specific cosmological matching proposal. Does not establish a nested Milky Way."
+    },
+    {
+      "id": "AREA",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Bousso, The holographic principle",
+      "url": "https://arxiv.org/abs/hep-th/0203101",
+      "caveat": "Sections on area and entropy. No dictionary for galaxies is inferred."
+    },
+    {
+      "id": "CODE",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Pastawski et al., Holographic quantum error-correcting codes",
+      "url": "https://arxiv.org/abs/1503.06237",
+      "caveat": "Toy bulk/boundary isometries, not a physical Schwarzschild decoder."
+    },
+    {
+      "id": "LIFT",
+      "status": "UNVERIFIED_LEAD",
+      "verified": false,
+      "reported_reference": "Jacobi-Maupertuis metric and Kepler equation",
+      "url": "https://arxiv.org/abs/1612.07395",
+      "caveat": "Geometric lifts as precedent only. The mean anomaly construction here does not require this metric."
+    }
+  ]
+}

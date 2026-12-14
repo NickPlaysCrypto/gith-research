@@ -1,0 +1,28 @@
+direct cylinder 2 paired Krylov rank 3
+direct cylinder 3 paired Krylov rank 4
+direct cylinder 4 paired Krylov rank 6
+direct cylinder 5 paired Krylov rank 8
+direct cylinder 6 paired Krylov rank 12
+direct cylinder 7 paired Krylov rank 17
+direct cylinder 8 paired Krylov rank 27
+direct cylinder 9 paired Krylov rank 40
+modes passed 18 sizes
+second passed 13 sizes
+control passed 13 sizes
+matrix algebra 1 4
+matrix algebra 2 16
+matrix algebra 3 64
+matrix algebra 4 256
+binary 2x2 active dimensions {2: 12, 3: 40, 4: 50}
+D= 1  2gap/w=1.008731885  defect/w=0.992691111  residual=1.762813E-7
+D= 2  2gap/w=1.004487225  defect/w=0.996142688  residual=6.570352E-15
+D= 3  2gap/w=1.000210370  defect/w=0.999789380  residual=-9.344851E-20
+D= 4  2gap/w=1.004375329  defect/w=0.996259557  residual=4.467448E-22
+D= 5  2gap/w=1.000053353  defect/w=0.999946940  residual=1.079844E-28
+D= 6  2gap/w=1.000826304  defect/w=0.999263952  residual=3.044289E-29
+D= 7  2gap/w=1.003603393  defect/w=0.996922164  residual=3.490456E-29
+D= 8  2gap/w=1.000034643  defect/w=0.999966821  residual=1.357767E-32
+D= 9  2gap/w=1.000038306  defect/w=0.999962123  residual=5.253337E-36
+D=10  2gap/w=1.004391229  defect/w=0.996245091  residual=2.518510E-36
+D=11  2gap/w=1.000045440  defect/w=0.999955252  residual=1.048215E-41
+D=12  2gap/w=1.000030288  defect/w=0.999969993  residual=3.624832E-43

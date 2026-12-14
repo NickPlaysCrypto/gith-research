@@ -1,0 +1,53 @@
+{
+  "SgrA": {
+    "rs_AU": 0.08482818316613094,
+    "distance_in_rs": 20126021064.999844,
+    "horizon_time_s": 42.32966920402905,
+    "point_mass_km_s": 1.4942619704911015,
+    "radial_force_share": 4.2577731859727114e-05,
+    "isolated_escape_km_s": 2.1132055444068616,
+    "required_mass_solar_if_same_radius_horizon": 8.648151251630432e+16
+  },
+  "cosmos": {
+    "H0_per_s": 2.1842852410855023e-18,
+    "Hubble_radius_Gpc": 4.447959317507418,
+    "matching_Schwarzschild_mass_solar": 4.647411494370306e+22
+  },
+  "S2": {
+    "axis_AU": 1031.3158086,
+    "pericenter_rs": 1414.2516457280542,
+    "period_yr": 16.045008355985303,
+    "GR_1PN_arcmin": 12.155920161636043,
+    "log_units_per_turn": 12062931.442398116
+  },
+  "solar_neighborhood": {
+    "H0_R_m_s": 557.8698,
+    "H0_over_n": 0.002436112663755459,
+    "relative_FLRW_tide": 3.130525190293876e-06
+  },
+  "Earth_circular": {
+    "H0_R_m_s": 3.267644210678273e-07,
+    "H0_over_n": 1.0970884739597846e-11,
+    "relative_FLRW_tide": 6.349006456393283e-23
+  },
+  "J1713": {
+    "P_s": 5860091.225329921,
+    "residual_ps_per_s": 0.03,
+    "error_ps_per_s": 0.15,
+    "GR_ps_per_s": -5.999999999999999e-06,
+    "full_shift_ps_per_s": 6.048052341141574,
+    "shift_over_quoted_error": 40.12030894094383,
+    "two_error_band_for_differential_response": [
+      -0.04464147873909412,
+      0.054564011914240665
+    ],
+    "full_shift_ps_per_s_stress_grid": [
+      4.273034012393368,
+      9.115805893105852
+    ]
+  },
+  "code_example": {
+    "distinct_root_states": 8,
+    "distinct_position_snapshots": 2
+  }
+}

@@ -1,0 +1,285 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=1.12in,bottom=1.10in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor}
+\definecolor{ocean}{HTML}{096056}
+\definecolor{ink}{HTML}{162D40}
+\usepackage[colorlinks=true,urlcolor=ocean,linkcolor=ocean,citecolor=ocean]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\sect}[2]{{\large\sffamily\bfseries\color{ocean} #1\quad #2\par}\smallskip}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1.}\enspace}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\page}[2]{\newpage\sect{#1}{#2}}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\fontsize{23}{27}\selectfont Finite-state sampling of\\geometric count tests\par}
+\smallskip
+{\large\color{ocean} Semilinear partitions, pushdown machines and flip cost\par}
+\medskip
+An unknown coin is easy to toss, but its bias cannot be read. Suppose a program counts runs on several such coins and returns a label determined by the counts. Can a finite machine produce the same distribution without storing those counts? We classify the possible tests, construct the finite machine and bound its mean flip cost independently of the complexity of the partition.
+
+\sect{1}{The classification}
+Fix $k\ge 1$ independent streams of fresh flips with unknown biases $x_i\in[0,1]$. On arm $i$, call a pair of flips successful when it reads heads then tails (HT). Write $z_i=x_i(1-x_i)$. Let $L_i$ count the successes before the first failure, using disjoint pairs. For a finite partition $(A_j)_{j\in J}$ of $\N^k$ with $0\in\N$, the target law is
+\[
+ B_j(x)=\Prob(L\in A_j)=\prod_{i=1}^k(1-z_i)\,G_j(z),
+ \qquad G_j(z)=\sum_{a\in A_j} z^a,\quad z^a=\prod_i z_i^{a_i}.
+\]
+A set is \emph{semilinear} if it is a finite union of translates of finitely generated additive submonoids of $\N^k$. We allow a label with empty support.
+
+\lead{Theorem 1}The following statements are equivalent.
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item Each $A_j$ is semilinear.
+\item Each $G_j$ is rational, or equivalently each is algebraic, or each is D-finite.
+\item There is an exact deterministic finite-state block sampler for $B$ on the closed cube, with a uniform exponential tail on the number of flips.
+\item A finite-control one-stack machine samples $B$ exactly on some nonempty open subset of the interior.
+\end{enumerate}
+\includegraphics[width=\linewidth]{flow.pdf}
+
+\lead{Theorem 2}For every $\epsilon>0$ in the semilinear case, a finite-state sampler can use at most $k(1+2/\sqrt{3})+\epsilon$ flips in expectation, uniformly over the cube. For a fixed partition the state count can be polynomial in $1/\epsilon$. Arbitrarily large finite memory is allowed. We make no claim that the constant is optimal.
+
+\page{2}{Why a stack forces semilinear support}
+\lead{Machines}In a finite machine, each nonterminal state chooses one input stream. The next state is a deterministic function of the state and the fresh flip. A block machine reads the same finite schedule on each attempt, then reports a label or restarts. A stack machine has finite control and alphabet, sees the top symbol and uses bounded rewrites. All samplers must halt almost surely on their stated domains. The output law is the only observable we require them to preserve.
+
+For the necessity argument we can even allow a finite transition table of semialgebraic probabilities in the biases. The construction will use only raw flips.
+
+\lead{From stack to algebraicity}Drain the stack on output, preserving the label in the control. For controls $a,b$ and symbol $X$, let $P_{aXb}$ be the probability that the process removes $X$ and all symbols generated in its place, first exposing the untouched suffix in control $b$. A replacement of $X$ by $YZ$ in control $c$ contributes its transition probability times
+\[
+                  \sum_d P_{cYd}P_{dZb}.
+\]
+Pops give constants. Longer replacements give finite sums of products. Iteration of this nonnegative polynomial system from zero sums return trees of bounded height. Taking the limit gives the least nonnegative solution, since every finite return has finite height. This is the return calculation of \src{https://www.pure.ed.ac.uk/ws/files/17904331/Esparza_Kucera_ET_AL_2006_Model_Checking_Probabilistic_Pushdown_Automata.pdf\#page=11}{Esparza, Ku\v{c}era and Mayr, Theorem 3.5}.
+
+Leastness is first-order over the ordered reals. Real quantifier elimination therefore gives a semialgebraic graph for each output probability. Restrict the given open set to a box avoiding every $x_i=1/2$. Each $x_i\mapsto z_i$ has a semialgebraic inverse there, and division by the nonzero prefactor gives a semialgebraic graph for each $G_j$ on a nonempty open box.
+
+A graph of a function has empty interior in the space with one more coordinate. In a description by finitely many polynomial sign tests, at each graph point at least one nonzero test polynomial must vanish, or all signs would persist on a neighborhood. The product of all nonzero test polynomials supplies a nonzero polynomial relation. Since the series converge normally on the open unit polydisk, real analytic continuation yields the relation at the origin as a formal series.
+
+\lead{From algebraicity to the sets}In characteristic zero, differentiation preserves a finite algebraic field extension of the rational function field. Thus each algebraic series is D-finite, meaning its partial derivatives span a finite-dimensional vector space over the rational function field. The coefficients of $G_j$ are zero or one. Apply \src{https://arxiv.org/pdf/2202.00415\#page=4}{Bell and Smertnig, Theorem 1.3}, with multiplicative group $\{1\}$. D-finiteness forces a partition of the support into finitely many simple linear sets. This proves necessity.
+
+\lead{Why the distribution matters}A pushdown machine might use a completely different algorithm from the one defining $L$. A lower bound for recognizing the original sequence of outcomes would leave that possibility open. The algebraic argument applies to the distribution of the output of any such machine.
+
+\page{3}{One denominator for all output labels}
+By \src{https://arxiv.org/pdf/2202.00415\#page=6}{Bell and Smertnig, Propositions 2.2 and 2.3}, semilinear sets are closed under complement and admit disjoint simple decompositions. Index the pieces of all labels together by $h$. Write their sets as
+\[
+        C_h=u_h+\sum_{v\in V_h}\N v ,
+\]
+where the period vectors in $V_h$ are nonzero and linearly independent over the rationals. Independence gives unique multiplicities within a piece. Disjointness prevents counting a vector twice across pieces. Thus the probability of piece $h$ is
+\[
+ b_h(z)=\frac{z^{u_h}\prod_i (1-z_i)}{\prod_{v\in V_h}(1-z^v)}.
+\]
+The same identity without the numerator prefactor proves rationality of each $G_j$.
+
+\lead{Cancellation}Let $E$ be the set of coordinate unit vectors, $T_h=V_h\setminus E$, and $V=\bigcup_h T_h$. Use one factor for each distinct vector, even when it occurs in several pieces. For an integer $a\ge1$ define
+\[
+ D_a(z)=\prod_{v\in V}(1-z^{av}),\qquad
+ c_h(z)=z^{u_h}\prod_{e\in E\setminus V_h}(1-z^e).
+\]
+The desired one-attempt mass for piece $h$ is
+\[
+ w_h=D_a b_h
+ =c_h\prod_{v\in T_h}\left(\sum_{q=0}^{a-1}z^{qv}\right)
+                    \prod_{v\in V\setminus T_h}(1-z^{av}).
+\]
+Use the remaining mass $1-D_a$ for retry. These expressions sum identically to one. Each $w_h$ is a sum of products of probabilities of finite events. The key issue is realizing the entire list at once with a deterministic rule, since different events may overlap.
+
+\lead{A schedule}A logical trial on arm $i$ has bias $z_i$. The event with probability $z^v$ requires successes on $v_i$ trials from each arm. Taking its complement realizes $1-z^v$. The retry event is the complement of an intersection of such complements on disjoint blocks. Put $t_i=\sum_{v\in V}v_i$ and choose
+\[
+ m_i=\max\left\{ a t_i,\ \max_h
+       \left(1+u_{hi}+a t_i-\sum_{v\in V_h}v_i\right)\right\}.
+\]
+Expand the finite sums in $w_h$. Each summand fits on this schedule, using disjoint logical trials for its factors. Indeed a present nonunit period needs at most $(a-1)v_i$ successes instead of $av_i$ trials. A present unit cancels one prefactor. Ignore unused trials. Retry fits too. We next convert these overlapping tests into a partition of actual words.
+
+\page{4}{Reassigning words without a random selector}
+\lead{Lemma}On a common finite schedule, let a finite list of events have total probability one for every choice of independent logical biases in $(0,1)^k$. The events may overlap. A deterministic labeling of all words realizes their individual probabilities simultaneously, including at the boundary.
+
+\lead{Proof}Group words by their vector $r$ of success counts. Every word in this class has probability
+\[
+       W_r(z)=\prod_i z_i^{r_i}(1-z_i)^{m_i-r_i}.
+\]
+Write $n_{hr}$ for the number of words in event $h$ in this class, counting the expanded summands as separate events. By the hypothesis,
+\[
+ \sum_{r}\left(\sum_h n_{hr}-\prod_i {m_i\choose r_i}\right) W_r(z)=0.
+\]
+Set $z_i=y_i/(1+y_i)$ and multiply by $\prod_i(1+y_i)^{m_i}$. The result is a polynomial in distinct monomials $y^r$, zero on the positive orthant. All coefficients vanish. Thus in each class the requested integers sum exactly to its size. Assign that many distinct words to each event, independently of the biases. The mass identities are polynomial and include boundary inputs. \hfill$\square$
+
+\lead{Completing Theorem 1}The rational identities on page 3 hold on the entire logical open cube. Apply the lemma. Merge events with the same output label. For raw inputs implement every logical trial by HT. Conditional on acceptance the output probability is exactly $B_j$. More explicitly the probability of $n$ retries followed by $j$ is $(1-D_a)^n D_a B_j$.
+
+Write $R=|V|$ and $M=\sum_i m_i$. Since $z_i\le1/4$, uniformly over the closed raw cube,
+\[
+ D_a\ge\prod_{v\in V}(1-4^{-a\|v\|_1})\ge1-R4^{-a}.
+\]
+The first bound is positive for every $a$ and attained when all raw coins are fair. Choose $a$ with $R4^{-a}\le1/2$. Each attempt uses $2M$ flips, so the chance of needing more than $2Mn$ flips is at most $2^{-n}$ and the mean is at most $4M$. If $M=0$ the constant label is immediate. This is a finite machine, hence also a one-stack machine. The equivalence follows.
+
+\lead{Ordinary geometric counts}If the logical coins themselves are provided with biases $z_i<1$, the block construction still works without HT. The same proof gives a uniform exponential tail on compact subsets of this domain. A global tail bound near $z_i=1$ is not asserted.
+
+\page{5}{A mean cost independent of the partition}
+The schedule above can be long. A finite prefix followed by a different block sampler gives a cost bound depending only on the number of inputs and the requested slack. This changes the sampler's memory requirements.
+
+\lead{Proof of Theorem 2}Choose an integer $N\ge1$. Simulate each count directly up to $N$ successes, recording $c_i=\min(L_i,N)$. In a pair test, stop immediately if the first flip is tails. The first test costs $1+x_i$ in expectation and starts another with probability $x_i(1-x_i)$. Hence the expected prefix cost on this arm is at most
+\[
+ \frac{1+x_i}{1-x_i(1-x_i)}\le 1+\frac{2}{\sqrt3}.
+\]
+With $K=1+2/\sqrt3$, the slack after multiplying by the denominator is exactly $K(x_i+1-\sqrt3)^2$. If no count reaches $N$, look up the answer. Otherwise the overflow coordinates $U=\{i:c_i=N\}$ have independent, fresh geometric overshoots. The probability of ever entering this branch is at most $k4^{-N}$.
+
+\lead{Uniform control of the remaining problem}Fix an observed $c$. In every original piece split each period multiplier into the cases $0,\ldots,N-1$ and $N+\N$. Insert the fixed choices and the lower bounds into the base $u'_h$. Every coordinate touched by a still free period is already at least $N$, as periods are nonnegative integer vectors. Consequently $\min(u'_h,N)$ computed coordinatewise decides the entire subpiece's capped vector.
+
+Keep exactly the subpieces with capped vector $c$. Delete the fixed coordinates and subtract $N$ from the retained base coordinates. Each surviving free period vanishes on the deleted coordinates, so projection preserves its linear independence. The resulting pieces partition $\N^U$ disjointly by the original uniqueness and the fixed observed coordinates.
+
+Only projections of the original periods can occur, even as $N$ grows. The number of distinct periods is bounded independently of $N$, and the projected offsets are $O(N+1)$ coordinatewise. The schedule on page 3 therefore has size $O(N+1)$ with a single fixed scale sufficient for every branch. Its expected raw cost is at most $C(N+1)$ for a partition-dependent constant $C$.
+
+Thus the overall mean is at most $kK+Ck(N+1)4^{-N}$. Choose $N=O(1+\log(1/\epsilon))$ for small $\epsilon$. There are at most $(N+1)^k$ capped vectors. Each fallback decision tree needs at most $2^{O(N+1)}$ states and restarts at its own root. The prefix itself also fits this bound. This proves the polynomial size assertion for fixed data. Each resulting machine still has a uniform exponential tail.
+
+\lead{Example of the tradeoff}For the comparison with three outputs on page 6, the four-flip block accepts with probability $15/16$ at two fair inputs, giving mean $64/15$. A cap of two in our compiler decreases the mean to $19/5$ while increasing the state count from 9 to 87. The latter mean comes from solving the linear first-step equations of the emitted graph. Neither construction is claimed optimal. \hfill$\square$
+
+\page{6}{Examples, restrictions and computational checks}
+\lead{Order}For $L_1\ge L_2$ the two pieces have period sets $\{(1,0),(1,1)\}$ and $\{(0,1),(1,1)\}$, with offsets $(0,0)$ and $(0,1)$. At scale one there is one logical trial per arm. The three masses are
+\[
+       w_{\rm yes}=1-z_2,\qquad w_{\rm no}=z_2(1-z_1),
+       \qquad w_{\rm retry}=z_1z_2.
+\]
+Try arm two first and accept on failure. Otherwise try arm one, rejecting on failure and restarting on success. This optional short circuit saves flips over a fixed block. The fixed-block implementation below always reads the whole schedule.
+
+\lead{A sharp negative control}The graph $\{(n,n^2):n\in\N\}$ contains no infinite arithmetic ray, whereas every infinite semilinear set does. Thus no one-stack machine can return the indicator with the correct probability on any open input box. Two stacks suffice by direct counting and arithmetic. The same reasoning applies to the synchronized powers $(2^n,3^n,5^n)$ by projecting to the first coordinate.
+
+\lead{Shared rates}Take one vector of each total degree $d$, namely $(d,0)$ for powers of two and $(0,d)$ otherwise. This set is nonsemilinear by restriction to the first axis. Yet at $z_1=z_2=z$ the series reduces to $1/(1-z)$ and the target is $1-z$. A single tied parameter can erase the support information.
+
+\lead{Implementation}The supplied compiler checks linear independence, uses integer linear arithmetic to exclude overlaps, and checks coverage by exact polynomial balance. For each desired mass $\sum_d c_d z^d$, its class-$r$ word count is
+\[
+     \sum_{d\le r} c_d \prod_i {m_i-d_i\choose r_i-d_i}.
+\]
+This follows by expanding the unused factors $(z_i+(1-z_i))^{m_i-d_i}$. Split the counts down a binary tree and merge equal subgraphs. The following are emitted sizes at scale one, without any minimality claim.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Test & Flips per block & Transient states & Least acceptance\\
+\midrule
+Parity of one count                  &4&8&$15/16$\\
+Two-count order                      &4&8&$15/16$\\
+Three-way comparison                 &4&9&$15/16$\\
+Compare $L_2$ with $2L_1$            &6&15&$63/64$\\
+$(L_1+L_2)\bmod 3$                   &12&76&$3969/4096$\\
+First minimizer among three counts   &6&15&$63/64$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\page{7}{Discounting an unbounded count}
+\lead{Theorem 3}Let $L$ have independent geometric counts with continuation rates $0\le p_i\le q<1$. Give the machine access to those coins and a second set of independent coins with arbitrary biases $0\le t_i\le1$. For a finite semilinear labeling $a$, a single deterministic block sampler can return each label $j$ with probability
+\[
+       \Exp\left[{\bf1}_{a(L)=j}\prod_i t_i^{L_i}\right].
+\]
+It returns a separate loss symbol with the remaining mass. Its retry probability is uniformly less than one for fixed $q$. This includes $t_i=0$ and $t_i=1$, with $0^0=1$. The machine uses fresh flips and never reads a bias.
+
+\lead{Proof}Set $y_i=p_it_i$ and $F(p)=\prod_i(1-p_i)$. If $B_j$ denotes the ordinary label probability in logical rates, the requested mass is $F(p)B_j(y)/F(y)$. Let the construction on page 3 at scale one for rates $y$ have denominator $D(y)$ and virtual label masses $w_j(y)=D(y)B_j(y)$. Use the following one-attempt masses.
+\[
+\begin{array}{ll}
+\text{label }j & F(p) w_j(y)\\
+\text{loss}    & D(y)\big(F(y)-F(p)\big)\\
+\text{retry}   & 1-D(y)F(y)
+\end{array}
+\]
+A logical success of bias $y_i$ requires both flips to succeed. With the same flips on each arm, no $p_i$ successes implies no $y_i$ successes. The difference in the loss row therefore has a finite event realization. Retry is a complement on disjoint trials. The rows sum identically to one, so page 4 gives a deterministic table. Every denominator factor and every factor in $F(y)$ is at least $1-q$. Acceptance is at least $(1-q)^{|V|+k}$. Summing retries proves the claim. \hfill$\square$
+
+\lead{A check at fair input}For a raw fair coin, $p=1/4$. Let the label be parity and use $t=1/2$. The machine gives
+\[
+   \Prob(\text{even})=\frac{1-p}{1-(pt)^2}=\frac{16}{21},\qquad
+   \Prob(\text{odd})=\frac{2}{21},\qquad \Prob(\text{loss})=\frac17.
+\]
+This measures survival through an unknown number of steps. A loss is an observed outcome. Confusing it with an internal retry would normalize away part of the signal.
+
+\lead{Multiple measurements}Any finite vector of integer affine threshold decisions on the same counts has a semilinear joint labeling. A single draw preserves their joint distribution, including correlations. Applying Theorem 3 to this vector measures each joint outcome under survival weighting. Neither result supplies a finite exact estimator of an arbitrary unbounded reward.
+
+\lead{An adaptive comparator}Test the two runs in rounds, checking survival after each HT. If one stops first, remember the order and finish the other run to check survival. Return loss on the first failed survival coin. The resulting 14-state table uses at most
+\[
+ 2\max_{0\le x\le1}\frac{1+x+x(1-x)}{1-x(1-x)}
+      =4(1+\sqrt7)/3<5
+\]
+flips in expectation. Each trial reads a first flip, a second on heads, and a survival coin on HT. Ignoring early loss gives the bound, attained at $x=\sqrt7-2$ and certain survival. The compiled fixed block uses 114 states and at least 12 flips. The adaptive table was checked separately at 256 rational input vectors.
+
+\page{8}{Two constructive arguments checked in Lean}
+\lead{Disjoint decomposition}Mathlib supplies a cover by proper linear sets whose periods are independent, but the pieces can overlap. For the forward direction we give a separate disjointification proof. For a piece $u+V\N^r$, take a rational left inverse $A$ of $V$. Membership is equivalent to
+\[
+       A(x-u)\in\N^r,\qquad VA(x-u)=x-u.
+\]
+Clear denominators in each test. An affine integer form belongs to $m\N$, $m>0$, exactly when it equals $mn$ for a unique $n\in\N$. Its complement splits disjointly into negative values and positive remainder classes. These tests and their complements admit finite disjoint covers by projections of nonnegative equation systems with unique witnesses. Intersections pair witnesses. A union uses the second set only outside the first.
+
+For each lifted solution set $S$, if $a,a+v\in S$ then $x\in S$ exactly when $x+v\in S$ for nonnegative $x$. For infinite $S$, Dickson's lemma supplies such a pair with $v\ne0$. Each point lies on exactly one ray starting in $S$ at a point $b$ with some $b_i<v_i$. Order the coordinate tests and take the first failure. Translate away the preceding lower bounds and fix that coordinate to each possible smaller value. Induction on the number of unfixed coordinates decomposes these disjoint slices. Restoring the ray and projecting injectively preserves uniqueness of the period coefficients.
+
+\lead{A one-input converse without the support theorem}Write $z=x(1-x)$ and $F_n(x)=\sum_{j\ge0}a_{n+j}z^j$ for a binary indicator sequence. Suppose $P=QF_0$ on $0<x<1$ for real polynomials in $x$, with $Q(1/2)\ne0$. A finite raw block gives this identity by summing accepted words and clearing retry and $1-z$.
+
+The shifted tails satisfy $F_n=a_n+zF_{n+1}$ and $0\le F_n\le2$. Starting from $P_0=P$, each $P_n-Qa_n$ vanishes at both endpoints by continuity and the tail bound. Thus
+\[
+     P_{n+1}=(P_n-Qa_n)/z=QF_{n+1}
+\]
+is polynomial of degree at most $D=\max(\deg P,\deg Q)$. Two identical windows of $D+1$ bits force the corresponding polynomials to agree, since their difference is divisible by $z^{D+1}$. At $x=1/2$ the first bit is uniquely determined by the value of $F_n$ because the rest contributes at most $1/2$. Subtraction and division recover equality of all following bits. A repeated window gives ultimate periodicity.
+
+Setting the other raw biases to zero gives the same obstruction on every coordinate axis. This uses the closed-cube block hypothesis. The argument does not establish necessity for pushdown simulation on an interior box.
+
+\page{9}{A direct obstruction from isolated points}
+\lead{Theorem 4}Suppose a label has support $A\subseteq\N^k$. Fix a coordinate $i$. For every integer $B\ge0$, suppose there is $v\in A$ with $v_i\ge B$ and
+\[
+       A\cap\{t:\ \max_j |t_j-v_j|\le B\}=\{v\}.
+\]
+No one-stack machine driven by raw flips and deterministic rewrites can match even this label's probability throughout a nonempty open region of the cube. The other output probabilities are unrestricted.
+
+\lead{Why this matters}For $A=\{(n,n^2):n\in\N\}$ both axis tests see only the origin. The second coordinate separates successive points by gaps growing to infinity. The test also covers any sequence with one point per perfect square in a fixed coordinate, regardless of the other coordinates. Replacing squares by powers of two gives the synchronized example on page 6.
+
+\lead{Proof}Let $f=\sum_{v\in A}z^v$. The stack argument on page 2 makes $f$ algebraic. Write $\theta=z_i\partial_{z_i}$. This derivation preserves the rational function field $K=\mathbb R(z_1,\ldots,z_k)$ and extends uniquely to its finite extension $K(f)$ in characteristic zero. All $\theta^n f$ therefore lie in one finite-dimensional space over $K$. Clear denominators in a linear dependence to obtain
+\[
+              \sum_{n=0}^d P_n(z)\theta^n f=0,\qquad
+              [z^v]\theta^n f=v_i^n {\bf1}_{v\in A}
+\]
+with polynomials $P_n$ not all zero.
+
+Fix a monomial $z^u$ occurring in some $P_n$. Choose $B$ larger than every coordinate of every exponent appearing in these polynomials, and take an isolated $v$ as in the hypothesis. A term contributing at $u+v$ has $w+t=u+v$, where $z^w$ occurs in a multiplier and $t\in A$. Every coordinate of $t-v=u-w$ has absolute value at most $B$, so $t=v$ and $w=u$. Consequently
+\[
+                     \sum_{n=0}^d ([z^u]P_n)\,v_i^n=0 .
+\]
+The same nonzero one-variable polynomial has roots with unbounded $v_i$. This contradiction proves the theorem. \hfill$\square$
+
+\lead{Scope}The Lean proof goes from finite transitions to this impossibility without invoking the general support theorem. The isolation criterion alone does not classify all supports. For instance, a full row at each square height has neighbors along the row.
+
+\page{10}{Relation to earlier work and verification}
+\lead{Prior art}Mossel and Peres \cite{mp} introduced the finite and pushdown comparison, the rational obstruction and the use of deterministic blocks. Nacu and Peres \cite{np} studied fast simulation. Paes Leme and Schneider \cite{multi} characterized multiparameter simulation without this memory restriction. Their counterexample \cite{counter} is a reason to check signs and integrality when multiple parameters vary. Our construction uses both sides of a partition and a shared set of period factors.
+
+The arithmetic implication is a direct application of Bell and Smertnig \cite{bs}. The stack step uses Esparza, Ku\v{c}era and Mayr \cite{ekm}. Recent preprints \cite{newton,stack} concern rational functions on an open simplex and one unknown coin, respectively. We do not assume their conclusions. The contribution proposed for review is the equivalence for an entire count partition, including a fixed-schedule construction valid on faces, and the uniform mean bound obtained by compiling the overshoots. Priority has not been established.
+
+\lead{What was checked}Lean proves the semilinear-to-block direction from Mathlib's definition, including disjoint decomposition and raw bit assignment. It proves the mean bound in a finite prefix and restart model, a polynomial bound on the space of raw histories, Theorem 3 and the one-input block converse. The formal construction may retain unit periods. It uses the same distributional identities with a different schedule.
+
+Lean proves Theorem 4 and the raw stack implication through formal D-finiteness, using \src{https://github.com/astrio-labs/forall-lean-eval}{Forall's real quantifier elimination proof}. The general stack converse in Lean takes the binary support implication of \cite{bs} as an explicit hypothesis. The executable has separate tests.
+
+The Python tests use exact polynomial interpolation on 14 ordinary machines, 35 residual cases and seven discounted machines. The discounted checks cover 6,304 grid points. Separate cyclic graph tests cover 136 rational input vectors. No independent human review or external submission is represented here.
+
+\begingroup
+\small
+\renewcommand{\refname}{\sffamily\large\color{ocean}References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\setlength{\parskip}{0pt}
+\bibitem{mp} E. Mossel and Y. Peres.
+\src{https://arxiv.org/abs/math/0304143}{New coins from old: computing with unknown bias}. 2005.
+\bibitem{np} S. Nacu and Y. Peres.
+\src{https://arxiv.org/abs/math/0309222}{Fast simulation of new coins from old}. 2005.
+\bibitem{multi} R. Paes Leme and J. Schneider.
+\src{https://arxiv.org/abs/2202.07216}{Multiparameter Bernoulli factories}. 2023.
+\bibitem{counter} R. Paes Leme and J. Schneider.
+\src{https://arxiv.org/abs/2606.29595}{Note on finite-automata Bernoulli factories for rational functions}. Preprint, 2026.
+\bibitem{bs} J. Bell and D. Smertnig.
+\src{https://arxiv.org/abs/2202.00415}{D-finite multivariate series with arithmetic restrictions on their coefficients}. 2023.
+\bibitem{ekm} J. Esparza, A. Ku\v{c}era and R. Mayr.
+\src{https://doi.org/10.2168/LMCS-2(1:2)2006}{Model checking probabilistic pushdown automata}. 2006.
+\bibitem{newton} C. D. Long.
+\src{https://hexagonmath.org/2612.01354v1}{A Newton polytope criterion for finite-state simulation on the open simplex}. Preprint, 2026.
+\bibitem{stack} C. D. Long.
+\src{https://hexagonmath.org/2612.01352v1}{A characterization of pushdown Bernoulli factories}. Preprint, 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

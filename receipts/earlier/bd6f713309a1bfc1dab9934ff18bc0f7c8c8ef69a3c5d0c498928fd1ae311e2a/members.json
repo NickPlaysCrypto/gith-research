@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "75c8a1245a62338770710398cfb5c0896c5cc0e4356ede8275a14de4a79f153a",
+        "event.json": "46f1c3a82ea0903ac1115638dc5c888c066cc2e8a3d3afebf9e61fd83ef64b0c"
+      },
+      "id": "46f1c3a82ea0903ac1115638dc5c888c066cc2e8a3d3afebf9e61fd83ef64b0c",
+      "index": 1,
+      "salt": "d1372bf97ed38eb5fbe453d58b3d26cc628c1c11f861ceb5a841b6b2695383e5",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "e525048cb1e24f192cdf134806186c6a66ef73b6cd63337da3e395ecdfab196e",
+      "a5cb325071236a771f8e9aaa63bdca30b62dc664a4b8fc1f580b3e52d5940ab7"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Factory.lean"
+    }
+  }
+]

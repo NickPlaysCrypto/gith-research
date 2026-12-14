@@ -1,0 +1,1177 @@
+{
+  "edition": "2026.12.14",
+  "status_labels": {
+    "formal": "Lean source",
+    "paper": "Working paper",
+    "method": "Reusable method",
+    "conditional": "Conditional result",
+    "negative": "Negative result",
+    "observation": "Observation",
+    "conjecture": "Conjecture",
+    "correction": "Correction",
+    "reported": "Reported result"
+  },
+  "records": [
+    {
+      "id": "quartic-257",
+      "section": "arithmetic",
+      "status": "paper",
+      "title": "Eight rational points at 257",
+      "claim": "The manuscript classifies the projective rational points on X⁴ + Y⁴ = 257 Z⁴ as the permutations and independent sign choices of [1,4,1] in the first two coordinates. It uses a two-cover descent and elliptic Chabauty. The rank step depends on Magma. Compare the [earlier public release](https://github.com/NickPlaysCrypto/fermat-quartic-257).",
+      "artifact": "papers/quartic257/quartic257.pdf",
+      "page": "findings/arithmetic.md#quartic-257"
+    },
+    {
+      "id": "quartic-2657",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "Changing the coefficient to 2657",
+      "claim": "The candidate list comes from [4,7,1] by signs and interchange. The local checks at 7 and 23 replay independently. The rank upper bound, singleton descent and exhaustion by elliptic Chabauty still rely on Magma. A rank calculation alone would leave the argument incomplete.",
+      "artifact": "papers/quartic2657-audit/AUDIT.md",
+      "page": "findings/arithmetic.md#quartic-2657"
+    },
+    {
+      "id": "quartic-abc",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "An explicit height bound from abc",
+      "claim": "Assume the rational abc inequality at exponent 5/4 with positive integer constant K. For a primitive off-axis solution of x⁴+y⁴=cz⁴ with c positive and fourth-power-free and z positive, 1024c⁵H⁴ ≤ K¹⁶rad(c)²⁰ where H is the largest absolute coordinate. The Lean proof takes abc as a hypothesis.",
+      "artifact": "formal/additional/DiagonalQuarticABC.lean",
+      "page": "findings/arithmetic.md#quartic-abc"
+    },
+    {
+      "id": "quartic-family",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "The remaining rank tests at 881 and 1297",
+      "claim": "The reported descent gave one class for each of 337, 641, 881 and 1297. For the latter two coefficients the proposed eight-point classifications require a rank-one plus-root cover. The family scan did not establish those ranks.",
+      "artifact": "notes/extra/quartic-family-scan/RESULT.md",
+      "page": "findings/arithmetic.md#quartic-family"
+    },
+    {
+      "id": "quartic-secant",
+      "section": "arithmetic",
+      "status": "observation",
+      "title": "A repeated gap ratio gives equal sums",
+      "claim": "Two positive cross-side charts with ratio 5/27 produced 3790962⁴ + 21721639⁴ = 11748057⁴ + 21246674⁴. Arithmetic replay confirms the equality. Historical priority is unknown.",
+      "artifact": "checks.py",
+      "page": "findings/arithmetic.md#quartic-secant"
+    },
+    {
+      "id": "erdos-542",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "A finite interval in Erdős 542",
+      "claim": "For 12 ≤ n ≤ 250000 the associated LCM-free-set reciprocal sum is at most one. This archive includes the R3.H1 source and the upstream R3 reduction. Larger thresholds and official acceptance are separate issues.",
+      "artifact": "certificates/finite542/README.md",
+      "page": "findings/arithmetic.md#erdos-542"
+    },
+    {
+      "id": "digits",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "Encode a divisor tail in base expansions",
+      "claim": "The square and translated block construction turns tail selection into second-digit counts for square-free multipliers. At multiplier one it counts all digits in bases divisible by the chosen modulus. Distribution or moment bounds remain separate premises.",
+      "artifact": "formal/lean-methods/H1Methods/Arithmetic/DivisorRank.lean",
+      "page": "findings/arithmetic.md#digits"
+    },
+    {
+      "id": "quartic-fiber",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "The integer fourth-power fiber of 257",
+      "claim": "For arbitrary vector length, recording the counts of absolute values 1 through 4 gives 37 patterns after dropping zeros. Only two have at most 12 nonzero entries. For moves exchanging a fourth power for units, the two-term solution is isolated under every size cap from 2 through 256. This is a different problem from rational points.",
+      "artifact": "formal/structural-invariant",
+      "page": "findings/arithmetic.md#quartic-fiber"
+    },
+    {
+      "id": "quartic-maps",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Rigid transport of fourth powers",
+      "claim": "An integer linear map preserving the sum of fourth powers on all inputs must place each input coordinate with a fixed sign in a distinct output coordinate. Extra output dimensions are allowed. A candidate transport can be screened on basis vectors and pairs.",
+      "artifact": "formal/structural-invariant",
+      "page": "findings/arithmetic.md#quartic-maps"
+    },
+    {
+      "id": "fermat-descent",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "A strict bound on divisors of Fermat numbers",
+      "claim": "For n ≥ 2 and 1 < q < Fₙ dividing Fₙ = 2^(2^n) + 1, the 2-adic valuation of q−1 is strictly less than 2^(n−2). Together with the lower bound n+2 this excludes proper factors at n = 2, 3, 4 and forces valuation 7 at n = 5. It leaves larger indices open.",
+      "artifact": "formal/additional/Descent.lean",
+      "page": "findings/arithmetic.md#fermat-descent"
+    },
+    {
+      "id": "fermat-late",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Late powers give a coprimality test",
+      "claim": "If Fₙ is composite, n ≥ 2 and j+1 ≥ 2^(n−2), the late_coprime lemma rules out common prime factors with a^(2^j)+1. The restriction on j matters. The result constrains search methods without certifying primality.",
+      "artifact": "formal/additional/Descent.lean",
+      "page": "findings/arithmetic.md#fermat-late"
+    },
+    {
+      "id": "fermat-search",
+      "section": "arithmetic",
+      "status": "negative",
+      "title": "No factor in a bounded Fermat search",
+      "claim": "Eleven Fermat numbers remained unresolved after the reported contiguous search covering 40 billion candidate divisors in total. A separate sparse search tested 50,331,648 positions for F₃₃. A finite miss gives no evidence of a completed Pépin test.",
+      "artifact": null,
+      "page": "findings/arithmetic.md#fermat-search"
+    },
+    {
+      "id": "fermat-redundancy",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "Two divisor screens can be identical",
+      "claim": "Put q = k·2^s+1. For positive k,n,r,s with rs ≤ 2^(n−1), multiplying k^(2r)+2^(2^n−2rs) by the unit 2^(2rs) modulo q recovers Fₙ. Count the two tests as one constraint when combining filters.",
+      "artifact": null,
+      "page": "findings/arithmetic.md#fermat-redundancy"
+    },
+    {
+      "id": "fermat-norm",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "Recovering low bits of a norm",
+      "claim": "For the 24 embeddings indexed by units modulo 35, split into two doubling orbits. Five cyclic products followed by primitive projection give low norm bits. A separate bound is needed before a residue can identify the exact integer.",
+      "artifact": null,
+      "page": "findings/arithmetic.md#fermat-norm"
+    },
+    {
+      "id": "fermat-roots",
+      "section": "arithmetic",
+      "status": "observation",
+      "title": "Tangencies change the yield of an order screen",
+      "claim": "A slope-20 construction with tangencies at 5 and 7 gave 2,249 joint passes against 1,533 for the matched simple-root experiment. These are intermediate filter passes. The experiment found no divisor and does not estimate the probability of finding one.",
+      "artifact": null,
+      "page": "findings/arithmetic.md#fermat-roots"
+    },
+    {
+      "id": "fermat-signed",
+      "section": "arithmetic",
+      "status": "paper",
+      "title": "Sparsity of signed binary representations",
+      "claim": "For L = 2^n with n ≥ 2 and x²+y² = 1+2^L with x,y > 1, the draft bounds L by (k(k+1)/2+1)2^(k−1) if the two coordinates together use k signed powers of two. It allows repeated powers. The ordinary unsigned argument has a separate Lean development.",
+      "artifact": "notes/fermat/SIGNED.md",
+      "page": "findings/arithmetic.md#fermat-signed"
+    },
+    {
+      "id": "fermat-boundary",
+      "section": "arithmetic",
+      "status": "negative",
+      "title": "The first index of a printed recurrence",
+      "claim": "At n = 1 the printed strict interval 1 < q < 2^n is empty, yet F₁ = 5 is prime. This flags an endpoint in the [seed-6 discussion](https://arxiv.org/pdf/2104.04875v1#page=3). The observation does not address a revised range or another seed.",
+      "artifact": null,
+      "page": "findings/arithmetic.md#fermat-boundary"
+    },
+    {
+      "id": "sun-counterexample",
+      "section": "arithmetic",
+      "status": "reported",
+      "title": "A234504 at 232185",
+      "claim": "For n = 232185 the reported counterexample rules out positive k + m = n and 4φ(k) + φ(m) = 4e with 2^e−5 prime. There are 86,414 candidate exponents. Credit csjune for identifying the candidate. See [the problem and notes](https://lefttosolve.com/p/oeis-a234504) and [public evidence](https://github.com/NickPlaysCrypto/open-math-agents/tree/4a6757afd962d84cb6d8f7316df8198b200f96f0/evidence/oeis-a234504). This edition reran the small replay only. No official acceptance is asserted.",
+      "artifact": "certificates/divisors/replay",
+      "page": "findings/arithmetic.md#sun-counterexample"
+    },
+    {
+      "id": "sun-compression",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "Replace modular powers with progression covers",
+      "claim": "A divisor-progression cover reduced the remaining Fermat checks from 9,768 to 7,028. Short cycles then replaced another 53 witnesses. The generator retains 6,975 long witnesses comprising 733,276,618 squarings. The savings count arithmetic operations, not elapsed time.",
+      "artifact": "certificates/divisors/replay",
+      "page": "findings/arithmetic.md#sun-compression"
+    },
+    {
+      "id": "sun-cycle",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Extract factors from a failed short order",
+      "claim": "For n > 1, x,r positive, x^r = 1 modulo n and x^((n−1) mod r) ≠ 1 modulo n, some k < r yields a proper factor through gcd(x^k−1,n). A short periodic orbit can supply information beyond a compositeness test.",
+      "artifact": "certificates/divisors",
+      "page": "findings/arithmetic.md#sun-cycle"
+    },
+    {
+      "id": "sun-pool",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Factorial cost of a shared witness",
+      "claim": "If a positive integer has a nontrivial gcd with each of s pairwise coprime targets, it is at least (s+1)!. Separate the pairwise-coprimality check for any concrete input list from this general obstruction. Large or structured witnesses remain possible.",
+      "artifact": "certificates/divisors",
+      "page": "findings/arithmetic.md#sun-pool"
+    },
+    {
+      "id": "sun-circuit",
+      "section": "arithmetic",
+      "status": "reported",
+      "title": "A threshold for a factorial multiple",
+      "claim": "A depth-3,103 arithmetic certificate gives a positive multiple of 83,868! that misses 83,869!. A divisor of the base supplies 31 further exponents in the associated experiment. Depth is measured in the stated circuit model.",
+      "artifact": "certificates/divisors",
+      "page": "findings/arithmetic.md#sun-circuit"
+    },
+    {
+      "id": "sun-products",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "A symbolic obstruction to product certificates",
+      "claim": "The family 2^b X^a − 5 with positive a admits an Eisenstein argument at 5. A numerical product identity after specialization may still use coefficient carries. The distinction matters when attempting to turn numerical identities into general factorization proofs.",
+      "artifact": "certificates/divisors/Symbolic.lean",
+      "page": "findings/arithmetic.md#sun-products"
+    },
+    {
+      "id": "suffix",
+      "section": "arithmetic",
+      "status": "reported",
+      "title": "A second suffix sieve for A217157",
+      "claim": "A fixed modulus of 2,048,000,000,000 left 76 of 119 residual classes in the local reduction. A separate decimal sweep tested five million lifts. Surviving classes leave the full problem open.",
+      "artifact": "https://lefttosolve.com/p/oeis-a217157",
+      "page": "findings/arithmetic.md#suffix"
+    },
+    {
+      "id": "geometric",
+      "section": "sampling",
+      "status": "paper",
+      "title": "Which geometric counts can finite machines sample?",
+      "claim": "On independent coin streams count consecutive HT pairs before the first other pair. The paper proposes equivalence between a semilinear label partition, finite-state simulation on the closed cube and one-stack simulation on an open box. The constructive direction is formalized. The general converse still uses written arguments.",
+      "artifact": "papers/count-factories/count-factories.pdf",
+      "page": "findings/sampling.md#geometric"
+    },
+    {
+      "id": "tiles",
+      "section": "sampling",
+      "status": "formal",
+      "title": "Disjoint tiles for a semilinear sampler",
+      "claim": "Starting from a semilinear set, split overlapping covers into disjoint simple pieces. A vector has a unique tile and unique generator multiplicities. This prevents double counting when different accepting paths would represent the same outcome.",
+      "artifact": "formal/count-factories/Tiles.lean",
+      "page": "findings/sampling.md#tiles"
+    },
+    {
+      "id": "stack",
+      "section": "sampling",
+      "status": "conditional",
+      "title": "Where the stack argument stops",
+      "claim": "For raw coin and deterministic transitions the formal argument reaches a D-finiteness criterion. The general passage from D-finiteness to semilinearity uses external results. Allowing semialgebraic transitions is a further written extension.",
+      "artifact": "formal/count-factories/DFinite.lean",
+      "page": "findings/sampling.md#stack"
+    },
+    {
+      "id": "discount",
+      "section": "sampling",
+      "status": "method",
+      "title": "Distinguishing losses from retries",
+      "claim": "A discounted label probability can represent survival through a random number of steps. Treat a loss as an observable outcome. Routing it back into the sampler instead changes the normalization and can hide a failed conservation identity.",
+      "artifact": "formal/count-factories/Discount.lean",
+      "page": "findings/sampling.md#discount"
+    },
+    {
+      "id": "planck",
+      "section": "sampling",
+      "status": "conditional",
+      "title": "Two widths of a blackbody spectrum",
+      "claim": "Assuming complex Schanuel, the draft argues that the relative full widths at half maximum in frequency and wavelength are algebraically independent even after iterating algebraic functions, exponentials, logarithms and Lambert W. The relative widths start 1.507780209 and 1.203766122. The included algebraic lemmas do not resolve Schanuel.",
+      "artifact": "notes/schanuel/README.md",
+      "page": "findings/sampling.md#planck"
+    },
+    {
+      "id": "root-count",
+      "section": "sampling",
+      "status": "conditional",
+      "title": "Counting branches in implicit exponential equations",
+      "claim": "For a nonzero solution of irreducible P(x,exp(x)) over algebraic numbers, a proposed Schanuel argument reads off the minimum allowed level from the larger distinct finite root count of the two end coefficients. Peak-dependent coefficients need a separate argument.",
+      "artifact": "formal/schanuel-spectra/RootCount.lean",
+      "page": "findings/sampling.md#root-count"
+    },
+    {
+      "id": "honeycomb",
+      "section": "strips",
+      "status": "paper",
+      "title": "Boundary ranks for honeycomb matchings",
+      "claim": "At unit activities on a cylinder of N two-site cells, the preprint derives a divisor formula for the dihedral transfer rank. With its stated boundary weights, recurrence order in half-height matches that rank in finite-field tests for 2 ≤ N ≤ 19. The all-width lower bound is weaker.",
+      "artifact": "papers/honeycomb-boundary/honeycomb.pdf",
+      "page": "findings/strips.md#honeycomb"
+    },
+    {
+      "id": "honeycomb-pressure",
+      "section": "strips",
+      "status": "observation",
+      "title": "A signed trial at bond dimension twelve",
+      "claim": "The exact checks put the signed trial lower bound within 6.44 × 10⁻³⁷ nats per vertex of the reference upper endpoint. The replay encloses trial rates and takes the reference as input. The strict gap argument for nonnegative periodic trials has different hypotheses.",
+      "artifact": "papers/honeycomb-boundary/supplement",
+      "page": "findings/strips.md#honeycomb-pressure"
+    },
+    {
+      "id": "honeycomb-bond",
+      "section": "strips",
+      "status": "paper",
+      "title": "A width-independent representation costs exponentially",
+      "claim": "The boundary after m rows in the honeycomb model needs periodic bond dimension 2^m for exact representation simultaneously at every circumference. Fixing a single circumference changes the question. See the transverse construction in the paper.",
+      "artifact": "papers/honeycomb-boundary/honeycomb.tex",
+      "page": "findings/strips.md#honeycomb-bond"
+    },
+    {
+      "id": "honeycomb-turns",
+      "section": "strips",
+      "status": "conjecture",
+      "title": "Two interacting excursions at slope 1/5",
+      "claim": "A draft predicts unbounded rank as two excursion heights vary. Finite intervals support rank at least ten. The Toeplitz approximation concerns two excursions. Positive path subclasses alone cannot recover a signed jump.",
+      "artifact": "notes/excursions/RANK.md",
+      "page": "findings/strips.md#honeycomb-turns"
+    },
+    {
+      "id": "honeycomb-inverse",
+      "section": "strips",
+      "status": "negative",
+      "title": "Extrapolation from directional jumps is unstable",
+      "claim": "Two synthetic continuations satisfying 13 interval constraints and the same extra selected value differ by a factor exceeding 357,748 at index 50. A successful prediction at slope 1/13 therefore leaves the underlying signed spectrum ambiguous.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral",
+      "page": "findings/strips.md#honeycomb-inverse"
+    },
+    {
+      "id": "honeycomb-atom",
+      "section": "strips",
+      "status": "conditional",
+      "title": "Bounding a single negative spectral atom",
+      "claim": "Assuming one negative atom in weight and nonnegative rates, a polynomial-square annihilator restricts its rate to (0.00287, 0.01538) for the fitted data. A support cap of 1/4 is an additional hypothesis for the forecast at slope 1/12.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral/Atom.lean",
+      "page": "findings/strips.md#honeycomb-atom"
+    },
+    {
+      "id": "honeycomb-operator",
+      "section": "strips",
+      "status": "conjecture",
+      "title": "A half-line operator for directional differences",
+      "claim": "For fixed numerator and excess the draft predicts eventual polynomials on residue classes. The proposed leading operator has diagonal −6,−8,−8,… and unit off-diagonals. Extending the prediction to an unbounded Hankel rank requires an activity exception analysis.",
+      "artifact": "notes/fans/SPECTRUM.md",
+      "page": "findings/strips.md#honeycomb-operator"
+    },
+    {
+      "id": "dimer-growth",
+      "section": "strips",
+      "status": "formal",
+      "title": "Superpolynomial order along widths 3^k−1",
+      "claim": "For shared-vacancy double dimers at any positive ratio of odd integers, including one, the least eventual recurrence order eventually exceeds every prescribed real polynomial along these widths. The Lean development postdates the narrower verification statement in the working paper.",
+      "artifact": "formal/dimer-width/DimerParity.lean",
+      "page": "findings/strips.md#dimer-growth"
+    },
+    {
+      "id": "dimer-width",
+      "section": "strips",
+      "status": "formal",
+      "title": "A lower bound for every positive activity",
+      "claim": "On a width-w open rectangle, cut imbalance changes by at most one per column. First-arrival masks and a Gram argument force order at least floor(w/2)+1 for every eventual homogeneous constant-coefficient recurrence in length.",
+      "artifact": "formal/dimer-width/DimerStrip.lean",
+      "page": "findings/strips.md#dimer-width"
+    },
+    {
+      "id": "dimer-small",
+      "section": "strips",
+      "status": "observation",
+      "title": "Exact orders at unit weight",
+      "claim": "Widths one through six give orders 2, 3, 10, 21, 76 and 213 by modular independence and integer annihilation. These small-width computations have different hypotheses from the generic-activity bounds.",
+      "artifact": "papers/dimer-width/bilayer.pdf",
+      "page": "findings/strips.md#dimer-small"
+    },
+    {
+      "id": "dimer-generic",
+      "section": "strips",
+      "status": "conditional",
+      "title": "When a generic order bound applies",
+      "claim": "The quadratic reduction assumes StanleyEven. The exponential reduction additionally requires independent square classes. Separate certificates give generic lower bounds 3, 3, 9, 9 and 19 at widths two through six. The finite exceptional set can depend on width.",
+      "artifact": "formal/dimer-width/DimerBounds",
+      "page": "findings/strips.md#dimer-generic"
+    },
+    {
+      "id": "parity",
+      "section": "strips",
+      "status": "formal",
+      "title": "When every boundary state is needed",
+      "claim": "For each positive width w a pattern of row labels 1 and 2 gives least eventual recurrence order exactly 2^w for the open monomer–dimer grid. Existence of a pattern leaves the behavior of a prescribed homogeneous labeling separate.",
+      "artifact": "formal/parity-strips",
+      "page": "findings/strips.md#parity"
+    },
+    {
+      "id": "cubic",
+      "section": "strips",
+      "status": "conditional",
+      "title": "A lower endpoint for the cubic dimer entropy",
+      "claim": "The submitted calculation reports 0.4497599113 per vertex. The formal transfer argument uses explicit graph identifications, numerical hypotheses and the entropy limit. Check those inputs separately before using the endpoint. See [the submission](https://github.com/lefttosolve2/open-math-agents/pull/278476).",
+      "artifact": "formal/dimer-width/DimerTransfer",
+      "page": "findings/strips.md#cubic"
+    },
+    {
+      "id": "boundary-states",
+      "section": "strips",
+      "status": "method",
+      "title": "Check recurrences on a full boundary vector",
+      "claim": "The A358696 worked example keeps 20 exposed-row pairing states and tests an order-nine relation on the vector. Before compressing a different strip, compare continuation counts for short prefixes sharing the proposed boundary description.",
+      "artifact": "https://oeis.org/A358696",
+      "page": "findings/strips.md#boundary-states"
+    },
+    {
+      "id": "signatures",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Simultaneous lifting of event records",
+      "claim": "The five-type construction separates finite-depth feasibility from a single repetition valid at every depth. At modulus two the proposed first failed integral depth for L copies is three plus the largest power of two dividing L. The binomial formula was tested in 352 cases.",
+      "artifact": "papers/signature-lifting/2026-12-11-signature-lifting.pdf",
+      "page": "findings/lifting.md#signatures"
+    },
+    {
+      "id": "magnus",
+      "section": "lifting",
+      "status": "conjecture",
+      "title": "Growth of a repetition number",
+      "claim": "For partial projections of free groups the proposed law is Lₙ = Θ(n^k), with k counting obstruction primes. Horizontal Magnus coefficients give the lifting test in the paper. Do not infer the growth law for unrestricted projection systems.",
+      "artifact": "papers/signature-lifting/power-lifting.pdf",
+      "page": "findings/lifting.md#magnus"
+    },
+    {
+      "id": "latin",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Full lines and universal faces",
+      "claim": "The proposed maximum M(n) = n for n ≥ 4 concerns the full-line problem of Linial, Luria and Trakhtman. The universality construction allows at most three entries per line. The note treats support size, rank and denominators separately.",
+      "artifact": "papers/signature-lifting/tristochastic.pdf",
+      "page": "findings/lifting.md#latin"
+    },
+    {
+      "id": "census",
+      "section": "lifting",
+      "status": "observation",
+      "title": "A census at order five",
+      "claim": "For simple index-two and complementary index-three supports the reported count is 2,728 main classes and 25,509,317,760 labelled objects. Convolution and stabilizer checks supplement the finite Lean cases. Higher-order exclusions require separate computation.",
+      "artifact": "papers/signature-lifting/extensions.pdf",
+      "page": "findings/lifting.md#census"
+    },
+    {
+      "id": "packing",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Packing deficits in connected supports",
+      "claim": "The construction gives exact deficits 2/49 and 1/25 with connected support. For the base-five family the reported reconfiguration depth lies between q and q+27. The estimates depend on the permitted moves.",
+      "artifact": "papers/signature-lifting/packing.pdf",
+      "page": "findings/lifting.md#packing"
+    },
+    {
+      "id": "slim",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Binary margins with three layers",
+      "claim": "A proposed answer to Yu’s §7 uses fractional coloring clauses, mirror cycles and paths. The strengthened construction places each positive pair in two or three triangles and preserves a strictly positive witness. Compare the [earlier construction](../papers/signature-lifting/slim.pdf).",
+      "artifact": "papers/signature-lifting/binary.pdf",
+      "page": "findings/lifting.md#slim"
+    },
+    {
+      "id": "torsion",
+      "section": "lifting",
+      "status": "conjecture",
+      "title": "The same polytope with different torsion",
+      "claim": "The draft proposes simultaneous realization of a positive-dimensional rational affine polytope and a finite abelian group with a marked class. A rational face description can discard the integral obstruction needed for lifting.",
+      "artifact": "papers/signature-lifting/joint.pdf",
+      "page": "findings/lifting.md#torsion"
+    },
+    {
+      "id": "switch",
+      "section": "lifting",
+      "status": "paper",
+      "title": "A minimal switch with global consequences",
+      "claim": "Two binary margin instances differ by one rectangle switch. The proposed reduction encodes presentation triviality in homotopy equivalence and fundamental group isomorphism. The unchanged integral polytope alone cannot certify the topological claim.",
+      "artifact": "papers/signature-lifting/switch.pdf",
+      "page": "findings/lifting.md#switch"
+    },
+    {
+      "id": "rips",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Identical local profiles can hide different topology",
+      "claim": "Moving two labelled points changes four distances while preserving ranked distances at every point. The draft studies identical barcodes with different Rips homotopy behavior, motion planning and integral fibers. The complete geometric reduction remains a written argument.",
+      "artifact": "papers/signature-lifting/switch-applications.pdf",
+      "page": "findings/lifting.md#rips"
+    },
+    {
+      "id": "minimality",
+      "section": "lifting",
+      "status": "method",
+      "title": "Why fewer than four pairs do not suffice",
+      "claim": "Draw an edge for each changed distance. A leaf contradicts the fixed distance multiset at its vertex. A triangle cannot change all three values while preserving all three labelled multisets. This gives a quick obstruction before attempting a construction.",
+      "artifact": null,
+      "page": "findings/lifting.md#minimality"
+    },
+    {
+      "id": "odd-minor",
+      "section": "lifting",
+      "status": "formal",
+      "title": "Odd cycles and an integral cokernel",
+      "claim": "The 13m-square incidence minor has determinant 2^m and cokernel (ℤ/2ℤ)^m under the represented wiring assumptions. Triangular cofactors and alternating recurrence separate this statement from the cokernel of the whole matrix.",
+      "artifact": "formal/lean-methods/H1Methods/Switch/OddMinor.lean",
+      "page": "findings/lifting.md#odd-minor"
+    },
+    {
+      "id": "one-relation",
+      "section": "lifting",
+      "status": "conditional",
+      "title": "Identical finite models and undecidable soficity",
+      "claim": "The one-relation construction assumes a torsion-free non-sofic group and a torsion-free finitely presented group with undecidable word problem. It encodes the word problem while preserving finite solution tuples. The Lean implications leave existence of the required inputs separate.",
+      "artifact": null,
+      "page": "findings/lifting.md#one-relation"
+    },
+    {
+      "id": "repair-failure",
+      "section": "lifting",
+      "status": "negative",
+      "title": "Small triangle error need not imply small repair",
+      "claim": "For the two original wirings, the reported defect is 1/k while optimal worst-edge repair stays at 1/4 for k ≥ 2. Arbitrary amplification of the original local test cannot establish uniform repair.",
+      "artifact": "formal/signature-lifting-switch-adversarial",
+      "page": "findings/lifting.md#repair-failure"
+    },
+    {
+      "id": "walk-repair",
+      "section": "lifting",
+      "status": "paper",
+      "title": "A bounded walk test for finite labels",
+      "claim": "The path substitution uses walks of length at most 13. Closed walks of length at most 14 give a residual between optimal maximum repair and 14 times that value in the stated finite-label model. Extra faces can change the fundamental group.",
+      "artifact": "papers/signature-lifting/switch-contractible.pdf",
+      "page": "findings/lifting.md#walk-repair"
+    },
+    {
+      "id": "disk-repair",
+      "section": "lifting",
+      "status": "paper",
+      "title": "Recovering a triangle test on an enlarged graph",
+      "claim": "With the prescribed slot schedule, common disk fillings and cancelling prefixes give decoder constants 13 on the enlarged graph and 12 on disk edges. The sharpness construction tests the larger model. It does not repair the original counterexample without changing the graph.",
+      "artifact": "papers/signature-lifting/switch-review.pdf",
+      "page": "findings/lifting.md#disk-repair"
+    },
+    {
+      "id": "section",
+      "section": "lifting",
+      "status": "negative",
+      "title": "Why contractible path substitutions can fail",
+      "claim": "A fixed path substitution which flattened every finite assignment via contractible comparisons would force a section to a free group. The surviving marker invisible to all finite images obstructs such a section under the construction’s hypotheses.",
+      "artifact": "formal/signature-lifting-switch-review/Contractible.lean",
+      "page": "findings/lifting.md#section"
+    },
+    {
+      "id": "cutoff",
+      "section": "testing",
+      "status": "formal",
+      "title": "An inclusive bound for adaptive group testing",
+      "claim": "With exactly d marked sites out of n, each paid pool reports whether it meets the marked set. For 0 < d < n and 97n ≤ 262d, the reported optimal worst-case cost is n−1. The inclusive boundary matters at (97,262). The unrestricted Hu–Hwang–Wang conjecture remains open in this work.",
+      "artifact": "certificates/cutoff/Inclusive262.lean",
+      "page": "findings/testing.md#cutoff"
+    },
+    {
+      "id": "charge",
+      "section": "testing",
+      "status": "method",
+      "title": "Count replacements on one actual path",
+      "claim": "If nearest single and multiple cases require k ≥ 2 replacements, the exchange bound forces at least 2k later positive pools under its hypotheses. Charging incompatible paths together can overstate the bound. A continuation version charges extra siblings.",
+      "artifact": null,
+      "page": "findings/testing.md#charge"
+    },
+    {
+      "id": "stopping",
+      "section": "testing",
+      "status": "formal",
+      "title": "One live reserve site can survive a reduction",
+      "claim": "For a selected block P retain a site y if each positive row touching P hits P ∪ {y} at least twice. The transfer preserves a useful continuation. A 119-input example has exact depth eight.",
+      "artifact": "formal/testing-stopping",
+      "page": "findings/testing.md#stopping"
+    },
+    {
+      "id": "escape",
+      "section": "testing",
+      "status": "negative",
+      "title": "Disjoint triples evade a local obstruction",
+      "claim": "Under the smaller-row assumptions a short tree forces many large positive pools on a common input. Disjoint triples escape the simple mixed-coloring test. Stronger restrictions on overlaps are necessary for this proof route.",
+      "artifact": "formal/testing-escape",
+      "page": "findings/testing.md#escape"
+    },
+    {
+      "id": "sparse",
+      "section": "testing",
+      "status": "method",
+      "title": "One-sided certificates for a hard branch",
+      "claim": "Pack candidate columns with guard bits and order them lexicographically. Overflow can rule out every extension. An embedded subset suffices for a lower bound on the hard child. An upper policy needs complete coverage.",
+      "artifact": "formal/testing-sparse",
+      "page": "findings/testing.md#sparse"
+    },
+    {
+      "id": "scan",
+      "section": "testing",
+      "status": "reported",
+      "title": "Exact costs under a fresh-triple restriction",
+      "claim": "On 3d+2 sites with one given positive triple and 2 ≤ d ≤ 8, requiring the first d−1 paid tests to be fresh triples gives reported optimum 3d−1. The included checker components omit the generated policy and search tables.",
+      "artifact": "formal/testing-joint",
+      "page": "findings/testing.md#scan"
+    },
+    {
+      "id": "fresh",
+      "section": "testing",
+      "status": "reported",
+      "title": "Five fresh triples anywhere force 23 tests",
+      "claim": "With eight marks on 26 sites and one free positive triple B, require every valid run to use at least five triples disjoint from B and all earlier tests. The reported optimum is 23. Earlier six-triple and initial-prefix conditions were stronger. The exhaustive graph certificate is outside this edition.",
+      "artifact": "formal/testing-sparse",
+      "page": "findings/testing.md#fresh"
+    },
+    {
+      "id": "fresh-exchange",
+      "section": "testing",
+      "status": "method",
+      "title": "Moving a fresh query to the start",
+      "claim": "Align unused labels by branchwise permutations. A common fresh query can then be moved ahead of the previous test without raising the height bound. Empty branches can borrow a sibling continuation. The quota must hold on every valid input.",
+      "artifact": "formal/testing-joint",
+      "page": "findings/testing.md#fresh-exchange"
+    },
+    {
+      "id": "cycles",
+      "section": "testing",
+      "status": "observation",
+      "title": "Compress a search with triangles and squares",
+      "claim": "A direct subset replay found 559 local alternatives on a 26,174-node graph. Two cycle types account for 129 of the 131 extra projected removals beyond the four-comparison rule. A projection is insufficient to claim the cost of a rebuilt checker.",
+      "artifact": null,
+      "page": "findings/testing.md#cycles"
+    },
+    {
+      "id": "singleton",
+      "section": "testing",
+      "status": "reported",
+      "title": "When testing singletons is optimal",
+      "claim": "When distinct possible healthy sets meet in at most one item, vertex deletion yields an optimal singleton strategy. Two seven-item examples at five positives agree on counts and labelled singleton splits but require four versus three tests. The sparse intersection hypothesis is essential.",
+      "artifact": null,
+      "page": "findings/testing.md#singleton"
+    },
+    {
+      "id": "tanglegram",
+      "section": "testing",
+      "status": "reported",
+      "title": "A 948-crossing witness",
+      "claim": "An exact lower bound and an attaining layout give a reported minimum of 948 for one specified tanglegram. This is an instance result. It does not settle the general extremal problem.",
+      "artifact": null,
+      "page": "findings/testing.md#tanglegram"
+    },
+    {
+      "id": "prefix",
+      "section": "testing",
+      "status": "formal",
+      "title": "A finite flat signed partition product",
+      "claim": "For nine signed series, the exhibited product after removing its leading monomial has coefficients in {−1,0,1} through degree 112. This gives degree 121 in the original indexing. See [MO 151173](https://mathoverflow.net/questions/151173).",
+      "artifact": "formal/signed-partitions/Seed.lean",
+      "page": "findings/testing.md#prefix"
+    },
+    {
+      "id": "deviation",
+      "section": "testing",
+      "status": "formal",
+      "title": "Early deviation is necessary",
+      "claim": "In that nine-row product, flatness through normalized degree 73 forces a deviation from a geometric sign row among rows 2–9 by exponent 56. Row one is unrestricted.",
+      "artifact": "formal/signed-partitions/Deviation.lean",
+      "page": "findings/testing.md#deviation"
+    },
+    {
+      "id": "odd-tails",
+      "section": "testing",
+      "status": "formal",
+      "title": "Odd periodic tails are impossible",
+      "claim": "If every row eventually repeats or sign-reverses a block of odd length, coefficients are unbounded. A full flat solution must have a single row escaping every such eventual period and sign. Arbitrary tails remain open.",
+      "artifact": "formal/signed-partitions/Tails.lean",
+      "page": "findings/testing.md#odd-tails"
+    },
+    {
+      "id": "determinants",
+      "section": "testing",
+      "status": "method",
+      "title": "Hadamard designs as determinant radices",
+      "claim": "The extension uses any normalized Hadamard order in the incidence construction. The proposed matching log-capacity bound is restricted to binary radix encoders with a unimodular middle block and sublinear slack. Credit [alireza-karimi’s original construction](https://github.com/lefttosolve2/open-math-agents/pull/109298).",
+      "artifact": "formal/proof-development-determinants/Intervals.lean",
+      "page": "findings/testing.md#determinants"
+    },
+    {
+      "id": "sorting",
+      "section": "testing",
+      "status": "conjecture",
+      "title": "Free reversal and rotation versus paid generators",
+      "claim": "Averaging both orientations gives a proposed diameter bound (n−1)(2n−1)/12 with free reversal and rotation. Accounting separately for paid reflections suggests a leading 2n²/3 lower bound in the three-generator model. The included Lean work has a narrower scope. Credit [alireza-karimi’s original example](https://github.com/lefttosolve2/open-math-agents/pull/70278).",
+      "artifact": "formal/proof-development-diameters/Circular.lean",
+      "page": "findings/testing.md#sorting"
+    },
+    {
+      "id": "goh",
+      "section": "testing",
+      "status": "formal",
+      "title": "Repeating a seven-element drop",
+      "claim": "A common-period translation of each intersection by its lower-endpoint slope preserves the tail count. The resulting periodic extension of the Goh witness has a CRT check, 40 small comparisons and six translates. The theorem seven extends [Mapika’s example](https://mathoverflow.net/questions/507196) to an infinite progression for the fixed ten-element set.",
+      "artifact": "formal/transfers-formal/Period.lean",
+      "page": "findings/testing.md#goh"
+    },
+    {
+      "id": "period",
+      "section": "testing",
+      "status": "method",
+      "title": "A different phase can witness each prime",
+      "claim": "Given a proved eventual period P, rule out P/p for every prime p dividing P. For each prime use any pair beyond the common start separated by a multiple of P/p and having unequal values. A single phase can conceal cancellation.",
+      "artifact": null,
+      "page": "findings/testing.md#period"
+    },
+    {
+      "id": "free-end",
+      "section": "testing",
+      "status": "method",
+      "title": "Eliminate a parity constraint by toggling an endpoint",
+      "claim": "Group admissible subsets by minimum. If including a free final endpoint never changes admissibility, every internal choice has one completion of odd size. Correct singleton and pair counts separately before applying the argument to a new family.",
+      "artifact": "formal/transfers-formal",
+      "page": "findings/testing.md#free-end"
+    },
+    {
+      "id": "nested",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "Can a projected information counter reproduce orbital clocks?",
+      "claim": "The speculative model encodes orbit orientation and phase in a discrete state. A simple expansion-driven clock predicts additional timing drift that disagrees with the example under fixed corrections and no cancellation. Neither the decoder nor its physical interpretation is established.",
+      "artifact": "notes/horizons/README.md",
+      "page": "findings/spectra.md#nested"
+    },
+    {
+      "id": "dilation",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Scalar dilation alone cannot generate angular motion",
+      "claim": "For differentiable x,y,s, scaling the plane curve (x,y) by s multiplies x y′−y x′ by s². It preserves a zero signed area rate. Identical normalized drifts also cancel in a clock ratio. The calculus does not establish a cosmological or black-hole model.",
+      "artifact": "formal/horizons/NH001_Proof.lean",
+      "page": "findings/spectra.md#dilation"
+    },
+    {
+      "id": "energy",
+      "section": "spectra",
+      "status": "formal",
+      "title": "An obstruction to energy quantization by scaling alone",
+      "claim": "In a real vector space suppose admissible fields are closed under all real scalings, energy is homogeneous of degree two and some admissible field has positive energy. Every positive target energy is then attainable by rescaling. Quantization needs another constraint.",
+      "artifact": "formal/sphere/EM000_Proof.lean",
+      "page": "findings/spectra.md#energy"
+    },
+    {
+      "id": "curl-table",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Curl multiplicities in a finite group model",
+      "claim": "The formal ADE calculation relates character averages and series coefficients and gives a chiral gap criterion in the stated model. It does not infer an electromagnetic mass or validate a physical interpretation.",
+      "artifact": "formal/sphere/EM004a_Proof.lean",
+      "page": "findings/spectra.md#curl-table"
+    },
+    {
+      "id": "poincare",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Extremality and low modes of the Poincaré case",
+      "claim": "The assembled quaternion and series development gives exact first scalar and positive curl tables in its ADE family and enumerates Poincaré curl modes through 22. Extending the family requires new geometric input.",
+      "artifact": "formal/sphere/EM004b_Proof.lean",
+      "page": "findings/spectra.md#poincare"
+    },
+    {
+      "id": "curl-two",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A two-sided test of the first positive eigenvalue",
+      "claim": "With the chosen orientation a binary icosahedral left factor paired with a coprime cyclic right factor is predicted to retain first positive curl eigenvalue 12. Its multiplicity drops from 11 to 1 for nontrivial right factors. The proposal extends beyond the formal table.",
+      "artifact": "formal/sphere",
+      "page": "findings/spectra.md#curl-two"
+    },
+    {
+      "id": "curl-rigidity",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "Can a signed spectrum recover orientation?",
+      "claim": "For round spherical three-manifolds of curvature one the draft uses parity, first excess and two pole residues. It proposes oriented rigidity from complete signed nonzero multiplicities. Forgetting multiplicities admits collisions. Analytic inputs and the quotient classification need review.",
+      "artifact": "notes/curl/PROOF.md",
+      "page": "findings/spectra.md#curl-rigidity"
+    },
+    {
+      "id": "spin-lower",
+      "section": "spectra",
+      "status": "formal",
+      "title": "A necessary frequency window",
+      "claim": "For prime order p ≥ 5 in the integer spin model, separating by a prefix of paired counts requires a last frequency at least ⌈(p+3)/4⌉. The order and frequency labels are known. This bound alone gives no sufficiency theorem.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral/LowerBound.lean",
+      "page": "findings/spectra.md#spin-lower"
+    },
+    {
+      "id": "spin-upper",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "Is the frequency bound sharp?",
+      "claim": "The candidate cutoff ⌈(p+3)/4⌉ passed exact checks for all 668 primes from 5 through 5003. A universal upper bound is open in this work. Test whether missing labels or an unknown order destroy the separation argument.",
+      "artifact": "notes/curl/FRONTIER.md",
+      "page": "findings/spectra.md#spin-upper"
+    },
+    {
+      "id": "labelled-traces",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Recovering a matrix with labelled probes",
+      "claim": "The trace recovery theorem uses labelled perturbations for symmetric matrices with nonnegative off-diagonal entries. The sign hypothesis removes a square-root ambiguity. Ordinary unlabelled eigenvalues provide less information.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral/Trace.lean",
+      "page": "findings/spectra.md#labelled-traces"
+    },
+    {
+      "id": "reciprocal",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Repairing an erased coefficient pair",
+      "claim": "The reciprocal polynomial identity supplies a second equation for missing coefficients under the degree and symmetry hypotheses of recover_pair. Check these hypotheses before applying it to corrupted spectra.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral/Reciprocal.lean",
+      "page": "findings/spectra.md#reciprocal"
+    },
+    {
+      "id": "virtual",
+      "section": "spectra",
+      "status": "negative",
+      "title": "Matching input spectra need not fix a product",
+      "claim": "In F₅[t,t⁻¹,e]/(e⁴) tag coefficients by divisibility by powers of e through level four. U = e(1+t) and V = e(1−t) agree at each tag. The t coefficient of U² is 2e² while that of UV vanishes. The example concerns this abstract tag system only.",
+      "artifact": "checks.py",
+      "page": "findings/spectra.md#virtual"
+    },
+    {
+      "id": "slope-tree",
+      "section": "spectra",
+      "status": "method",
+      "title": "Noncommuting children in a slope tree",
+      "claim": "For children (A,AB) and (AB,B) keep a commutator term in the local telescoping rule. Exact matrix tests covered 101 primitive directions. A finite expansion needs a convergence argument before passage to an infinite operator sum.",
+      "artifact": "formal/lean-methods",
+      "page": "findings/spectra.md#slope-tree"
+    },
+    {
+      "id": "graphs",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Pair counts can resolve graph collisions",
+      "claim": "In a finite refinement study a linear local count left 15 pairs among 281 four-vertex examples. Counting pairs of witnesses before a local cubic trace separated the examples. This measures compression of labelled information and gives no general graph-isomorphism algorithm.",
+      "artifact": null,
+      "page": "findings/spectra.md#graphs"
+    },
+    {
+      "id": "kagome",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Signed closure on a six-site ring",
+      "claim": "In an ideal ring with unit internal hopping, 32 of 64 signed contact patterns close. Only two also pass the model eigenvalue condition. This adapts a cycle test to a localized wave model. The count alone cannot establish a transition or structural stability.",
+      "artifact": null,
+      "page": "findings/spectra.md#kagome"
+    },
+    {
+      "id": "superconductors",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Sensitivity in a pyrite comparison",
+      "claim": "In 35 previously scored phases the predicted value for IrS₂ exceeded RhS₂ under eight matched settings. With settings varied separately the gap could shrink to 0.1101 K. These are re-ranked predictions with no experimental or ambient-stability claim.",
+      "artifact": "https://www.materialscloud.org/",
+      "page": "findings/spectra.md#superconductors"
+    },
+    {
+      "id": "dark-mass",
+      "section": "astronomy",
+      "status": "conditional",
+      "title": "A lower bound from orbital geometry",
+      "claim": "Under the dark-photocentre equation use the smallest allowed angular axis and the largest allowed parallax and period. A rational comparison then tests a proposed companion mass floor. A luminous secondary or an invalid orbital fit changes the inference.",
+      "artifact": null,
+      "page": "findings/astronomy.md#dark-mass"
+    },
+    {
+      "id": "face-on",
+      "section": "astronomy",
+      "status": "negative",
+      "title": "Astrometry can permit a face-on solution",
+      "claim": "A scaled isometry with G = −A and F = B yields an alternative face-on projection. Two archived examples admit fits under supplied design intervals. Nonzero velocity predictions from a preferred solution need separate support.",
+      "artifact": "formal/astrometry/face.lean",
+      "page": "findings/astronomy.md#face-on"
+    },
+    {
+      "id": "tilt",
+      "section": "astronomy",
+      "status": "method",
+      "title": "Check both orientation branches",
+      "claim": "Separate both (A+G,B−F) and (A−G,B+F) from zero relative to parallax. In a sensitivity example, dropping a three-row visit or shifting periastron by seven days restored a face-on fit. Each bound freezes the nonlinear shape.",
+      "artifact": "notes/gaia/PHASE.md",
+      "page": "findings/astronomy.md#tilt"
+    },
+    {
+      "id": "three-scans",
+      "section": "astronomy",
+      "status": "method",
+      "title": "Eliminating a common position from three scans",
+      "claim": "Sines of opposing scan-angle differences cancel the unknown common position. A certificate can then lower-bound motion without selecting an orbital fit. The interpretation still depends on timing, error and parallax assumptions.",
+      "artifact": "formal/astrometry/triplet.lean",
+      "page": "findings/astronomy.md#three-scans"
+    },
+    {
+      "id": "scan-control",
+      "section": "astronomy",
+      "status": "negative",
+      "title": "A speed floor failed to distinguish controls",
+      "claim": "A three-scan floor exceeded 1.15 mas/day in 30 of 333 targets and 30 of 333 matched controls. This exploratory comparison cautions against interpreting motion alone as evidence for a dark companion.",
+      "artifact": null,
+      "page": "findings/astronomy.md#scan-control"
+    },
+    {
+      "id": "velocity",
+      "section": "astronomy",
+      "status": "method",
+      "title": "Velocity variation after deleting epochs",
+      "claim": "Slide a candidate band to the smallest retained upper endpoint. This reduces real-valued feasibility to finitely many tests. With intervals of three reported errors, a constant fit covered at most 24 of 42 measurements in the worked case.",
+      "artifact": "formal/astrometry/range.lean",
+      "page": "findings/astronomy.md#velocity"
+    },
+    {
+      "id": "signed-scale",
+      "section": "astronomy",
+      "status": "correction",
+      "title": "Corrected timing for a shared velocity scale",
+      "claim": "For Gaia 2682965155260322688 the adopted time column already includes the Rømer delay. With at least 37 of 42 rows and the fixed template, the corrected scale interval is [−54254188/36371905, −7044519/12155507]. This supersedes the double-delay calculation. Interpretation depends on the template orientation.",
+      "artifact": "formal/astrometry/range.lean",
+      "page": "findings/astronomy.md#signed-scale"
+    },
+    {
+      "id": "sign-breakdown",
+      "section": "astronomy",
+      "status": "reported",
+      "title": "A sharp sign-deletion threshold",
+      "claim": "For a common offset and fixed orbit shape the sign survived any 17 deletions from a 42-row table. In a second 16-row table one omission admitted zero. Thresholds depend on the supplied intervals and do not classify an object.",
+      "artifact": "formal/astrometry/Sign.lean",
+      "page": "findings/astronomy.md#sign-breakdown"
+    },
+    {
+      "id": "sign-proxy",
+      "section": "astronomy",
+      "status": "observation",
+      "title": "Selecting signs that survive later visits",
+      "claim": "Of 2,717 eligible retrospective sources a frozen rule selected 246 and matched 239 later signs. A precision ranking matched 219 and a post hoc regression 240. These methods choose different objects and later signs are proxy labels.",
+      "artifact": null,
+      "page": "findings/astronomy.md#sign-proxy"
+    },
+    {
+      "id": "common-orbit",
+      "section": "astronomy",
+      "status": "negative",
+      "title": "Agreeing signs can hide incompatible scales",
+      "claim": "Among 239 later slope agreements in one examined region, 32 admitted no common offset and scale at the three-error tolerance. A third measurement at repeated nominal velocity tests consistency beyond a directional match.",
+      "artifact": "formal/astrometry/Discriminate.lean",
+      "page": "findings/astronomy.md#common-orbit"
+    },
+    {
+      "id": "block-loss",
+      "section": "astronomy",
+      "status": "method",
+      "title": "Exclude alternatives after losing one observing block",
+      "claim": "Combine a rational approximate inverse with a separating vector. If the witness block sets have empty intersection, no single deleted block disables all witnesses. The supplied numerical intervals remain assumptions.",
+      "artifact": "formal/astrometry/phase.lean",
+      "page": "findings/astronomy.md#block-loss"
+    },
+    {
+      "id": "doppler",
+      "section": "astronomy",
+      "status": "conditional",
+      "title": "Five Doppler phases and a two-mask model",
+      "claim": "For two invertible mask mixtures at a frequency and its double, five distinct inputs constrain hidden relative phases up to common scaling or inversion. Four can fail. Good synthetic prediction alone does not identify motion.",
+      "artifact": "formal/astrometry/Separation.lean",
+      "page": "findings/astronomy.md#doppler"
+    },
+    {
+      "id": "visits",
+      "section": "astronomy",
+      "status": "conditional",
+      "title": "A phase-independent amplitude test",
+      "claim": "In the specified amplitude regime the bounded-null argument requires six visits when each model may discard one arbitrary visit. Changing the error model or allowing a different number of discarded visits changes the design question.",
+      "artifact": "formal/astrometry/Budget.lean",
+      "page": "findings/astronomy.md#visits"
+    },
+    {
+      "id": "asteroids",
+      "section": "astronomy",
+      "status": "observation",
+      "title": "Recovering a known asteroid on a fourth night",
+      "claim": "At the same 3 arcsecond cutoff, a quadratic predictor recovered 7 of 68 fresh windows and a Sun-only fit with observer parallax and light time recovered 52. There were 24 numbered objects and one true fourth tracklet per test. Field false matches were not measured.",
+      "artifact": null,
+      "page": "findings/astronomy.md#asteroids"
+    },
+    {
+      "id": "reflection",
+      "section": "methods",
+      "status": "method",
+      "title": "Keep reflected unknowns coupled",
+      "claim": "An equality constraint between reflected sites removes an impossible neighbor count in three-valued lattice evolution. Simulations reproduced 152 recurrence examples through time 100 under the chosen background rules. Different reading bases require a fresh check.",
+      "artifact": null,
+      "page": "findings/methods.md#reflection"
+    },
+    {
+      "id": "cancellation",
+      "section": "methods",
+      "status": "conditional",
+      "title": "A two-value window for whole-symbol cancellation",
+      "claim": "For 4,095 independent uniform symbols of alphabet size 4,096 and the studied dimension-70 additive MDS shifts, the second-moment calculation places the maximum erased count in {144,145} with probability above 97.278%. This is a counting model. A gate-cost prediction needs an implementation.",
+      "artifact": null,
+      "page": "findings/methods.md#cancellation"
+    },
+    {
+      "id": "borrows",
+      "section": "methods",
+      "status": "method",
+      "title": "Passing one borrow between precision bands",
+      "claim": "Exact prefix bounds in a reversible Horner evaluation permit a single borrow into the wider band. In the local paired comparison the objective fell from 410,494.14 to 368,260.96 with four extra qubits. This is an internal baseline.",
+      "artifact": null,
+      "page": "findings/methods.md#borrows"
+    },
+    {
+      "id": "phases",
+      "section": "methods",
+      "status": "observation",
+      "title": "Restricting integer phase fits to reachable states",
+      "claim": "Eleven reachable leading-zero states reduce a phase-fitting problem to intersections of integer bias constraints. Locally the same inverse square root workload improved from 368,260.96 to 353,976.98. The measurement is task-specific and carries no competition ranking.",
+      "artifact": null,
+      "page": "findings/methods.md#phases"
+    },
+    {
+      "id": "gram",
+      "section": "methods",
+      "status": "method",
+      "title": "Recognizing when rotations cannot help",
+      "claim": "For a fixed augmented coefficient Gram matrix, its entrywise norm bounds the column one-norm objective. Use the residual gap to decide when to stop rotating. Refitting the Gram matrix changes the feasible set and invalidates the old comparison.",
+      "artifact": null,
+      "page": "findings/methods.md#gram"
+    },
+    {
+      "id": "cost",
+      "section": "methods",
+      "status": "formal",
+      "title": "Local savings can increase total work",
+      "claim": "In a finite graph an early exit reduces visits from two to one. Under the same speculative controller total visits increase from two to three. For additive overhead K(w), the scalar criterion is monotonicity of w + K(w).",
+      "artifact": "formal/additional/CostBoundary.lean",
+      "page": "findings/methods.md#cost"
+    },
+    {
+      "id": "area",
+      "section": "methods",
+      "status": "observation",
+      "title": "When fitting an orbit leaves ambiguity",
+      "claim": "A 15,625-point diagnostic grid left 2,336 of the 10,784 nondegenerate inputs unresolved by sample fitting. A determinant identity gives a signed-area alternative. The quarter-turn check tests one example of a known general identity.",
+      "artifact": "checks.py",
+      "page": "findings/methods.md#area"
+    },
+    {
+      "id": "inquiry",
+      "section": "methods",
+      "status": "observation",
+      "title": "Count accepted attempts separately from credited proofs",
+      "claim": "A proof-search pilot finished 15 pairs. Ten of 30 completed arms earned credit across six distinct targets. Another pair stopped after one arm. Two false targets remained open in both arms. This development sample gives no general success rate.",
+      "artifact": null,
+      "page": "findings/methods.md#inquiry"
+    },
+    {
+      "id": "budget",
+      "section": "methods",
+      "status": "formal",
+      "title": "Two decisions can spend the same unit",
+      "claim": "In the finite model two dispatches using a stale shared balance can each authorize the final unit. A one-use approval bound to the target, revision, policy and environment restores the serialized balance invariant. This is a model of a protocol.",
+      "artifact": "formal/additional/ReviewGate.lean",
+      "page": "findings/methods.md#budget"
+    },
+    {
+      "id": "templates",
+      "section": "methods",
+      "status": "observation",
+      "title": "Testing structured proof applications",
+      "claim": "Four authored inverse-spectral goals closed zero times under plain application, three with proof patterns alone and four with a premise retry. Inspect dependencies because simplification may bypass the proposed lemma. Authored cases cannot estimate held-out gains.",
+      "artifact": "formal/lean-methods/H1Methods/InverseSpectral",
+      "page": "findings/methods.md#templates"
+    },
+    {
+      "id": "runoff",
+      "section": "methods",
+      "status": "formal",
+      "title": "Raising the winner can cause a loss",
+      "claim": "Take 6 ABC, 5 CAB, 4 BCA and 2 BAC rankings. C is eliminated and A wins 11–6. Moving the two BAC voters to ABC eliminates B and gives C a 9–8 win. Lean checks the two specified elimination paths. This illustrates a known failure of instant-runoff monotonicity.",
+      "artifact": "formal/additional/Contrasts.lean",
+      "page": "findings/methods.md#runoff"
+    },
+    {
+      "id": "beam",
+      "section": "methods",
+      "status": "method",
+      "title": "Check units and recompute by an independent route",
+      "claim": "For a simply supported beam with uniform load, integrating the shear and using symmetry gives the same central moment as direct section balance. Exact fractions expose unit conversion mistakes. The example is a textbook calculation with no design-code claim.",
+      "artifact": "checks.py",
+      "page": "findings/methods.md#beam"
+    },
+    {
+      "id": "waterCoverage",
+      "section": "studies",
+      "status": "observation",
+      "title": "SWOT within 25 cm, full vs partial coverage",
+      "claim": "The first partition gave 2509/3498 versus 2535/3715. The second gave 2667/3715 versus 2324/3569. The strict direction survives up to 122 and 238 adverse numerator edits respectively, with fixed denominators. Station identity and matching can affect coverage comparisons.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#waterCoverage"
+    },
+    {
+      "id": "waterQuality",
+      "section": "studies",
+      "status": "observation",
+      "title": "SWOT within 25 cm, good quality flag vs other",
+      "claim": "The first partition gave 3093/3798 versus 1951/3415. The second gave 2846/3726 versus 2145/3558. The strict direction survives up to 830 and 572 adverse numerator edits respectively, with fixed denominators. Ambiguous references can change a threshold decision.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#waterQuality"
+    },
+    {
+      "id": "nitrogen",
+      "section": "studies",
+      "status": "observation",
+      "title": "MassBank peak 17.026549 Da below precursor, nitrogen vs none",
+      "claim": "The first partition gave 6/192 versus 0/78. The second gave 9/192 versus 0/95. The strict direction survives up to 2 and 4 adverse numerator edits respectively, with fixed denominators. A zero in the smaller group does not show that the peak is impossible.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#nitrogen"
+    },
+    {
+      "id": "oxygen",
+      "section": "studies",
+      "status": "observation",
+      "title": "MassBank peak 18.010565 Da below precursor, oxygen vs none",
+      "claim": "The first partition gave 34/238 versus 0/32. The second gave 44/253 versus 0/34. The strict direction survives up to 4 and 5 adverse numerator edits respectively, with fixed denominators. Different collision energies and instrument mixes can affect this association.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#oxygen"
+    },
+    {
+      "id": "routes",
+      "section": "studies",
+      "status": "observation",
+      "title": "More bird species detected, first vs last 25 stops",
+      "claim": "The first partition gave 494/1011 versus 482/1011. The second gave 503/983 versus 444/983. The strict direction survives up to 11 and 58 adverse numerator edits respectively, with fixed denominators. Habitat, direction and time of day may explain the difference.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#routes"
+    },
+    {
+      "id": "radio",
+      "section": "studies",
+      "status": "observation",
+      "title": "CHIME repeat within 365 days, span below 200 MHz vs wider",
+      "claim": "The first partition gave 17/461 versus 10/942. The second gave 23/466 versus 15/898. The strict direction survives up to 12 and 15 adverse numerator edits respectively, with fixed denominators. A later observation period with beam and exposure controls is needed.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#radio"
+    },
+    {
+      "id": "radioHigh",
+      "section": "studies",
+      "status": "observation",
+      "title": "CHIME repeat, exposure at least 100 h",
+      "claim": "The first partition gave 14/267 versus 7/608. The second gave 13/270 versus 9/579. The strict direction survives up to 10 and 8 adverse numerator edits respectively, with fixed denominators. Exposure and source grouping were reconstructed retrospectively.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#radioHigh"
+    },
+    {
+      "id": "radioLow",
+      "section": "studies",
+      "status": "observation",
+      "title": "CHIME repeat, exposure below 100 h",
+      "claim": "The first partition gave 3/194 versus 3/334. The second gave 10/196 versus 6/319. The strict direction survives up to 1 and 6 adverse numerator edits respectively, with fixed denominators. One adverse edit is the entire first-partition margin in the fixed-denominator model.",
+      "artifact": "studies/README.md",
+      "page": "findings/studies.md#radioLow"
+    }
+  ]
+}

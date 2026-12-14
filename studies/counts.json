@@ -1,0 +1,146 @@
+[
+  {
+    "name": "waterCoverage",
+    "comparison": "SWOT within 25 cm, full vs partial coverage",
+    "first": [
+      2509,
+      3498,
+      2535,
+      3715,
+      122
+    ],
+    "second": [
+      2667,
+      3715,
+      2324,
+      3569,
+      238
+    ]
+  },
+  {
+    "name": "waterQuality",
+    "comparison": "SWOT within 25 cm, good quality flag vs other",
+    "first": [
+      3093,
+      3798,
+      1951,
+      3415,
+      830
+    ],
+    "second": [
+      2846,
+      3726,
+      2145,
+      3558,
+      572
+    ]
+  },
+  {
+    "name": "nitrogen",
+    "comparison": "MassBank peak 17.026549 Da below precursor, nitrogen vs none",
+    "first": [
+      6,
+      192,
+      0,
+      78,
+      2
+    ],
+    "second": [
+      9,
+      192,
+      0,
+      95,
+      4
+    ]
+  },
+  {
+    "name": "oxygen",
+    "comparison": "MassBank peak 18.010565 Da below precursor, oxygen vs none",
+    "first": [
+      34,
+      238,
+      0,
+      32,
+      4
+    ],
+    "second": [
+      44,
+      253,
+      0,
+      34,
+      5
+    ]
+  },
+  {
+    "name": "routes",
+    "comparison": "More bird species detected, first vs last 25 stops",
+    "first": [
+      494,
+      1011,
+      482,
+      1011,
+      11
+    ],
+    "second": [
+      503,
+      983,
+      444,
+      983,
+      58
+    ]
+  },
+  {
+    "name": "radio",
+    "comparison": "CHIME repeat within 365 days, span below 200 MHz vs wider",
+    "first": [
+      17,
+      461,
+      10,
+      942,
+      12
+    ],
+    "second": [
+      23,
+      466,
+      15,
+      898,
+      15
+    ]
+  },
+  {
+    "name": "radioHigh",
+    "comparison": "CHIME repeat, exposure at least 100 h",
+    "first": [
+      14,
+      267,
+      7,
+      608,
+      10
+    ],
+    "second": [
+      13,
+      270,
+      9,
+      579,
+      8
+    ]
+  },
+  {
+    "name": "radioLow",
+    "comparison": "CHIME repeat, exposure below 100 h",
+    "first": [
+      3,
+      194,
+      3,
+      334,
+      1
+    ],
+    "second": [
+      10,
+      196,
+      6,
+      319,
+      6
+    ]
+  }
+]

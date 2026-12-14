@@ -1,0 +1,16 @@
+{
+  "water": {
+    "lake.csv": "bd1536d3a4c4477018f5612e60ee6ff8f7e644388503f619a42a518039d66056"
+  },
+  "chem": {
+    "mb.zip": "56cb47029fc31a8bcf40f16d11b88338bdc9afd7da7fc4e50817d7c6823b135e"
+  },
+  "birds": {
+    "Weather.csv": "4bcdb3346dcc44839690702f76c10306a19329260e99e16576b1a92f4465f67d",
+    "SpeciesList.csv": "e54e4b5b1eb6fc5fc5941a8e31876ecc17675f229265f60c4dbfed742fb35274",
+    "50-StopData.zip": "eed5fc264a1af6074783685de96b433b1d5ce4a1f8e09528449dbd4f9ba03204"
+  },
+  "radio": {
+    "chime.csv": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48"
+  }
+}

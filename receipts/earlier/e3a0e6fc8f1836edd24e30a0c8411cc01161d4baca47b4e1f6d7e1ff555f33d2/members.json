@@ -1,0 +1,48 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.md": "b0cf0ddfe18b2ceccf3f406b72bde6ca19b24ebeb3a9b20937c880b3582f3312",
+        "event.json": "f36f25d427ddd753adfe9084ae30c080f73e8fcf7540850ac8d059809244208c"
+      },
+      "id": "f36f25d427ddd753adfe9084ae30c080f73e8fcf7540850ac8d059809244208c",
+      "index": 4,
+      "salt": "eb89d5e15c01c0b2ef3f06e34d7fbfae8617c631c6db18564d1cc1e9da2653be",
+      "size": 9,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3fe040f3c54fd9bd306ff0433dd5ab6a0147ca62a65689728d3b9038b475f4af",
+      "a8c019e189afeb51e467a77e9bed4f7689443933c577441ee42838fcbec3a727",
+      "b743ac3834a0147ab69b240c4e7a44062c29e160e3d15b27b1b679f31e97be8e",
+      "011d58380eb17f64511801457560054dbc6a68493d9939f02ae9e224325ce5da"
+    ],
+    "disclosed": {
+      "artifact.md": "formal/count-factories/THIRD_PARTY.md"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "09ce2ed1d0324d43412638c00554fcc8c65c63495b94a4901ad567411719181b",
+        "event.json": "fe01fed36ef2948495b16c0fe43bafcc34e4b622d830796d22c3366a0515bc4f"
+      },
+      "id": "fe01fed36ef2948495b16c0fe43bafcc34e4b622d830796d22c3366a0515bc4f",
+      "index": 3,
+      "salt": "3cce0d6a97dc6624683f33ec5eae1d09b9ff58b28d87abbfd5254e52b20a8d90",
+      "size": 9,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "74f34508f96f58c119cb79efdfcac73eeb0a8da86e30e92f53f0b39aa6b98bc5",
+      "def316191ff8cbee67d8a7e4c3defb45943712d3618b1ca63ddef778f2b5d680",
+      "d586035d862a4b6984dfc641bcb065eb76d30495a163d8cb405f60006f103f60",
+      "011d58380eb17f64511801457560054dbc6a68493d9939f02ae9e224325ce5da"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Sparse.lean"
+    }
+  }
+]

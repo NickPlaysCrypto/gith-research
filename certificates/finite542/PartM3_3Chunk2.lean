@@ -1,0 +1,8 @@
+import PartM3_3Data
+import Steps
+
+open Finset
+namespace OMA.Finite542Modular
+def ancPack_M3_3_2 : ℕ := 0x120c4340c8330cc320d4360d0360cc310c8310b82f0cc350bc310cc310c02d0b8330c0300bc2f0c0320bc300bc2c0b02a0b82d0b02a0a82c0a02b0a0280982a0bc2e0b02b0b42d0a82a0b4290a8280a4290a4290a82a0b0290a8280a02508c240902c0a4280a8280a8290a427
+
+end OMA.Finite542Modular

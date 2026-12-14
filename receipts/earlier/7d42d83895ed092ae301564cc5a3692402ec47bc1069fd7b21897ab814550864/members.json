@@ -1,0 +1,90 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "75fa2e0cc0fa566ad4844b98651ab73ef73d5c21c6f18410c5918bc9c860790d",
+        "event.json": "2cb5f31f4f9c43efc1beb254245c9874a50b20902e9bcd0710350c2fd9729b72"
+      },
+      "id": "2cb5f31f4f9c43efc1beb254245c9874a50b20902e9bcd0710350c2fd9729b72",
+      "index": 0,
+      "salt": "cff83c58c5973606e50042694c147d650feaf4bf78b5665b21ef32fbb51f7005",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3f8889649d7c1dcda1a147adc50a50bacce030ba8548cff7ec6688fa01e59fd8",
+      "e3d7c7616f7b973a95c87b67404599747b173ba64e24e352ea3bb4e67abb4b91",
+      "bfa133478aa6863aeff664b173e632fbb336f268cf9e645c62cc8a269ffb6bb7"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/DerivativeSpan.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1f3d6b32215094452fd020082dbc97faa2c7f83e72282351d7f3135d5daae38b",
+        "event.json": "741afc55b3bf33bd5c8eb21ed679854637cc78e9b74f45e48a70b471e168da45"
+      },
+      "id": "741afc55b3bf33bd5c8eb21ed679854637cc78e9b74f45e48a70b471e168da45",
+      "index": 2,
+      "salt": "6f2d6540b8ea3672278e3baab00c8c089abe86180cef5f8fe063ad250122335f",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "e5086a5d6d0e7df70c9b1fbecc26dc2d2094243feef8acfdb6d5f8e54a517966",
+      "fbdee6df9c66668658f1ad0af80bc4ed02a5f310c29e4a09136e3faeaecbd774",
+      "bfa133478aa6863aeff664b173e632fbb336f268cf9e645c62cc8a269ffb6bb7"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Quotient.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "e52c34a788d007e8e728df4ff1dfc20511d9e9e456a35b4ace6d58f586e02e33",
+        "event.json": "b9bfe3ded67b2e6cb781207725cfe40dde38effb6de5ae269196694a665e9786"
+      },
+      "id": "b9bfe3ded67b2e6cb781207725cfe40dde38effb6de5ae269196694a665e9786",
+      "index": 1,
+      "salt": "c9599234d8115487538d1a1bbc67dc6e1227091e9f3464bcf537a31972e3f7f1",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "849132dbaf3c773187acfcc3ecb561854172f4a23aedf10ed82442fac6219107",
+      "e3d7c7616f7b973a95c87b67404599747b173ba64e24e352ea3bb4e67abb4b91",
+      "bfa133478aa6863aeff664b173e632fbb336f268cf9e645c62cc8a269ffb6bb7"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Formal.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ed7f30e2ff7f3fe8529d2dc4992a2bae2dce7677fd7b4f5faa79f9369d515033",
+        "event.json": "ddd6c6452cf748e1c9d2afd81dbb121a8cd38aa45fed1093c76f68c80af17c1b"
+      },
+      "id": "ddd6c6452cf748e1c9d2afd81dbb121a8cd38aa45fed1093c76f68c80af17c1b",
+      "index": 3,
+      "salt": "f8671351b82177b7bada91f5c297b7c3e540ef77f197ad6b386ee6ca5cb46e5b",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "9348faeff6e5260b09e3ae2a18274604a55d4611e4fc94c756cb47374e84e5aa",
+      "fbdee6df9c66668658f1ad0af80bc4ed02a5f310c29e4a09136e3faeaecbd774",
+      "bfa133478aa6863aeff664b173e632fbb336f268cf9e645c62cc8a269ffb6bb7"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Uniqueness.lean"
+    }
+  }
+]

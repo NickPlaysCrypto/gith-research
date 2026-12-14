@@ -1,0 +1,61 @@
+SetColumns(0);
+SetSeed(257);
+Q := Rationals();
+R<x> := PolynomialRing(Q);
+A := 25*x^2-84*x+50;
+B := 9*x^2+52*x+18;
+C := x^2-2;
+f := A*B*C;
+assert IsSquarefree(f) and &and[IsIrreducible(h): h in [A,B,C]];
+S,delta := TwoCoverDescent(HyperellipticCurve(f));
+assert S eq {delta(Domain(delta)!1)};
+print "two-cover classes:", #S, "identity only";
+
+K<w> := QuadraticField(514);
+alpha := (42+w)/25;
+beta := (-26+w)/9;
+assert Evaluate(A,alpha) eq 0 and Evaluate(B,beta) eq 0;
+d := alpha-beta;
+a := d*(alpha^2-2);
+b := alpha^2-2+2*alpha*d;
+c := 2*alpha+d;
+E<X,Y,Z> := EllipticCurve([K!0,b,0,a*c,a^2]);
+Kz<z> := PolynomialRing(K);
+assert (1+d*z)*(1+2*alpha*z+(alpha^2-2)*z^2)*a^2
+   eq (a*z)^3+b*(a*z)^2+a*c*(a*z)+a^2;
+u := map<E->ProjectiveSpace(Q,1) | [alpha*X+a*Z,X]>;
+// Rank. Two-descent alone gives 1 <= rank <= 5; the Cassels-Tate pairing gives rank <= 1.
+S2 := TwoSelmerGroup(E);
+assert Invariants(S2) eq [2,2,2,2,2,2];
+covers,cmaps,gm := TwoDescent(E : RemoveTorsion := true);
+A := Domain(gm);
+assert Invariants(A) eq [2,2,2,2,2] and #covers eq 31;
+CT := Matrix(GF(2),5,5,[ i eq j select 0 else CasselsTatePairing(gm(A.i),gm(A.j)) : j in [1..5], i in [1..5] ]);
+assert CT eq Transpose(CT) and Rank(CT) eq 4;
+print "2-Selmer rank, rank of Cassels-Tate pairing on Sel/E[2]:", Ngens(S2), Rank(CT);
+lo,hi := RankBounds(E);
+flag,G,m := PseudoMordellWeilGroup(E);
+print "PseudoMordellWeilGroup flag (not used):", flag;
+T,tm := TorsionSubgroup(E);
+assert lo eq 1 and hi eq 1;
+assert Invariants(G) eq [2,0] and Invariants(T) eq [2];
+assert m(G.1) eq tm(T.1);
+divs := [ IsDivisibleBy(m(G.2)+tm(t),2):t in T ];
+assert divs eq [false,false];
+print "rank, full torsion order, divisibility:", lo,#T,divs;
+print "free subgroup generator:",m(G.2);
+
+ue := Extend(u);
+for p in [23,31] do
+    assert Valuation(Norm(a),p) eq 0;
+    assert Valuation(Norm(Discriminant(E)),p) eq 0;
+    N,V,I,cosets := Chabauty(m,u,p);
+    assert N eq 4 and #V eq 4 and I eq 2;
+    U := [ue(m(g)): g in V];
+    assert #[v:v in U | v[2] eq 0] eq 2;
+    assert #[v:v in U | v[2] eq 1 and v[1] eq 8/17] eq 2;
+    print "prime, upper bound, attained, index condition:",p,N,#V,I;
+end for;
+assert Evaluate(f,8/17) eq -30554267400/24137569;
+print "only finite image and sextic value:",8/17,Evaluate(f,8/17);
+print "PASS";

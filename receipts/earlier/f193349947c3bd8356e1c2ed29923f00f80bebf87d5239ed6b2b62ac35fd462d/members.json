@@ -1,0 +1,65 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "a98ef417f5ddcaf8dbcabd538c74a2708b9b0f2d7c174bfecee14ddae55aaf4b",
+        "event.json": "6fb3dbfd59a33c6bcd8cf44379669caa27c05d5520bb8e9a6a18b96a44b7ab7d"
+      },
+      "id": "6fb3dbfd59a33c6bcd8cf44379669caa27c05d5520bb8e9a6a18b96a44b7ab7d",
+      "index": 1,
+      "salt": "950d1ba1123e01a12f30254621aa08158c1f3ecdf01ccb355b3e541b96b81e22",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3dce093a6b318728b3bf1c8c5e772720bbbdd30e9da6b8c8c94f63fadac75ae6",
+      "74c27dc6997381f2cf685f515c3aabd8f8b40c0bee7415a917fb587602b5f062"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Fast.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "c5c1b0347f386d496eade103791a514ac85f0f2a8fdd7b7fad45b02671723856",
+        "event.json": "b1c2297d558a4a06f807280529771ea70bf7d85e90da27a23662e9f6c9ff4473"
+      },
+      "id": "b1c2297d558a4a06f807280529771ea70bf7d85e90da27a23662e9f6c9ff4473",
+      "index": 2,
+      "salt": "5ebdd7d0762ce33e1d17f49aa5f6dbcc8148bd8f35f477574930620265a9e80c",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "1a0a9a70c69eec4e9506acdbd1ec0d04a938e7bd88e84761a04b8d7f436f6b2f",
+      "b6c35b2f3efdb20f29fa3797df99f7f3f85779173164dec3953ad27bbf866b49"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Schedule.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "e29f168163520c00a80940cce7574273d016cd02fc67cc92194e0416fa285ccd",
+        "event.json": "ec87c2c3aa62d1022913f5a948a2c27198db7599fc1339f8d10b6692c6ab11cc"
+      },
+      "id": "ec87c2c3aa62d1022913f5a948a2c27198db7599fc1339f8d10b6692c6ab11cc",
+      "index": 0,
+      "salt": "a17ca0fd0df52ec1a46ca7ba657229d2500f202fbdf51305c7c026b872fbdb7d",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "75fa47034e800b46d2dcd51885d2cf5f2d06356e6ace663bfa439d44c0f243de",
+      "74c27dc6997381f2cf685f515c3aabd8f8b40c0bee7415a917fb587602b5f062"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Branches.lean"
+    }
+  }
+]

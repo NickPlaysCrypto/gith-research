@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "EDITION.json": "e5422649d70ac53b87df28b0f5db8cf9d227cb451f9d04d4197a266dca102718",
+        "event.json": "0929220e0d4acb7d1ed0d9ae8dd30dbb4fa91f4473d6e51b265a76e12c39569e"
+      },
+      "id": "0929220e0d4acb7d1ed0d9ae8dd30dbb4fa91f4473d6e51b265a76e12c39569e",
+      "index": 0,
+      "salt": "17641804e0f469463770789d547b9d905e863755d80a383d136d83d73083c50f",
+      "size": 3,
+      "stage": "milestone",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "1b1060a0d847a119c88ee3e4589a74b147bd5b82eb2152593b3cc66af2dbeba5",
+      "266fc1726b137415379fb93486450d277c3dd44367e685a2e4ea175950b06d5b"
+    ],
+    "disclosed": {
+      "EDITION.json": "EDITION.json"
+    }
+  }
+]

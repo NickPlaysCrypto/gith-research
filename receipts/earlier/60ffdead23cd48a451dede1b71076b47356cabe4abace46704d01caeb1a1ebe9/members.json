@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "24d63842f88b10357287c3b7d5e2ac3ebffaa9553c9df958de46a36eab93b5f3",
+        "event.json": "c09ea93356b6f72b8510ad1a58d1aff7e2e07036f85e1349204c9e08c599bd44"
+      },
+      "id": "c09ea93356b6f72b8510ad1a58d1aff7e2e07036f85e1349204c9e08c599bd44",
+      "index": 0,
+      "salt": "9c0f48ae8f2efc13f771dba16dae6d3cb1daff978d7b4a678d501dce27d4a3e3",
+      "size": 7,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "33669c9678392ed2b51e67558e7a8cefaa7e5769666692b89d932bda09fbb527",
+      "ce24c6a6e24bd09e0fbfd05554d9d7e6b5d687ad795d5d0e1f47b3e6468a2c33",
+      "89f08f6fcfec08a1d5598d7235ae03c9c5e42fa74d961e5e6937db86024adfbf"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Blocks.lean"
+    }
+  }
+]

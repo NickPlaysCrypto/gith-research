@@ -1,0 +1,25 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "4951f2788d0470d18a0f82ec455562282567ac9a4a6c16fef65c7b4e3bb904f4",
+        "event.json": "8c4105cea20934685d4298db879781d4a4fc2c611ea23a97bed926a108a6e2cf"
+      },
+      "id": "8c4105cea20934685d4298db879781d4a4fc2c611ea23a97bed926a108a6e2cf",
+      "index": 3,
+      "salt": "2a2746266ac3cfaea0e45e2c7dfeb55048e0de8f7add9a0f7c7650103a577131",
+      "size": 9,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "b05c9720bf3d2a61687e2e4f988dcee02a0719ffa15265b05d376a494c81bef0",
+      "869a5a7d49361f670fe17187e4a72eb90d6f09e8576477a04a3b08514805eef2",
+      "00cd7068226c0d26157b22d9c4c545accd8be1c9e6419dc6f7003e3b8d5ded0f",
+      "0334619e9438736bde30ee9f41953add753b24312033822bcfe02a429b926d3e"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/horizons/NH001_Proof.lean"
+    }
+  }
+]

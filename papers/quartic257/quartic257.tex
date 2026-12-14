@@ -1,0 +1,234 @@
+% Agent-Model: gpt-6.2-astra
+% Agent-Platform: Codex CLI
+% Agent-Billing: subscription
+% v2 draft revisions: Agent-Model: claude-fable-5-2 / Agent-Platform: Claude Code CLI / Agent-Billing: subscription
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in,top=0.83in,bottom=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={nickplayscrypto},pdftitle={Rational points on the Fermat quartic X^4+Y^4=257Z^4}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}
+\DeclareFontFamily{U}{wncy}{}\DeclareFontShape{U}{wncy}{m}{n}{<->wncyr10}{}
+\DeclareSymbolFont{mcy}{U}{wncy}{m}{n}\DeclareMathSymbol{\Sha}{\mathord}{mcy}{"58}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{Rational points on the Fermat quartic\\ \(X^4+Y^4=257Z^4\)}
+\author{nickplayscrypto\\[-1pt]\small Independent Researcher}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the rational points on the diagonal quartic with coefficient
+\(257=1^4+4^4\). A two-cover descent on the genus-two curve of Flynn and
+Wetherell leaves a single square class. Its projection to an elliptic curve
+of rank one over \(\Q(\sqrt{514})\) restricts the rational abscissa to
+\(\infty\) or \(8/17\). The latter gives a negative value of the genus-two
+sextic. The computation uses elliptic Chabauty at \(23\); the prime \(31\)
+gives the same bound. The rank bound depends on the Cassels--Tate pairing:
+the \(2\)-Selmer group of the elliptic curve has rank six. A Magma script
+reproduces the arithmetic assertions.
+\end{abstract}
+
+\begin{theorem}\label{main}
+The rational projective points on \(D:X^4+Y^4=257Z^4\) are
+\[
+ [\pm1:\pm4:1]\quad\text{and}\quad[\pm4:\pm1:1],
+\]
+with the signs independent.
+\end{theorem}
+
+Flynn and Wetherell determined the rational points for coefficient \(17\)
+and gave a covering construction for primes \(p=a^4+b^4\). They list
+\(97\) and \(257\) among the unsolved cases and did not attempt them
+\cite[\S4]{FW}. P\u{a}durariu treated \(97\) \cite[Ch.~2]{Pad}. Their
+proposed attack uses elliptic curves over the quartic field
+\(\Q(\sqrt2,\sqrt{p})\). For \(257\) we work instead over a quadratic
+field: two of the three quadratic factors on the genus-two curve split over
+\(\Q(\sqrt{514})\). Selecting one root from each and retaining the third
+quadratic factor gives the elliptic curve used below. Of the two choices
+for the second root, only the one below gives a curve of rank less than two.
+
+\section{Reduction to a genus-two curve}
+Put
+\[
+ A(u)=25u^2-84u+50,\quad B(u)=9u^2+52u+18,\quad C(u)=u^2-2,
+\]
+and write \(H\) for the smooth projective model of \(v^2=f(u)=A(u)B(u)C(u)\).
+We recall the covering argument \cite[(4.1)--(4.5)]{FW} in this case.
+Take a primitive integral representative \((X,Y,Z)\) of a rational point
+on \(D\). Then \(Z\ne0\), and \(X,Y\) are coprime: a prime dividing both
+would divide \(Z\), since \(257\) is prime and its exponent in the
+coefficient is only one. Reduction modulo \(16\) shows that \(X,Y\) have
+opposite parity and \(Z\) is odd.
+
+Modulo \(257\), neither \(X\) nor \(Y\) vanishes. The four roots of
+\(t^4=-1\) are \(\pm4,\pm1/4\). Changing the sign of \(Y\) if necessary
+therefore makes \(X/Y\) equal to \(4\) or \(1/4\) in the residue field.
+Consequently the following two numbers are integers:
+\[
+ U=\frac{17(X^2+Y^2)-8XY}{257},\qquad
+ V=\frac{4(X^2+Y^2)-17XY}{257}.
+\]
+Expansion gives \(U^2-2V^2=Z^4\), \(X^2+Y^2=17U-8V\), and
+\(XY=4U-17V\). In particular \(U>0,\ U\equiv Z^2\bmod 4\), and \(V\)
+is even. The nonnegative integers \((U+Z^2)/2\) and \((U-Z^2)/4\) have
+product \((V/2)^2\). A prime dividing both divides \(U,V\); the inverse
+relations then force it to divide both \(X,Y\). Hence the two integers
+are coprime squares, say \(r^2,s^2\), with signs chosen so that \(V=2rs\).
+Substitution gives
+\begin{align*}
+ (X+Y)^2&=25(r^2+2s^2)-84rs,\\
+ (X-Y)^2&=9(r^2+2s^2)+52rs,\qquad Z^2=r^2-2s^2 .
+\end{align*}
+For \(s=0\) these equations give the points of Theorem~\ref{main}.
+For \(s\ne0\) they give an affine point of \(H(\Q)\) with
+\(u=r/s\) and \(v=(X+Y)(X-Y)Z/s^3\).
+
+\section{A degree-four factor over a quadratic field}
+Set \(K=\Q(w)\), \(w^2=514\), and put
+\[
+ \alpha=(42+w)/25,\qquad \beta=(-26+w)/9.
+\]
+These are roots of \(A,B\), respectively. Each of \(A,B,C\) is
+irreducible over \(\Q\), and \(f\) is squarefree. Its leading coefficient
+is \(15^2\), so \(H\) has two rational points at infinity.
+
+\begin{lemma}\label{lift}
+If \((u,v)\in H(\Q)\) is affine, then
+\((u-\alpha)(u-\beta)(u^2-2)\) is a square in \(K\).
+\end{lemma}
+\begin{proof}
+Let \(L=\Q[t]/(f(t))\), and let \(\theta\) be the class of \(t\).
+The even-degree two-cover descent sends \((u,v)\) to the class of
+\(u-\theta\) in \(L^\times/(\Q^\times L^{\times2})\). Every such class
+belongs to the fake two-Selmer set \cite[\S2]{BS}; the abscissa cannot be
+a root of \(f\). On this sextic, \texttt{TwoCoverDescent} gives a singleton,
+and the image of \(1\in L^\times\) is its element. These are the first
+assertions in the accompanying computation. Thus \(u-\theta=q h^2\)
+with \(q\in\Q^\times\) and \(h\in L^\times\).
+
+Identify \(L\) with \(K\times K\times\Q(\sqrt2)\) using evaluation at
+\(\alpha,\beta,\sqrt2\). Multiply the first two components of \(u-\theta\)
+by the norm of its third component to \(\Q\). The result is
+\((u-\alpha)(u-\beta)(u^2-2)\). The same operation on \(qh^2\) gives
+\(q^4\) times a square in \(K\).
+\end{proof}
+
+Write \(d=\alpha-\beta\) and set
+\[
+ a=d(\alpha^2-2),\qquad b=\alpha^2-2+2\alpha d,\qquad c=2\alpha+d.
+\]
+For \(y^2=(u-\alpha)(u-\beta)(u^2-2)\), let \(z=1/(u-\alpha)\).
+The coordinates \(\xi=az,\ \eta=ayz^2\) give the Weierstrass equation
+\[
+ E:\quad \eta^2=\xi^3+b\xi^2+ac\xi+a^2,\qquad
+ \pi=\alpha+a/\xi:E\longrightarrow\PP^1 .
+\]
+Indeed the transformed right-hand side equals
+\(a^2(1+dz)(1+2\alpha z+(\alpha^2-2)z^2)\). The exceptional branch
+value \(\alpha\) is irrational, and the two poles of \(\pi\) are
+\((0,\pm a)\). By Lemma~\ref{lift}, an affine rational point of \(H\)
+must give a point of \(E(K)\) with finite rational image under \(\pi\).
+
+\section{The rational images on the elliptic curve}
+\begin{lemma}\label{images}
+Exactly four points of \(E(K)\) have image in \(\PP^1(\Q)\) under \(\pi\).
+Two map to \(\infty\) and two to \(8/17\).
+\end{lemma}
+\begin{proof}
+We use elliptic Chabauty \cite{Bruin} and give the arithmetic inputs so
+that the global index condition can be checked separately. All computations
+below are asserted in \texttt{verify257.m} using Magma V2.30-1 \cite{Magma}.
+The rank of \(E(K)\) is one. The lower bound comes from the point
+\(P=(0,-a)\), a pole of \(\pi\). The upper bound does not follow from a
+\(2\)-descent alone: the \(2\)-Selmer group is \((\Z/2\Z)^6\), which gives
+only rank at most five. The Cassels--Tate pairing on the five-dimensional
+quotient of the Selmer group by the image of \(E(K)[2]\) has rank four, so
+its kernel has dimension one. Hence the rank is at most one and
+\(\Sha(E/K)[2]\cong(\Z/2\Z)^4\). The script
+recomputes the Selmer group and the pairing matrix and asserts both ranks;
+\texttt{RankBounds} returns \((1,1)\), in agreement. This is the one
+step of the proof that rests on a single implementation.
+
+The full torsion group is \(\Z/2\Z=\langle T\rangle\). The subgroup \(G\)
+supplied to Chabauty has the same torsion and one free generator \(P\).
+It is the group returned by \texttt{PseudoMordellWeilGroup}, whose Boolean
+flag is \texttt{false} for this curve; we do not use the flag, and verify
+the index condition directly. The two tests for
+divisibility by \(2\) in \(E(K)\) give
+\[
+    P\notin 2E(K),\qquad P+T\notin 2E(K).
+\]
+It follows that \([E(K):G]\) is finite and odd. Indeed, if the free
+coordinate of \(P\) in a basis modulo torsion were even, then one of
+\(P,P+T\) would be twice a point of \(E(K)\). Here we use that
+\(E(K)[2]=\{O,T\}\): the quadratic cofactor of the Weierstrass cubic has
+non-square discriminant in \(K\).
+
+The elliptic model is integral at \(23\) and \(31\). Its discriminant
+and \(a\) are units at every place above these primes, as checked by
+their norms. Thus the model has good reduction, and the fractional
+linear transformation of the Weierstrass abscissa has good reduction.
+For each prime the three relevant outputs of \texttt{Chabauty} are
+\[
+\begin{array}{c|ccc}
+ p & \text{upper bound }N & \text{points found }\#V
+       & \text{index condition }I\\ \hline
+ 23&4&4&2\\
+ 31&4&4&2
+\end{array}
+\]
+The bound applies to all of \(E(K)\) when \([E(K):G]\) is coprime
+to \(I\) \cite{Handbook}. We have just verified that condition.
+Either row therefore exhausts the points. Evaluating the extended
+projective map on the four points gives the stated images and
+multiplicities.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The only possible finite abscissa for \(H(\Q)\) is \(8/17\). At that point
+\[
+ (A,B,C)(8/17)=\frac1{289}(4626,12850,-514).
+\]
+Their product is negative, so an affine rational ordinate is impossible.
+The covering argument now forces \(s=0\), whence
+\(\{|X/Z|,|Y/Z|\}=\{1,4\}\). Conversely \(1^4+4^4=257\), giving all
+eight points.
+\end{proof}
+
+\paragraph{Computational materials.}
+The ancillary files contain the complete Magma input and the output of
+a successful run. Running \texttt{magma verify257.m} in a fresh
+V2.30-1 session reproduces the checks with the default arithmetic bounds;
+the script sets no class group bounds, so class groups are computed
+unconditionally.
+The two primes cross-check the local calculation; both use the same
+descent and Mordell--Weil computations.
+
+\paragraph{AI assistance.}
+OpenAI Codex (GPT-6.2 Astra) assisted substantially in constructing the
+proof, writing and running the verification code, and drafting the manuscript.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{Bruin} N. Bruin, Chabauty methods using elliptic curves,
+\emph{J. Reine Angew. Math.} \textbf{562} (2003), 27--49.
+\bibitem{BS} N. Bruin and M. Stoll, Two-cover descent on hyperelliptic
+curves, \emph{Math. Comp.} \textbf{78} (2009), 2347--2370.
+\bibitem{FW} E. V. Flynn and J. L. Wetherell, Covering collections and a
+challenge problem of Serre, \emph{Acta Arith.} \textbf{98} (2001), 197--205.
+\bibitem{Pad} O. P\u{a}durariu, \emph{Rational points on curves with extra
+structure}, Ph.D. thesis, Boston University, 2023, Chapter 2.
+\href{https://hdl.handle.net/2144/49226}{hdl:2144/49226}.
+\bibitem{Magma} W. Bosma, J. Cannon and C. Playoust, The Magma algebra
+system I: The user language, \emph{J. Symbolic Comput.} \textbf{24}
+(1997), 235--265.
+\bibitem{Handbook} Computational Algebra Group, \emph{Magma Handbook},
+V2.30-1, sections
+\href{https://docs.magma-maths.org/ArithmeticGeometry/HyperellipticCurves/two-selmer-set.html}{Two-Selmer Set of a Curve},
+\href{https://docs.magma-maths.org/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/over_anf.html}{Elliptic Curve Chabauty} and
+\href{https://docs.magma-maths.org/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html}{Mordell--Weil Groups and Descent Methods}.
+\end{thebibliography}
+\end{document}

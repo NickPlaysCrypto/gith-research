@@ -1,0 +1,67 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "290afc85b414ddba0001bfb27b972eecf91c6dc187d1ea49ba3c28bf3ff163ea",
+        "event.json": "0b7aa9aff60c19d81f8b6ad855c349f1a7a32ca36c9f23663b3d6b43da358321"
+      },
+      "id": "0b7aa9aff60c19d81f8b6ad855c349f1a7a32ca36c9f23663b3d6b43da358321",
+      "index": 2,
+      "salt": "c642d594b6f8ea189ed86f08017c1e484b13569c6d9c281ec2002f7531e560c7",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "a1b6761192a4877762f7178de10dcfbc9f13bc770185f02fa1aaacae9a67f5d7",
+      "bc16c5dd5aa8065ab769b503008402f8fa1cdec0a7649c4094e7a9dfa4cbdb2e",
+      "dae85dcda28556d70606be34b2da2f46177dddc8b707b416ee87dbc848017023"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Budget.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "86f97c9d036f0bbee51d872ae62f4a4ab5a4f4999f0115f796803f93c677e174",
+        "event.json": "aba52f4380d99c5f603dc37073c67d610cd4b2c41d24eb2bb1258c122ef539d0"
+      },
+      "id": "aba52f4380d99c5f603dc37073c67d610cd4b2c41d24eb2bb1258c122ef539d0",
+      "index": 3,
+      "salt": "234b8f291f73739dbbacc0b4bdfc9ef896b5097d7d66761f5b03b21461f6c0ef",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "a46c4096a4cb3bfff27c9b38a209d59e18cd49d2920697ad3c0fa441d6035824",
+      "bc16c5dd5aa8065ab769b503008402f8fa1cdec0a7649c4094e7a9dfa4cbdb2e",
+      "dae85dcda28556d70606be34b2da2f46177dddc8b707b416ee87dbc848017023"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Caps.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "57e159ed9c1b3bc5e0db1c7668b98d875b494050e69ef2d61b549b31017811c3",
+        "event.json": "b1a8bc6b0e9e95904b438a125f980bc47b714ed065c87f13743a1ff5666d88bb"
+      },
+      "id": "b1a8bc6b0e9e95904b438a125f980bc47b714ed065c87f13743a1ff5666d88bb",
+      "index": 4,
+      "salt": "f92a40ffb98801ba481e70f52c862b19afa29e552283f3366cb9a50ba955e3f3",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "b3371d1b67c5845727fbc76f4a8a276ef36f77a7e90daf640ff5cea07ae77b79",
+      "9b41d7ac31e9000fdaaa07271956abb81ee0a011eed33f09cdce59b94012f093"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Slices.lean"
+    }
+  }
+]

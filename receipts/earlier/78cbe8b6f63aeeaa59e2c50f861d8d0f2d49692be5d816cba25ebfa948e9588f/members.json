@@ -1,0 +1,46 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "7aa006a69c4615a2935e3eb5cc4ca39cc64d96885f74c7b15f4916c07c5bafb4",
+        "event.json": "13dab6f6038e293e7354d5ba4ab3e1f1e6f2956ca481cd04f7ee84d43652cc1a"
+      },
+      "id": "13dab6f6038e293e7354d5ba4ab3e1f1e6f2956ca481cd04f7ee84d43652cc1a",
+      "index": 1,
+      "salt": "6cdff450c806f5c8b6f9c1ac5a01e14de097e2c8624ce4e454beb2490964cee5",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "5a7f99aad933a6e36e8cec114418eee9f650e4f78a6095dac87902903ab92576",
+      "deac0489d1aa3d18e3c8ee9553d4e8503f0120d21fbea3ff0a83e89fad5b5df3",
+      "6541e051ce9532505b82a76e34e58235861385650aa2b7c8c97cb8887e654a67"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Geometric.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "3ec1f0acc4dc3dada27df728b3c78c604edc2bac45f142253bb45b42ced51b9f",
+        "event.json": "d836e8ddb9e7e02fbb1801a7b36e85a26178ac419d626f06c9a9f0d3a5f63813"
+      },
+      "id": "d836e8ddb9e7e02fbb1801a7b36e85a26178ac419d626f06c9a9f0d3a5f63813",
+      "index": 2,
+      "salt": "26bf0902a89ceb8f7c58a15a882e0adf7f3828464a55a1d3eb43d7543629575f",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "450159aa361b8ee68fb7a26964c693d1f57a629d7d855c2b8fafc2062ba2caa9",
+      "67749c85740ea1cb8a2ae1cb2a3eeb0b8cc4f833e9eac42d18fa2439ad22cd26",
+      "6541e051ce9532505b82a76e34e58235861385650aa2b7c8c97cb8887e654a67"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/testing-escape/Packing.lean"
+    }
+  }
+]

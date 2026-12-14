@@ -1,0 +1,1478 @@
+{
+  "formal/astrometry/Amplitude.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/Budget.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/Discriminate.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/Geometry.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/Projection.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/Reject.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/face.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/phase.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/astrometry/triplet.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/count-factories/Algebraic.lean": {
+    "existed_by_utc": "2026-12-14T00:39:41+00:00",
+    "root": "af09b9c3b6bdaca9ae2d004579a1c3b84d4da2774b461bc4bd83df90f30fb916"
+  },
+  "formal/count-factories/Axis.lean": {
+    "existed_by_utc": "2026-12-14T00:17:21+00:00",
+    "root": "ab7a96864cfa4774bf40fb4c3f4b6b0e017dc90d48c2041ef8f44f882d62dde6"
+  },
+  "formal/count-factories/Blocks.lean": {
+    "existed_by_utc": "2026-12-13T23:24:06+00:00",
+    "root": "60ffdead23cd48a451dede1b71076b47356cabe4abace46704d01caeb1a1ebe9"
+  },
+  "formal/count-factories/Branches.lean": {
+    "existed_by_utc": "2026-12-14T00:00:57+00:00",
+    "root": "f193349947c3bd8356e1c2ed29923f00f80bebf87d5239ed6b2b62ac35fd462d"
+  },
+  "formal/count-factories/Budget.lean": {
+    "existed_by_utc": "2026-12-13T23:55:53+00:00",
+    "root": "95adf5da288931c1bd482375feed9f8a4b135e36ba79e045b70c352355792882"
+  },
+  "formal/count-factories/Caps.lean": {
+    "existed_by_utc": "2026-12-13T23:55:53+00:00",
+    "root": "95adf5da288931c1bd482375feed9f8a4b135e36ba79e045b70c352355792882"
+  },
+  "formal/count-factories/Charts.lean": {
+    "existed_by_utc": "2026-12-14T00:07:16+00:00",
+    "root": "c0598e07fa35647a5bde2e26c429a5898ae83a08b41cbf00a5d6e2d655dc8ff5"
+  },
+  "formal/count-factories/DFinite.lean": {
+    "existed_by_utc": "2026-12-14T00:48:00+00:00",
+    "root": "ecc791fd3dc6c3ca40d285081fffd961840d1506cb2c1e2d9f615def755e362f"
+  },
+  "formal/count-factories/DerivativeSpan.lean": {
+    "existed_by_utc": "2026-12-14T00:44:44+00:00",
+    "root": "7d42d83895ed092ae301564cc5a3692402ec47bc1069fd7b21897ab814550864"
+  },
+  "formal/count-factories/Discount.lean": {
+    "existed_by_utc": "2026-12-14T00:20:28+00:00",
+    "root": "98a4f171d4038bdb39115e4de030dab8f8eac410a6fcad5a7b83de79bc12eaf9"
+  },
+  "formal/count-factories/Eliminate.lean": {
+    "existed_by_utc": "2026-12-14T00:39:41+00:00",
+    "root": "af09b9c3b6bdaca9ae2d004579a1c3b84d4da2774b461bc4bd83df90f30fb916"
+  },
+  "formal/count-factories/Euler.lean": {
+    "existed_by_utc": "2026-12-14T00:48:41+00:00",
+    "root": "974582cb2074f98a2406e48b59d5c6a25981b1770a2e5f2c7a9049d617ddb411"
+  },
+  "formal/count-factories/Factory.lean": {
+    "existed_by_utc": "2026-12-13T23:50:50+00:00",
+    "root": "bd6f713309a1bfc1dab9934ff18bc0f7c8c8ef69a3c5d0c498928fd1ae311e2a"
+  },
+  "formal/count-factories/Fast.lean": {
+    "existed_by_utc": "2026-12-14T00:00:57+00:00",
+    "root": "f193349947c3bd8356e1c2ed29923f00f80bebf87d5239ed6b2b62ac35fd462d"
+  },
+  "formal/count-factories/Formal.lean": {
+    "existed_by_utc": "2026-12-14T00:44:44+00:00",
+    "root": "7d42d83895ed092ae301564cc5a3692402ec47bc1069fd7b21897ab814550864"
+  },
+  "formal/count-factories/Geometric.lean": {
+    "existed_by_utc": "2026-12-13T23:48:46+00:00",
+    "root": "78cbe8b6f63aeeaa59e2c50f861d8d0f2d49692be5d816cba25ebfa948e9588f"
+  },
+  "formal/count-factories/Graph.lean": {
+    "existed_by_utc": "2026-12-14T00:17:21+00:00",
+    "root": "ab7a96864cfa4774bf40fb4c3f4b6b0e017dc90d48c2041ef8f44f882d62dde6"
+  },
+  "formal/count-factories/Isolated.lean": {
+    "existed_by_utc": "2026-12-14T00:49:11+00:00",
+    "root": "767ac2ddb4c8a2b856cafeb5e2a50456e2a64c6bcc893a5d9023eb6a5c918ad3"
+  },
+  "formal/count-factories/Lift.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/count-factories/Memory.lean": {
+    "existed_by_utc": "2026-12-14T00:12:19+00:00",
+    "root": "5b5109b2e5a8e997b1c331169c92a57ac7859a23724d507c8d0a0e4681bf675b"
+  },
+  "formal/count-factories/Observables.lean": {
+    "existed_by_utc": "2026-12-14T00:12:19+00:00",
+    "root": "5b5109b2e5a8e997b1c331169c92a57ac7859a23724d507c8d0a0e4681bf675b"
+  },
+  "formal/count-factories/Output.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/count-factories/Project.lean": {
+    "existed_by_utc": "2026-12-14T00:39:41+00:00",
+    "root": "af09b9c3b6bdaca9ae2d004579a1c3b84d4da2774b461bc4bd83df90f30fb916"
+  },
+  "formal/count-factories/Quotient.lean": {
+    "existed_by_utc": "2026-12-14T00:44:44+00:00",
+    "root": "7d42d83895ed092ae301564cc5a3692402ec47bc1069fd7b21897ab814550864"
+  },
+  "formal/count-factories/Rays.lean": {
+    "existed_by_utc": "2026-12-14T00:06:00+00:00",
+    "root": "067bdfffdac7118c65e2ee2a567cc583da38f53ba5fd72a534ebec4337fa23fb"
+  },
+  "formal/count-factories/RealQE.lean": {
+    "existed_by_utc": "2026-12-14T00:39:41+00:00",
+    "root": "af09b9c3b6bdaca9ae2d004579a1c3b84d4da2774b461bc4bd83df90f30fb916"
+  },
+  "formal/count-factories/Recurrence.lean": {
+    "existed_by_utc": "2026-12-14T00:17:21+00:00",
+    "root": "ab7a96864cfa4774bf40fb4c3f4b6b0e017dc90d48c2041ef8f44f882d62dde6"
+  },
+  "formal/count-factories/Schedule.lean": {
+    "existed_by_utc": "2026-12-14T00:00:57+00:00",
+    "root": "f193349947c3bd8356e1c2ed29923f00f80bebf87d5239ed6b2b62ac35fd462d"
+  },
+  "formal/count-factories/Semilinear.lean": {
+    "existed_by_utc": "2026-12-14T00:12:19+00:00",
+    "root": "5b5109b2e5a8e997b1c331169c92a57ac7859a23724d507c8d0a0e4681bf675b"
+  },
+  "formal/count-factories/Sensors.lean": {
+    "existed_by_utc": "2026-12-14T00:12:19+00:00",
+    "root": "5b5109b2e5a8e997b1c331169c92a57ac7859a23724d507c8d0a0e4681bf675b"
+  },
+  "formal/count-factories/Slices.lean": {
+    "existed_by_utc": "2026-12-13T23:55:53+00:00",
+    "root": "95adf5da288931c1bd482375feed9f8a4b135e36ba79e045b70c352355792882"
+  },
+  "formal/count-factories/Sparse.lean": {
+    "existed_by_utc": "2026-12-14T00:52:19+00:00",
+    "root": "e3a0e6fc8f1836edd24e30a0c8411cc01161d4baca47b4e1f6d7e1ff555f33d2"
+  },
+  "formal/count-factories/Stack.lean": {
+    "existed_by_utc": "2026-12-14T00:26:32+00:00",
+    "root": "744879bbe347c8bb87924371aa9908e999e213d8cc2b16d13d84d33798e68d8b"
+  },
+  "formal/count-factories/THIRD_PARTY.md": {
+    "existed_by_utc": "2026-12-14T00:52:19+00:00",
+    "root": "e3a0e6fc8f1836edd24e30a0c8411cc01161d4baca47b4e1f6d7e1ff555f33d2"
+  },
+  "formal/count-factories/TailSeries.lean": {
+    "existed_by_utc": "2026-12-14T00:17:21+00:00",
+    "root": "ab7a96864cfa4774bf40fb4c3f4b6b0e017dc90d48c2041ef8f44f882d62dde6"
+  },
+  "formal/count-factories/Tiles.lean": {
+    "existed_by_utc": "2026-12-14T00:06:00+00:00",
+    "root": "067bdfffdac7118c65e2ee2a567cc583da38f53ba5fd72a534ebec4337fa23fb"
+  },
+  "formal/count-factories/Uniqueness.lean": {
+    "existed_by_utc": "2026-12-14T00:44:44+00:00",
+    "root": "7d42d83895ed092ae301564cc5a3692402ec47bc1069fd7b21897ab814550864"
+  },
+  "formal/count-factories/Words.lean": {
+    "existed_by_utc": "2026-12-13T23:47:05+00:00",
+    "root": "c3c9f4b4558f4cebecd99d43038d49e1554b4c3aeaea487d2d5f82e9aeac4dac"
+  },
+  "formal/dimer-width/DimerBounds.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Conjugates.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Families.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Generic.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Hankel.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Moments.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Planes.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Product.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Radicals.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Support.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/Table.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/W2.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/W3.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/W4.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/W5.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerBounds/W6.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Column.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Frobenius.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Gates.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Lift.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Modes.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Operators.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Products.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Rank.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Separation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Splitting.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerParity/Waves.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerStrip.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Boundary.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Core.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Cover.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Endpoint.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Errors.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Face.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Lattice.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Limit.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Positive.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Rank.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Reflection.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Sections.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/DimerTransfer/Surface.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/dimer-width/ParityCheck.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/fermat-hunt/Checks.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/fermat-hunt/Inverse.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/fermat-hunt/Lines.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/horizons/NH001_Proof.lean": {
+    "existed_by_utc": "2026-12-14T16:55:10+00:00",
+    "root": "3baa977c6690afa7614b0c27e4ead2407ed153b200a7beb7bdffa63aafaf2857"
+  },
+  "formal/lean-methods/Examples.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Amplification.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Arithmetic/DivisorRank.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Assembly.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Balance.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/BinaryRows.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/BitFilter.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Blocks.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Cap.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Capacity.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/CommonZero.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Comparison.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Constraint.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Crossings.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/FiberKill.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/HoneycombStrip.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/All.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/Atom.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/Lattice.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/LowerBound.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/Reciprocal.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/InverseSpectral/Trace.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Joint.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Marking.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/MixedDescent.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/MomentSquare.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Multiplicity.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Radix.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/RankOneTransfer.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Reserve.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/SignedBudget.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/SignedTransfer.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/All.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Amplify.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Compact.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Compiler.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Fragment.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/FreeQuotient.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/FreeSofic.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/FreeTarget.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Gap.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Geometry.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Glue.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Hardness.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Higman.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/HigmanPair.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Local.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Model.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Models.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/OddMinor.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/OneRelation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Presentation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Profiles.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Reduction.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Reflect.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Repair.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Seed.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Separation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Stabilize.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/StableGap.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Switch/Words.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/TiedSums.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Travel.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/Walsh.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/lean-methods/H1Methods/WittEnergy.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/Check.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Bilayer.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Boundary.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Casts.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Delay.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Design.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Frequency.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Gas.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Gates.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Global.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Grid.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Hankel.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Interactions.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Main.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Monomers.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Occupancy.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Order.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Propagation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/ParityStrips/Specialize.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/parity-strips/geometry/applications/Syndrome.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/proof-development-determinants/Intervals.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/proof-development-diameters/Circular.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/Directional.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/FixedValues.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/GroupDegree.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/GroupRank.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/MovingPole.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/PowerDegree.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/Recovery.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/RootCount.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/Science.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/Separation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/ShiftWindows.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/TowerRank.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/schanuel-spectra/Witnesses.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signature-lifting-latin-study-paper/Amplification.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-latin-study-yu/Clause.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-power-lifting/Arithmetic.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-adversarial/Obstruction.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Assembly.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Code.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Compiler.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Contractible.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/DiskGeometry.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/DiskLip.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Gluing.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/HardBridge.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/HardFamily.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Incidence.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Lipschitz.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Main.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Preparation.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Routing.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/SeedTransfer.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-switch-review/Tagged.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting-yu-proof-lean/Slim.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting/AllObstructions.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting/MultiLatin.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting/Pivot.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signature-lifting/TwoColors.lean": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "formal/signed-partitions-returns/Blocks.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions-returns/Periods.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions-returns/Splice.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions-returns/Sufficient.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions/Deviation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions/Seed.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions/Tails.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/signed-partitions/Tight.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/sphere/EM000_Proof.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/sphere/EM004a_Proof.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/sphere/EM004b_Proof.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Complexity.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Core.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Discovery.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Examples.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Extensions.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Fiber.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/FiberDistance.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Geometry.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Inverse.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Metric.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/PowerSum.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/QuarticFiber.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Search.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/structural-invariant/Invariant/Transport.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-escape/BudgetColor.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Capacity.lean": {
+    "existed_by_utc": "2026-12-13T23:41:39+00:00",
+    "root": "b1c020b0871da3629b54a645c92c7d7054b648e054d73a84d7e42e9dfaa32553"
+  },
+  "formal/testing-escape/Color.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Envelope.lean": {
+    "existed_by_utc": "2026-12-13T23:41:39+00:00",
+    "root": "b1c020b0871da3629b54a645c92c7d7054b648e054d73a84d7e42e9dfaa32553"
+  },
+  "formal/testing-escape/Forced.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Four.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Islands.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Merge.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Overlap.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Packing.lean": {
+    "existed_by_utc": "2026-12-13T23:48:46+00:00",
+    "root": "78cbe8b6f63aeeaa59e2c50f861d8d0f2d49692be5d816cba25ebfa948e9588f"
+  },
+  "formal/testing-escape/Project.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Restart.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Spectrum.lean": {
+    "existed_by_utc": "2026-12-13T23:41:39+00:00",
+    "root": "b1c020b0871da3629b54a645c92c7d7054b648e054d73a84d7e42e9dfaa32553"
+  },
+  "formal/testing-escape/Three.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Trail.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-escape/Width.lean": {
+    "existed_by_utc": "2026-12-13T23:32:56+00:00",
+    "root": "81873863a3aeacb07d4af7861dc88c490beda27a7bcb41dba08b7a6668937087"
+  },
+  "formal/testing-hhw-global-invariant/Barrier.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Blind.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Branches.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Carry.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Cutoff.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Cycles.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Disclosure.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Example.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Exchange.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Fibre.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Five.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/History.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Incidence.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Interval.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Ledger.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Product.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Saving.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Sibling.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/SquareA.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/SquareB.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Stopping.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Templates.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Tree.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-hhw-global-invariant/Triangle.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/testing-joint/Joint.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-joint/JointCheck.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-joint/JointProfile.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-joint/Prefix.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-joint/Scan.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-joint/Seven.lean": {
+    "existed_by_utc": "2026-12-14T00:32:43+00:00",
+    "root": "185888fa4d082cac6ceb9f6e618d284e6df4416e31beb30bd7fcb853a785471c"
+  },
+  "formal/testing-sparse/Bridge.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Controls.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/EightScan.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Exclude.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Finish.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Judge.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Packed.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Policy.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Route.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Samples.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Sparse.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-sparse/Sweep.lean": {
+    "existed_by_utc": "2026-12-14T01:04:03+00:00",
+    "root": "4b27961336d717cc6f06aad98b513a424abe72fdaa5388fdee6de2b0c6a4949f"
+  },
+  "formal/testing-stopping/Budget.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Ceiling.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Eight.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Exact.lean": {
+    "existed_by_utc": "2026-12-13T23:01:31+00:00",
+    "root": "4d7773452c5447aa26baed5aaf10131ab37a2ce09403718c552fb00e73425655"
+  },
+  "formal/testing-stopping/Frontier.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Pivot.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Rate.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Reserve.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Retain.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/Singleton.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/testing-stopping/TriangleWitness.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "59f49ba19a349eb6d975ba460523ea7f99ab8f7235beccba41be6d5730310d2e"
+  },
+  "formal/transfers-formal/Applications.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Assignment.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Corners.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Digits.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Flow.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Goh.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/LTS.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Matroid.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Methods.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Period.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Permanents.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/PrimeRace.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/ProductSeries.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Queues.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Rounding.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Rule873.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Rule998.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Slopes.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/SquareSeries.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/TauPairs.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Tensor.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-formal/Trace.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-goh-loss/Divisibility.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-goh-loss/Eight.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-goh-loss/Nine.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-literature-convergence/Allocation.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-lts-methods/Endpoint.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-lts-methods/Readout.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers-lts-methods/Strategies.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers/ProjectionDefect.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers/QuarticThreshold.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "formal/transfers/TournamentDefect.lean": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "notes/schanuel/SOLVES.md": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/count-factories/main.tex": {
+    "existed_by_utc": "2026-12-14T00:54:38+00:00",
+    "root": "815f0eb1f2c6853a4a314b3c7b3eb25f1f8cfda72a7cd10a5c776c461889d921"
+  },
+  "papers/honeycomb-boundary/README.md": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/honeycomb-boundary/honeycomb.pdf": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/honeycomb-boundary/honeycomb.tex": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/quartic257/quartic257.pdf": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/quartic257/quartic257.tex": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/quartic2657-audit/AUDIT.md": {
+    "existed_by_utc": "2026-12-13T22:57:59+00:00",
+    "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59"
+  },
+  "papers/signature-lifting/2026-12-11-signature-lifting.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/binary.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/extensions.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/joint.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/packing.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/power-lifting.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/slim.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/switch-applications.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/switch-contractible.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/switch-review.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/switch.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  },
+  "papers/signature-lifting/tristochastic.pdf": {
+    "existed_by_utc": "2026-12-14T01:00:09+00:00",
+    "root": "7baeb8b7883a2ad98af9791ece52d5ee02983f4c99f48e4988138064ea7b6a51"
+  }
+}

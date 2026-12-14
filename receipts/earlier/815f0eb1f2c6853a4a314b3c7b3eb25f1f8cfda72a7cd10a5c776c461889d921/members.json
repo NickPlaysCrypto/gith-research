@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.tex": "d9959374d4b7d29979a076535490ab24eca978748ab92a96ba5bbef620ad379f",
+        "event.json": "e6ee99e83006f6e5604be43d34484f69cec0ae8a58152ab9b7b7bbdcb2b3b7e4"
+      },
+      "id": "e6ee99e83006f6e5604be43d34484f69cec0ae8a58152ab9b7b7bbdcb2b3b7e4",
+      "index": 5,
+      "salt": "4543d105f140e485321dbc533f58f260332bfd8cea531ea20f3b5ac17f0f9536",
+      "size": 7,
+      "stage": "manuscript",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "6e39da1445a684b814d01ee299b84fe76b07f90db041d11e7b879c4cd9b941e6",
+      "333160d2ce9db30915bde72e7f36975ab615f32b2f4dc7f24497ec58cad9ccce",
+      "f754943d8cbb6a88130ed10e553ce422fc51e4284d7657390e384202a1f96ca8"
+    ],
+    "disclosed": {
+      "artifact.tex": "papers/count-factories/main.tex"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "bf23e4ce28447053a6b08c6c50d9ac25acd8f367e64c48fad5dce6bf98907b2a",
+        "event.json": "9cb33dc9158f12247b39515aeeedae64785c67fec0daecbb92a7ff0bc0b564c6"
+      },
+      "id": "9cb33dc9158f12247b39515aeeedae64785c67fec0daecbb92a7ff0bc0b564c6",
+      "index": 1,
+      "salt": "d2a68c326069181a679b239c2324b48ab3741b492d9921936ce66927816f957a",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "bf82e50e157a094e03ef1bb8b03211ff485b97644a5570b00540d47c0d5c9c65",
+      "641bfa3d05c25190dbf41be752d6d38b59394e5a84ec540ba23dcc8583a41321"
+    ],
+    "disclosed": {
+      "artifact.lean": "formal/count-factories/Euler.lean"
+    }
+  }
+]
