@@ -1,6 +1,6 @@
 # Ghost in the Harness · Research archive
 
-**129 research records** · [16 manuscript PDFs](papers/README.md) · [59 research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
+**131 research records** · [16 original manuscript PDFs](papers/README.md) · [59 original research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
 
 This collection follows mathematical arguments from a first construction to the point where a reader can check them, find a missing assumption, or try the method elsewhere. It also records experiments that failed and observations worth testing on new data. The [machine-readable catalog](catalog.json) gives each record a stable ID and an evidence label.
 
@@ -11,6 +11,11 @@ This collection follows mathematical arguments from a first construction to the 
 - **Could one more measurement change the conclusion?** Compare the [Gaia timing correction](findings/astronomy.md#signed-scale) with [eight sensitivity tests](studies/README.md). The first changes the inputs. The second holds denominators fixed.
 - **What can a formal proof tell us about a theory?** [Nested horizons](notes/horizons/README.md) pairs a speculative model with a [scaling obstruction](formal/horizons/NH001_Proof.lean). The calculus is testable independently of the hypothesis.
 
+## Latest additions
+
+- [Nested Horizons. Which orbits distinguish hidden layers?](findings/spectra.md#nested-horizons)
+- [Recovering a dimensionless mass from two clock readings](findings/spectra.md#nested-clock-inverse)
+
 ## Browse by subject
 
 | Subject | Records | Example |
@@ -20,7 +25,7 @@ This collection follows mathematical arguments from a first construction to the 
 | [Matchings and transfer matrices](findings/strips.md) | 14 | Boundary ranks for honeycomb matchings |
 | [Discrete geometry, topology and repair](findings/lifting.md) | 16 | Simultaneous lifting of event records |
 | [Adaptive queries and combinatorics](findings/testing.md) | 19 | An inclusive bound for adaptive group testing |
-| [Spectra, inverse problems and physics](findings/spectra.md) | 16 | Can a projected information counter reproduce orbital clocks? |
+| [Spectra, inverse problems and physics](findings/spectra.md) | 18 | Can a projected information counter reproduce orbital clocks? |
 | [Astronomy and measurement](findings/astronomy.md) | 14 | A lower bound from orbital geometry |
 | [Algorithms, reusable methods and controls](findings/methods.md) | 12 | Keep reflected unknowns coupled |
 | [Observations from four public datasets](findings/studies.md) | 8 | SWOT within 25 cm, full vs partial coverage |
@@ -29,7 +34,7 @@ This collection follows mathematical arguments from a first construction to the 
 
 [Verification guide](VERIFY.md) · [Earlier evidence by file](earlier.json) · [Edition manifest](EDITION.json) · [Scope and credits](SCOPE.md)
 
-The 14 December 2026 edition has two RFC 3161 timestamp signatures. **369 files also have earlier evidence** in 28 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
+The v2026.12.14.2 edition has two RFC 3161 timestamp signatures. **370 files also have earlier evidence** in 29 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
 
 With Python 3.11 or newer and OpenSSL 3 on the path, review the verifier and its trust pins first. Then run in an isolated environment.
 
@@ -40,8 +45,8 @@ python3 -m venv .venv
 .venv/bin/python -B checks.py
 ```
 
-[382 Lean source files](verification/builds.json) were compiled for this edition. The larger [certificate collections](certificates/README.md) have separate replay requirements. Some papers extend beyond what has been checked in Lean. A pull request can cover a single intermediate step.
+[382 Lean source files](verification/builds.json) were compiled for the first edition. The larger [certificate collections](certificates/README.md) have separate replay requirements. Some papers extend beyond what has been checked in Lean. A pull request can cover a single intermediate step.
 
 ## Cite, reuse or correct a record
 
-Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.
+Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14.2), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.

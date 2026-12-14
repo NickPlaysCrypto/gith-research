@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.14",
+  "edition": "2026.12.14.2",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1172,6 +1172,24 @@
       "claim": "The first partition gave 3/194 versus 3/334. The second gave 10/196 versus 6/319. The strict direction survives up to 1 and 6 adverse numerator edits respectively, with fixed denominators. One adverse edit is the entire first-partition margin in the fixed-denominator model.",
       "artifact": "studies/README.md",
       "page": "findings/studies.md#radioLow"
+    },
+    {
+      "id": "nested-horizons",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "Nested Horizons. Which orbits distinguish hidden layers?",
+      "claim": "At fixed exterior and central mass, ordering the enclosed mass throughout a static cluster orders the inner clock rates. Without that ordering, two three-layer examples share the inner rate to numerical precision yet differ by about 3.12 degrees in a crossing orbit.",
+      "artifact": "additions/nested-horizons/README.md",
+      "page": "findings/spectra.md#nested-horizons"
+    },
+    {
+      "id": "nested-clock-inverse",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Recovering a dimensionless mass from two clock readings",
+      "claim": "For w = c(x − l) and z = c(1 − 3x), the ratio (w + lz)/(z + 3w) equals x. A second pair of lemmas compares the radial lapse gradients for ordered compactness inputs.",
+      "artifact": "additions/nested-clock-inverse/NH013_Proof.lean",
+      "page": "findings/spectra.md#nested-clock-inverse"
     }
   ]
 }

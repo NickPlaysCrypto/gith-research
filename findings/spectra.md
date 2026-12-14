@@ -18,6 +18,8 @@
 - [Pair counts can resolve graph collisions](#graphs)
 - [Signed closure on a six-site ring](#kagome)
 - [Sensitivity in a pyrite comparison](#superconductors)
+- [Nested Horizons. Which orbits distinguish hidden layers?](#nested-horizons)
+- [Recovering a dimensionless mass from two clock readings](#nested-clock-inverse)
 
 <a id="nested"></a>
 
@@ -178,3 +180,39 @@ In an ideal ring with unit internal hopping, 32 of 64 signed contact patterns cl
 In 35 previously scored phases the predicted value for IrS₂ exceeded RhS₂ under eight matched settings. With settings varied separately the gap could shrink to 0.1101 K. These are re-ranked predictions with no experimental or ambient-stability claim.
 
 [Source or related work](https://www.materialscloud.org/)
+
+<a id="nested-horizons"></a>
+
+## Nested Horizons. Which orbits distinguish hidden layers?
+
+**Conditional result** · `nested-horizons`
+
+At fixed exterior and central mass, ordering the enclosed mass throughout a static cluster orders the inner clock rates. Without that ordering, two three-layer examples share the inner rate to numerical precision yet differ by about 3.12 degrees in a crossing orbit.
+
+**Assumptions.** Spherical zero-radial-pressure layers, matched vacuum collar, flat dust plus a cosmological constant, stable test orbits and a specified parent-to-matter map.
+
+**Evidence.** The accompanying simulation solves the field equations and integrates geodesics two ways. Eleven tests cover the examples, including 512 erasure patterns. NickPlaysCrypto developed this with AI assistance. The guide credits the underlying methods.
+
+**Limits.** Synthetic comparison. Ordinary matter with the same stress tensor makes the same predictions. No observation establishes the proposed parent or the microscopic origin of the encoding.
+
+**Reuse.** Use calibrated circular clocks between layers to infer cumulative masses, then test an eccentric passage. A single deep clock can lose that information.
+
+[README.md](../additions/nested-horizons/README.md) · [Replay.md](../additions/nested-horizons/Replay.md) · [Sources.md](../additions/nested-horizons/Sources.md)
+
+<a id="nested-clock-inverse"></a>
+
+## Recovering a dimensionless mass from two clock readings
+
+**Lean source** · `nested-clock-inverse`
+
+For w = c(x − l) and z = c(1 − 3x), the ratio (w + lz)/(z + 3w) equals x. A second pair of lemmas compares the radial lapse gradients for ordered compactness inputs.
+
+**Assumptions.** Real coefficients, nonzero c and 1 − 3l for the inverse. The comparison needs positive radial factors and a positive 1 − 3l for a strict sign.
+
+**Evidence.** Five statements were replayed in Lean 4.33.1, SafeVerify and nanoda. The other two identities cancel a common scale and simplify the outgoing boundary factor.
+
+**Limits.** The formal statements cover algebra and order. The gravitational field, matching and physical measurement assumptions require separate justification.
+
+**Reuse.** Use the same normalization for both clock readings. Degenerate coefficients or unknown radii prevent this simple inversion.
+
+[NH013_Proof.lean](../additions/nested-clock-inverse/NH013_Proof.lean)

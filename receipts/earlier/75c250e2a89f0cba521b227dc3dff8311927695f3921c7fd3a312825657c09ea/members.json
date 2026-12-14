@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "0af0157e4d7cef6f76e93895583db554a7a02fbc312f4272df4cf73b81dd2423",
+        "event.json": "e82dfd228774a5d20068fc376639db86994d7d9a5b755ea02a30c5e3232d5593"
+      },
+      "id": "e82dfd228774a5d20068fc376639db86994d7d9a5b755ea02a30c5e3232d5593",
+      "index": 0,
+      "salt": "45110859bbba1c3b45a8dd53730bdc20d95aa3e10230beb551552983cde54e6e",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "af35324a364cf536bbe4626048133a2ea7f2fb7d01b51aaf505b578c20ada89c",
+      "5bda3dc253e4c6c46b75894c68670c7791d397737f3a8422394418a3f18e1b41"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/nested-clock-inverse/NH013_Proof.lean"
+    }
+  }
+]
