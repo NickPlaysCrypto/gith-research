@@ -21,12 +21,15 @@
 - [Repeating a seven-element drop](#goh)
 - [A different phase can witness each prime](#period)
 - [Eliminate a parity constraint by toggling an endpoint](#free-end)
+- [One positive triple with two through seven marked sites](#single-triple-seven)
+- [A mixed pair after four fresh triples](#mixed-tests)
+- [Nine marks on 27 sites need exactly 25 tests](#nine-on-27)
 
 <a id="cutoff"></a>
 
 ## An inclusive bound for adaptive group testing
 
-**Lean source** · `cutoff`
+**Lean source** · `cutoff` · [`NPC-MATH-000000061`](../DISCOVERIES.md#npc-math-000000061)
 
 With exactly d marked sites out of n, each paid pool reports whether it meets the marked set. For 0 < d < n and 97n ≤ 262d, the reported optimal worst-case cost is n−1. The inclusive boundary matters at (97,262). The unrestricted Hu–Hwang–Wang conjecture remains open in this work.
 
@@ -36,7 +39,7 @@ With exactly d marked sites out of n, each paid pool reports whether it meets th
 
 ## Count replacements on one actual path
 
-**Reusable method** · `charge`
+**Reusable method** · `charge` · [`NPC-MATH-000000062`](../DISCOVERIES.md#npc-math-000000062)
 
 If nearest single and multiple cases require k ≥ 2 replacements, the exchange bound forces at least 2k later positive pools under its hypotheses. Charging incompatible paths together can overstate the bound. A continuation version charges extra siblings.
 
@@ -46,7 +49,7 @@ If nearest single and multiple cases require k ≥ 2 replacements, the exchange 
 
 ## One live reserve site can survive a reduction
 
-**Lean source** · `stopping`
+**Lean source** · `stopping` · [`NPC-MATH-000000063`](../DISCOVERIES.md#npc-math-000000063)
 
 For a selected block P retain a site y if each positive row touching P hits P ∪ {y} at least twice. The transfer preserves a useful continuation. A 119-input example has exact depth eight.
 
@@ -56,7 +59,7 @@ For a selected block P retain a site y if each positive row touching P hits P �
 
 ## Disjoint triples evade a local obstruction
 
-**Negative result** · `escape`
+**Negative result** · `escape` · [`NPC-MATH-000000064`](../DISCOVERIES.md#npc-math-000000064)
 
 Under the smaller-row assumptions a short tree forces many large positive pools on a common input. Disjoint triples escape the simple mixed-coloring test. Stronger restrictions on overlaps are necessary for this proof route.
 
@@ -66,7 +69,7 @@ Under the smaller-row assumptions a short tree forces many large positive pools 
 
 ## One-sided certificates for a hard branch
 
-**Reusable method** · `sparse`
+**Reusable method** · `sparse` · [`NPC-MATH-000000065`](../DISCOVERIES.md#npc-math-000000065)
 
 Pack candidate columns with guard bits and order them lexicographically. Overflow can rule out every extension. An embedded subset suffices for a lower bound on the hard child. An upper policy needs complete coverage.
 
@@ -76,7 +79,7 @@ Pack candidate columns with guard bits and order them lexicographically. Overflo
 
 ## Exact costs under a fresh-triple restriction
 
-**Reported result** · `scan`
+**Reported result** · `scan` · [`NPC-MATH-000000066`](../DISCOVERIES.md#npc-math-000000066)
 
 On 3d+2 sites with one given positive triple and 2 ≤ d ≤ 8, requiring the first d−1 paid tests to be fresh triples gives reported optimum 3d−1. The included checker components omit the generated policy and search tables.
 
@@ -86,7 +89,7 @@ On 3d+2 sites with one given positive triple and 2 ≤ d ≤ 8, requiring the fi
 
 ## Five fresh triples anywhere force 23 tests
 
-**Reported result** · `fresh`
+**Reported result** · `fresh` · [`NPC-MATH-000000067`](../DISCOVERIES.md#npc-math-000000067)
 
 With eight marks on 26 sites and one free positive triple B, require every valid run to use at least five triples disjoint from B and all earlier tests. The reported optimum is 23. Earlier six-triple and initial-prefix conditions were stronger. The exhaustive graph certificate is outside this edition.
 
@@ -96,7 +99,7 @@ With eight marks on 26 sites and one free positive triple B, require every valid
 
 ## Moving a fresh query to the start
 
-**Reusable method** · `fresh-exchange`
+**Reusable method** · `fresh-exchange` · [`NPC-MATH-000000068`](../DISCOVERIES.md#npc-math-000000068)
 
 Align unused labels by branchwise permutations. A common fresh query can then be moved ahead of the previous test without raising the height bound. Empty branches can borrow a sibling continuation. The quota must hold on every valid input.
 
@@ -106,7 +109,7 @@ Align unused labels by branchwise permutations. A common fresh query can then be
 
 ## Compress a search with triangles and squares
 
-**Observation** · `cycles`
+**Observation** · `cycles` · [`NPC-MATH-000000069`](../DISCOVERIES.md#npc-math-000000069)
 
 A direct subset replay found 559 local alternatives on a 26,174-node graph. Two cycle types account for 129 of the 131 extra projected removals beyond the four-comparison rule. A projection is insufficient to claim the cost of a rebuilt checker.
 
@@ -116,7 +119,7 @@ A direct subset replay found 559 local alternatives on a 26,174-node graph. Two 
 
 ## When testing singletons is optimal
 
-**Reported result** · `singleton`
+**Reported result** · `singleton` · [`NPC-MATH-000000070`](../DISCOVERIES.md#npc-math-000000070)
 
 When distinct possible healthy sets meet in at most one item, vertex deletion yields an optimal singleton strategy. Two seven-item examples at five positives agree on counts and labelled singleton splits but require four versus three tests. The sparse intersection hypothesis is essential.
 
@@ -126,7 +129,7 @@ When distinct possible healthy sets meet in at most one item, vertex deletion yi
 
 ## A 948-crossing witness
 
-**Reported result** · `tanglegram`
+**Reported result** · `tanglegram` · [`NPC-MATH-000000071`](../DISCOVERIES.md#npc-math-000000071)
 
 An exact lower bound and an attaining layout give a reported minimum of 948 for one specified tanglegram. This is an instance result. It does not settle the general extremal problem.
 
@@ -136,7 +139,7 @@ An exact lower bound and an attaining layout give a reported minimum of 948 for 
 
 ## A finite flat signed partition product
 
-**Lean source** · `prefix`
+**Lean source** · `prefix` · [`NPC-MATH-000000072`](../DISCOVERIES.md#npc-math-000000072)
 
 For nine signed series, the exhibited product after removing its leading monomial has coefficients in {−1,0,1} through degree 112. This gives degree 121 in the original indexing. See [MO 151173](https://mathoverflow.net/questions/151173).
 
@@ -146,7 +149,7 @@ For nine signed series, the exhibited product after removing its leading monomia
 
 ## Early deviation is necessary
 
-**Lean source** · `deviation`
+**Lean source** · `deviation` · [`NPC-MATH-000000073`](../DISCOVERIES.md#npc-math-000000073)
 
 In that nine-row product, flatness through normalized degree 73 forces a deviation from a geometric sign row among rows 2–9 by exponent 56. Row one is unrestricted.
 
@@ -156,7 +159,7 @@ In that nine-row product, flatness through normalized degree 73 forces a deviati
 
 ## Odd periodic tails are impossible
 
-**Lean source** · `odd-tails`
+**Lean source** · `odd-tails` · [`NPC-MATH-000000074`](../DISCOVERIES.md#npc-math-000000074)
 
 If every row eventually repeats or sign-reverses a block of odd length, coefficients are unbounded. A full flat solution must have a single row escaping every such eventual period and sign. Arbitrary tails remain open.
 
@@ -166,7 +169,7 @@ If every row eventually repeats or sign-reverses a block of odd length, coeffici
 
 ## Hadamard designs as determinant radices
 
-**Reusable method** · `determinants`
+**Reusable method** · `determinants` · [`NPC-MATH-000000075`](../DISCOVERIES.md#npc-math-000000075)
 
 The extension uses any normalized Hadamard order in the incidence construction. The proposed matching log-capacity bound is restricted to binary radix encoders with a unimodular middle block and sublinear slack. Credit [alireza-karimi’s original construction](https://github.com/lefttosolve2/open-math-agents/pull/109298).
 
@@ -176,7 +179,7 @@ The extension uses any normalized Hadamard order in the incidence construction. 
 
 ## Free reversal and rotation versus paid generators
 
-**Conjecture** · `sorting`
+**Conjecture** · `sorting` · [`NPC-MATH-000000076`](../DISCOVERIES.md#npc-math-000000076)
 
 Averaging both orientations gives a proposed diameter bound (n−1)(2n−1)/12 with free reversal and rotation. Accounting separately for paid reflections suggests a leading 2n²/3 lower bound in the three-generator model. The included Lean work has a narrower scope. Credit [alireza-karimi’s original example](https://github.com/lefttosolve2/open-math-agents/pull/70278).
 
@@ -186,7 +189,7 @@ Averaging both orientations gives a proposed diameter bound (n−1)(2n−1)/12 w
 
 ## Repeating a seven-element drop
 
-**Lean source** · `goh`
+**Lean source** · `goh` · [`NPC-MATH-000000077`](../DISCOVERIES.md#npc-math-000000077)
 
 A common-period translation of each intersection by its lower-endpoint slope preserves the tail count. The resulting periodic extension of the Goh witness has a CRT check, 40 small comparisons and six translates. The theorem seven extends [Mapika’s example](https://mathoverflow.net/questions/507196) to an infinite progression for the fixed ten-element set.
 
@@ -196,7 +199,7 @@ A common-period translation of each intersection by its lower-endpoint slope pre
 
 ## A different phase can witness each prime
 
-**Reusable method** · `period`
+**Reusable method** · `period` · [`NPC-MATH-000000078`](../DISCOVERIES.md#npc-math-000000078)
 
 Given a proved eventual period P, rule out P/p for every prime p dividing P. For each prime use any pair beyond the common start separated by a multiple of P/p and having unequal values. A single phase can conceal cancellation.
 
@@ -206,8 +209,58 @@ Given a proved eventual period P, rule out P/p for every prime p dividing P. For
 
 ## Eliminate a parity constraint by toggling an endpoint
 
-**Reusable method** · `free-end`
+**Reusable method** · `free-end` · [`NPC-MATH-000000079`](../DISCOVERIES.md#npc-math-000000079)
 
 Group admissible subsets by minimum. If including a free final endpoint never changes admissibility, every internal choice has one completion of odd size. Correct singleton and pair counts separately before applying the argument to a new family.
 
 [Source or related work](../formal/transfers-formal)
+
+<a id="single-triple-seven"></a>
+
+## One positive triple with two through seven marked sites
+
+**Reported result** · `single-triple-seven` · [`NPC-MATH-000000087`](../DISCOVERIES.md#npc-math-000000087)
+
+The local Hu–Hwang–Wang study reports a worst-case optimum of 3d−1 paid tests for each integer d from 2 through 7.
+
+**Assumptions.** Exactly d of 3d+2 sites are marked. A given triple contains at least one mark, known for free. Each deterministic adaptive test may query any subset for the presence of a mark. All marks must be identified.
+
+**Evidence.** For d = 2, 3, 4, 5, 6, 7 the matching costs are 5, 8, 11, 14, 17, 20. The local Lean development combines small-case certificates and lower bounds for all solving strategies with a constructive upper bound.
+
+**Limits.** The complete dependency and certificate package for two through seven was not replayed for this edition. At eight marks a different strategy beats this pattern. See the separate eight-mark result.
+
+**Reuse.** Use these cases as regression checks for symmetry reductions. An additional quota of disjoint tests can change the optimization problem.
+
+<a id="mixed-tests"></a>
+
+## A mixed pair after four fresh triples
+
+**Reported result** · `mixed-tests` · [`NPC-MATH-000000088`](../DISCOVERIES.md#npc-math-000000088)
+
+With eight marks on 26 sites and one free positive triple, the minimum worst-case cost is 22 tests. Requiring five fresh triples on every run instead gives 23.
+
+**Assumptions.** Each adaptive subset test reports whether the subset contains at least one mark. The hidden count is known. A fresh triple uses three previously unqueried sites outside the given triple.
+
+**Evidence.** Test four disjoint fresh triples. With j positive answers, 14+3j sites survive. For j at most one, individual testing costs at most 16 more. For j of two, three or four the attached trees use at most 18. The 23-site branch opens with one site of a positive triple and one untouched site. With seven marks and three positive triples on 20 sites, the exact auxiliary cost is 16.
+
+**Limits.** The fifth-triple restriction and the unrestricted optimum are different problems. See the numerical supplement under Nine marks on 27 sites for the lower graphs and the query tables.
+
+**Reuse.** Retain the known positive groups when relabelling. Forcing the next test to use only untouched sites can discard a better tree.
+
+<a id="nine-on-27"></a>
+
+## Nine marks on 27 sites need exactly 25 tests
+
+**Reported result** · `nine-on-27` · [`NPC-MATH-000000089`](../DISCOVERIES.md#npc-math-000000089)
+
+For ordinary adaptive group testing, M(8,26) = 23 and M(9,27) = 25. The latter contradicts the n−1 prediction at n = 3d in [Leu, Conjecture 1](https://doi.org/10.1017/S1446181108000175).
+
+**Assumptions.** There are exactly d marks on n labelled sites. Each noiseless binary test reports whether a chosen subset contains a mark. Identification must succeed on every input without side information.
+
+**Evidence.** Pay for a triple at eight marks. If negative, test 22 of the 23 survivors. If positive, use the 22-test strategy. At nine marks test a pair. A negative leaves 25 sites and costs at most 24 further tests. A positive needs one singleton to identify one mark, leaving eight on 26. Exhaustive replay covered 1,562,275 and 4,686,825 inputs respectively. The supplement gives the actual test choices and the lower graphs.
+
+**Limits.** This finite counterexample leaves the optimal universal density cutoff open. The local checks do not establish historical priority or external acceptance.
+
+**Reuse.** Use the upper trees alone to check the counterexample. Check the lower graphs separately for exact optimality.
+
+[Verification.md](../additions/nine-on-27/Verification.md) · [lb20.md](../additions/nine-on-27/lb20.md) · [lb23.md](../additions/nine-on-27/lb23.md) · [lb26.md](../additions/nine-on-27/lb26.md) · [policy20_16.md](../additions/nine-on-27/policy20_16.md) · [policy20_18.md](../additions/nine-on-27/policy20_18.md) · [policy23_18.md](../additions/nine-on-27/policy23_18.md) · [policy26_18.md](../additions/nine-on-27/policy26_18.md) · [un26h22.md](../additions/nine-on-27/un26h22.md) · [un27h24.md](../additions/nine-on-27/un27h24.md)

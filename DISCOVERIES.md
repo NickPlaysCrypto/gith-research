@@ -1,0 +1,240 @@
+# NPC discovery index
+
+[Research archive](README.md) · 164 records · Curated by NickPlaysCrypto
+
+Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
+
+[Mathematics (89)](#math) · [Physics (35)](#phys) · [Astronomy (24)](#astro) · [Computer science (8)](#cs) · [Biology (2)](#bio) · [Chemistry (2)](#chem) · [Earth science (2)](#earth) · [Engineering (1)](#eng) · [Political science (1)](#polsci)
+
+[Catalog](catalog.json) SHA-256 in unpadded Base32
+
+`NPCFOQJWDICXAMVMV4C6CASR2C2M5K6Q4QO7ZROI5KUGYSLAEN3A`
+
+The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
+
+<a id="math"></a>
+
+## Mathematics
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-math-000000001"></a>`NPC-MATH-000000001` | [Eight rational points at 257](findings/arithmetic.md#quartic-257) | Working paper |
+| <a id="npc-math-000000002"></a>`NPC-MATH-000000002` | [Changing the coefficient to 2657](findings/arithmetic.md#quartic-2657) | Conditional result |
+| <a id="npc-math-000000003"></a>`NPC-MATH-000000003` | [An explicit height bound from abc](findings/arithmetic.md#quartic-abc) | Conditional result |
+| <a id="npc-math-000000004"></a>`NPC-MATH-000000004` | [The remaining rank tests at 881 and 1297](findings/arithmetic.md#quartic-family) | Conditional result |
+| <a id="npc-math-000000005"></a>`NPC-MATH-000000005` | [A repeated gap ratio gives equal sums](findings/arithmetic.md#quartic-secant) | Observation |
+| <a id="npc-math-000000006"></a>`NPC-MATH-000000006` | [A finite interval in Erdős 542](findings/arithmetic.md#erdos-542) | Lean source |
+| <a id="npc-math-000000007"></a>`NPC-MATH-000000007` | [Encode a divisor tail in base expansions](findings/arithmetic.md#digits) | Reusable method |
+| <a id="npc-math-000000008"></a>`NPC-MATH-000000008` | [The integer fourth-power fiber of 257](findings/arithmetic.md#quartic-fiber) | Lean source |
+| <a id="npc-math-000000009"></a>`NPC-MATH-000000009` | [Rigid transport of fourth powers](findings/arithmetic.md#quartic-maps) | Lean source |
+| <a id="npc-math-000000010"></a>`NPC-MATH-000000010` | [A strict bound on divisors of Fermat numbers](findings/arithmetic.md#fermat-descent) | Lean source |
+| <a id="npc-math-000000011"></a>`NPC-MATH-000000011` | [Late powers give a coprimality test](findings/arithmetic.md#fermat-late) | Lean source |
+| <a id="npc-math-000000012"></a>`NPC-MATH-000000012` | [No factor in a bounded Fermat search](findings/arithmetic.md#fermat-search) | Negative result |
+| <a id="npc-math-000000013"></a>`NPC-MATH-000000013` | [Two divisor screens can be identical](findings/arithmetic.md#fermat-redundancy) | Reusable method |
+| <a id="npc-math-000000014"></a>`NPC-MATH-000000014` | [Recovering low bits of a norm](findings/arithmetic.md#fermat-norm) | Reusable method |
+| <a id="npc-math-000000015"></a>`NPC-MATH-000000015` | [Tangencies change the yield of an order screen](findings/arithmetic.md#fermat-roots) | Observation |
+| <a id="npc-math-000000016"></a>`NPC-MATH-000000016` | [Sparsity of signed binary representations](findings/arithmetic.md#fermat-signed) | Working paper |
+| <a id="npc-math-000000017"></a>`NPC-MATH-000000017` | [The first index of a printed recurrence](findings/arithmetic.md#fermat-boundary) | Negative result |
+| <a id="npc-math-000000018"></a>`NPC-MATH-000000018` | [A234504 at 232185](findings/arithmetic.md#sun-counterexample) | Reported result |
+| <a id="npc-math-000000019"></a>`NPC-MATH-000000019` | [Replace modular powers with progression covers](findings/arithmetic.md#sun-compression) | Reusable method |
+| <a id="npc-math-000000020"></a>`NPC-MATH-000000020` | [Extract factors from a failed short order](findings/arithmetic.md#sun-cycle) | Lean source |
+| <a id="npc-math-000000021"></a>`NPC-MATH-000000021` | [Factorial cost of a shared witness](findings/arithmetic.md#sun-pool) | Lean source |
+| <a id="npc-math-000000022"></a>`NPC-MATH-000000022` | [A threshold for a factorial multiple](findings/arithmetic.md#sun-circuit) | Reported result |
+| <a id="npc-math-000000023"></a>`NPC-MATH-000000023` | [A symbolic obstruction to product certificates](findings/arithmetic.md#sun-products) | Lean source |
+| <a id="npc-math-000000024"></a>`NPC-MATH-000000024` | [A second suffix sieve for A217157](findings/arithmetic.md#suffix) | Reported result |
+| <a id="npc-math-000000025"></a>`NPC-MATH-000000025` | [Which geometric counts can finite machines sample?](findings/sampling.md#geometric) | Working paper |
+| <a id="npc-math-000000026"></a>`NPC-MATH-000000026` | [Disjoint tiles for a semilinear sampler](findings/sampling.md#tiles) | Lean source |
+| <a id="npc-math-000000027"></a>`NPC-MATH-000000027` | [Where the stack argument stops](findings/sampling.md#stack) | Conditional result |
+| <a id="npc-math-000000028"></a>`NPC-MATH-000000028` | [Distinguishing losses from retries](findings/sampling.md#discount) | Reusable method |
+| <a id="npc-math-000000029"></a>`NPC-MATH-000000029` | [Two widths of a blackbody spectrum](findings/sampling.md#planck) | Conditional result |
+| <a id="npc-math-000000030"></a>`NPC-MATH-000000030` | [Counting branches in implicit exponential equations](findings/sampling.md#root-count) | Conditional result |
+| <a id="npc-math-000000031"></a>`NPC-MATH-000000031` | [Boundary ranks for honeycomb matchings](findings/strips.md#honeycomb) | Working paper |
+| <a id="npc-math-000000032"></a>`NPC-MATH-000000032` | [A signed trial at bond dimension twelve](findings/strips.md#honeycomb-pressure) | Observation |
+| <a id="npc-math-000000033"></a>`NPC-MATH-000000033` | [A width-independent representation costs exponentially](findings/strips.md#honeycomb-bond) | Working paper |
+| <a id="npc-math-000000034"></a>`NPC-MATH-000000034` | [Two interacting excursions at slope 1/5](findings/strips.md#honeycomb-turns) | Conjecture |
+| <a id="npc-math-000000035"></a>`NPC-MATH-000000035` | [Extrapolation from directional jumps is unstable](findings/strips.md#honeycomb-inverse) | Negative result |
+| <a id="npc-math-000000036"></a>`NPC-MATH-000000036` | [Bounding a single negative spectral atom](findings/strips.md#honeycomb-atom) | Conditional result |
+| <a id="npc-math-000000037"></a>`NPC-MATH-000000037` | [A half-line operator for directional differences](findings/strips.md#honeycomb-operator) | Conjecture |
+| <a id="npc-math-000000038"></a>`NPC-MATH-000000038` | [Superpolynomial order along widths 3^k−1](findings/strips.md#dimer-growth) | Lean source |
+| <a id="npc-math-000000039"></a>`NPC-MATH-000000039` | [A lower bound for every positive activity](findings/strips.md#dimer-width) | Lean source |
+| <a id="npc-math-000000040"></a>`NPC-MATH-000000040` | [Exact orders at unit weight](findings/strips.md#dimer-small) | Observation |
+| <a id="npc-math-000000041"></a>`NPC-MATH-000000041` | [When a generic order bound applies](findings/strips.md#dimer-generic) | Conditional result |
+| <a id="npc-math-000000042"></a>`NPC-MATH-000000042` | [When every boundary state is needed](findings/strips.md#parity) | Lean source |
+| <a id="npc-math-000000043"></a>`NPC-MATH-000000043` | [A lower endpoint for the cubic dimer entropy](findings/strips.md#cubic) | Conditional result |
+| <a id="npc-math-000000044"></a>`NPC-MATH-000000044` | [Check recurrences on a full boundary vector](findings/strips.md#boundary-states) | Reusable method |
+| <a id="npc-math-000000045"></a>`NPC-MATH-000000045` | [Simultaneous lifting of event records](findings/lifting.md#signatures) | Working paper |
+| <a id="npc-math-000000046"></a>`NPC-MATH-000000046` | [Growth of a repetition number](findings/lifting.md#magnus) | Conjecture |
+| <a id="npc-math-000000047"></a>`NPC-MATH-000000047` | [Full lines and universal faces](findings/lifting.md#latin) | Working paper |
+| <a id="npc-math-000000048"></a>`NPC-MATH-000000048` | [A census at order five](findings/lifting.md#census) | Observation |
+| <a id="npc-math-000000049"></a>`NPC-MATH-000000049` | [Packing deficits in connected supports](findings/lifting.md#packing) | Working paper |
+| <a id="npc-math-000000050"></a>`NPC-MATH-000000050` | [Binary margins with three layers](findings/lifting.md#slim) | Working paper |
+| <a id="npc-math-000000051"></a>`NPC-MATH-000000051` | [The same polytope with different torsion](findings/lifting.md#torsion) | Conjecture |
+| <a id="npc-math-000000052"></a>`NPC-MATH-000000052` | [A minimal switch with global consequences](findings/lifting.md#switch) | Working paper |
+| <a id="npc-math-000000053"></a>`NPC-MATH-000000053` | [Identical local profiles can hide different topology](findings/lifting.md#rips) | Working paper |
+| <a id="npc-math-000000054"></a>`NPC-MATH-000000054` | [Why fewer than four pairs do not suffice](findings/lifting.md#minimality) | Reusable method |
+| <a id="npc-math-000000055"></a>`NPC-MATH-000000055` | [Odd cycles and an integral cokernel](findings/lifting.md#odd-minor) | Lean source |
+| <a id="npc-math-000000056"></a>`NPC-MATH-000000056` | [Identical finite models and undecidable soficity](findings/lifting.md#one-relation) | Conditional result |
+| <a id="npc-math-000000057"></a>`NPC-MATH-000000057` | [Small triangle error need not imply small repair](findings/lifting.md#repair-failure) | Negative result |
+| <a id="npc-math-000000058"></a>`NPC-MATH-000000058` | [A bounded walk test for finite labels](findings/lifting.md#walk-repair) | Working paper |
+| <a id="npc-math-000000059"></a>`NPC-MATH-000000059` | [Recovering a triangle test on an enlarged graph](findings/lifting.md#disk-repair) | Working paper |
+| <a id="npc-math-000000060"></a>`NPC-MATH-000000060` | [Why contractible path substitutions can fail](findings/lifting.md#section) | Negative result |
+| <a id="npc-math-000000061"></a>`NPC-MATH-000000061` | [An inclusive bound for adaptive group testing](findings/testing.md#cutoff) | Lean source |
+| <a id="npc-math-000000062"></a>`NPC-MATH-000000062` | [Count replacements on one actual path](findings/testing.md#charge) | Reusable method |
+| <a id="npc-math-000000063"></a>`NPC-MATH-000000063` | [One live reserve site can survive a reduction](findings/testing.md#stopping) | Lean source |
+| <a id="npc-math-000000064"></a>`NPC-MATH-000000064` | [Disjoint triples evade a local obstruction](findings/testing.md#escape) | Negative result |
+| <a id="npc-math-000000065"></a>`NPC-MATH-000000065` | [One-sided certificates for a hard branch](findings/testing.md#sparse) | Reusable method |
+| <a id="npc-math-000000066"></a>`NPC-MATH-000000066` | [Exact costs under a fresh-triple restriction](findings/testing.md#scan) | Reported result |
+| <a id="npc-math-000000067"></a>`NPC-MATH-000000067` | [Five fresh triples anywhere force 23 tests](findings/testing.md#fresh) | Reported result |
+| <a id="npc-math-000000068"></a>`NPC-MATH-000000068` | [Moving a fresh query to the start](findings/testing.md#fresh-exchange) | Reusable method |
+| <a id="npc-math-000000069"></a>`NPC-MATH-000000069` | [Compress a search with triangles and squares](findings/testing.md#cycles) | Observation |
+| <a id="npc-math-000000070"></a>`NPC-MATH-000000070` | [When testing singletons is optimal](findings/testing.md#singleton) | Reported result |
+| <a id="npc-math-000000071"></a>`NPC-MATH-000000071` | [A 948-crossing witness](findings/testing.md#tanglegram) | Reported result |
+| <a id="npc-math-000000072"></a>`NPC-MATH-000000072` | [A finite flat signed partition product](findings/testing.md#prefix) | Lean source |
+| <a id="npc-math-000000073"></a>`NPC-MATH-000000073` | [Early deviation is necessary](findings/testing.md#deviation) | Lean source |
+| <a id="npc-math-000000074"></a>`NPC-MATH-000000074` | [Odd periodic tails are impossible](findings/testing.md#odd-tails) | Lean source |
+| <a id="npc-math-000000075"></a>`NPC-MATH-000000075` | [Hadamard designs as determinant radices](findings/testing.md#determinants) | Reusable method |
+| <a id="npc-math-000000076"></a>`NPC-MATH-000000076` | [Free reversal and rotation versus paid generators](findings/testing.md#sorting) | Conjecture |
+| <a id="npc-math-000000077"></a>`NPC-MATH-000000077` | [Repeating a seven-element drop](findings/testing.md#goh) | Lean source |
+| <a id="npc-math-000000078"></a>`NPC-MATH-000000078` | [A different phase can witness each prime](findings/testing.md#period) | Reusable method |
+| <a id="npc-math-000000079"></a>`NPC-MATH-000000079` | [Eliminate a parity constraint by toggling an endpoint](findings/testing.md#free-end) | Reusable method |
+| <a id="npc-math-000000080"></a>`NPC-MATH-000000080` | [Recovering a matrix with labelled probes](findings/spectra.md#labelled-traces) | Lean source |
+| <a id="npc-math-000000081"></a>`NPC-MATH-000000081` | [Repairing an erased coefficient pair](findings/spectra.md#reciprocal) | Lean source |
+| <a id="npc-math-000000082"></a>`NPC-MATH-000000082` | [Matching input spectra need not fix a product](findings/spectra.md#virtual) | Negative result |
+| <a id="npc-math-000000083"></a>`NPC-MATH-000000083` | [Noncommuting children in a slope tree](findings/spectra.md#slope-tree) | Reusable method |
+| <a id="npc-math-000000084"></a>`NPC-MATH-000000084` | [Pair counts can resolve graph collisions](findings/spectra.md#graphs) | Observation |
+| <a id="npc-math-000000085"></a>`NPC-MATH-000000085` | [Keep reflected unknowns coupled](findings/methods.md#reflection) | Reusable method |
+| <a id="npc-math-000000086"></a>`NPC-MATH-000000086` | [Recognizing when rotations cannot help](findings/methods.md#gram) | Reusable method |
+| <a id="npc-math-000000087"></a>`NPC-MATH-000000087` | [One positive triple with two through seven marked sites](findings/testing.md#single-triple-seven) | Reported result |
+| <a id="npc-math-000000088"></a>`NPC-MATH-000000088` | [A mixed pair after four fresh triples](findings/testing.md#mixed-tests) | Reported result |
+| <a id="npc-math-000000089"></a>`NPC-MATH-000000089` | [Nine marks on 27 sites need exactly 25 tests](findings/testing.md#nine-on-27) | Reported result |
+
+<a id="phys"></a>
+
+## Physics
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-phys-000000001"></a>`NPC-PHYS-000000001` | [Can a projected information counter reproduce orbital clocks?](findings/spectra.md#nested) | Conjecture |
+| <a id="npc-phys-000000002"></a>`NPC-PHYS-000000002` | [Scalar dilation alone cannot generate angular motion](findings/spectra.md#dilation) | Lean source |
+| <a id="npc-phys-000000003"></a>`NPC-PHYS-000000003` | [An obstruction to energy quantization by scaling alone](findings/spectra.md#energy) | Lean source |
+| <a id="npc-phys-000000004"></a>`NPC-PHYS-000000004` | [Curl multiplicities in a finite group model](findings/spectra.md#curl-table) | Lean source |
+| <a id="npc-phys-000000005"></a>`NPC-PHYS-000000005` | [Extremality and low modes of the Poincaré case](findings/spectra.md#poincare) | Lean source |
+| <a id="npc-phys-000000006"></a>`NPC-PHYS-000000006` | [A two-sided test of the first positive eigenvalue](findings/spectra.md#curl-two) | Conjecture |
+| <a id="npc-phys-000000007"></a>`NPC-PHYS-000000007` | [Can a signed spectrum recover orientation?](findings/spectra.md#curl-rigidity) | Conjecture |
+| <a id="npc-phys-000000008"></a>`NPC-PHYS-000000008` | [A necessary frequency window](findings/spectra.md#spin-lower) | Lean source |
+| <a id="npc-phys-000000009"></a>`NPC-PHYS-000000009` | [Is the frequency bound sharp?](findings/spectra.md#spin-upper) | Conjecture |
+| <a id="npc-phys-000000010"></a>`NPC-PHYS-000000010` | [Signed closure on a six-site ring](findings/spectra.md#kagome) | Observation |
+| <a id="npc-phys-000000011"></a>`NPC-PHYS-000000011` | [Sensitivity in a pyrite comparison](findings/spectra.md#superconductors) | Observation |
+| <a id="npc-phys-000000012"></a>`NPC-PHYS-000000012` | [Nested Horizons. Which orbits distinguish hidden layers?](findings/spectra.md#nested-horizons) | Conditional result |
+| <a id="npc-phys-000000013"></a>`NPC-PHYS-000000013` | [Recovering a dimensionless mass from two clock readings](findings/spectra.md#nested-clock-inverse) | Lean source |
+| <a id="npc-phys-000000014"></a>`NPC-PHYS-000000014` | [When does a finite clock track a rotation?](findings/spectra.md#clock-return) | Lean source |
+| <a id="npc-phys-000000015"></a>`NPC-PHYS-000000015` | [Inverting a periodic correction to a coordinate](findings/spectra.md#periodic-inverse) | Lean source |
+| <a id="npc-phys-000000016"></a>`NPC-PHYS-000000016` | [A positive dilation keeps a line in one open half-plane](findings/spectra.md#dilated-line) | Lean source |
+| <a id="npc-phys-000000017"></a>`NPC-PHYS-000000017` | [A mixed term survives superposition of two directional profiles](findings/spectra.md#two-center-mixing) | Lean source |
+| <a id="npc-phys-000000018"></a>`NPC-PHYS-000000018` | [Which quantity stays fixed when layers couple?](findings/spectra.md#kagome-filling) | Observation |
+| <a id="npc-phys-000000019"></a>`NPC-PHYS-000000019` | [A speed bound from incompatible boundary directions](findings/spectra.md#boundary-speed) | Lean source |
+| <a id="npc-phys-000000020"></a>`NPC-PHYS-000000020` | [How many scalar readings identify an allocation?](findings/spectra.md#layer-count) | Lean source |
+| <a id="npc-phys-000000021"></a>`NPC-PHYS-000000021` | [Registering boundary rays by depth](findings/spectra.md#two-sweeps) | Lean source |
+| <a id="npc-phys-000000022"></a>`NPC-PHYS-000000022` | [The worst quadratic signal left after deleting readings](findings/spectra.md#robust-chord) | Lean source |
+| <a id="npc-phys-000000023"></a>`NPC-PHYS-000000023` | [Redundant gap readings can erase a genuine transfer](findings/spectra.md#harmonic-gap) | Conditional result |
+| <a id="npc-phys-000000024"></a>`NPC-PHYS-000000024` | [A midpoint law forces a reciprocal potential](findings/spectra.md#shell-law) | Lean source |
+| <a id="npc-phys-000000025"></a>`NPC-PHYS-000000025` | [A potential contrast detects an adjacent mass transfer](findings/spectra.md#shell-contrast) | Lean source |
+| <a id="npc-phys-000000026"></a>`NPC-PHYS-000000026` | [When the lowest eigenspace cannot turn](findings/spectra.md#harmonic-ground) | Conditional result |
+| <a id="npc-phys-000000027"></a>`NPC-PHYS-000000027` | [Energy confines a two-channel orbit to an annulus](findings/spectra.md#binding-window) | Lean source |
+| <a id="npc-phys-000000028"></a>`NPC-PHYS-000000028` | [Two squared mode frequencies recover a hidden rate](findings/spectra.md#two-mode-inverse) | Lean source |
+| <a id="npc-phys-000000029"></a>`NPC-PHYS-000000029` | [Reusing a cancelled equation lowers the required degree](findings/spectra.md#orbit-degree) | Lean source |
+| <a id="npc-phys-000000030"></a>`NPC-PHYS-000000030` | [Two circular rates can replace the fast peak](findings/spectra.md#missing-fast-mode) | Conditional result |
+| <a id="npc-phys-000000031"></a>`NPC-PHYS-000000031` | [A broad reference sweep has one sample near zero bias](findings/spectra.md#reference-grid) | Observation |
+| <a id="npc-phys-000000032"></a>`NPC-PHYS-000000032` | [Rescaling a spectrum and narrowing it are different tests](findings/spectra.md#scale-control) | Reusable method |
+| <a id="npc-phys-000000033"></a>`NPC-PHYS-000000033` | [Constant two-band energies leave the projector metric free](findings/spectra.md#projector-metric) | Reusable method |
+| <a id="npc-phys-000000034"></a>`NPC-PHYS-000000034` | [Two directions identify phase but can lose handedness](findings/spectra.md#angular-readout) | Conditional result |
+| <a id="npc-phys-000000035"></a>`NPC-PHYS-000000035` | [Can a common dynamics generate five consistent shell readings?](findings/spectra.md#projection-hypothesis) | Conjecture |
+
+<a id="astro"></a>
+
+## Astronomy
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-astro-000000001"></a>`NPC-ASTRO-000000001` | [A lower bound from orbital geometry](findings/astronomy.md#dark-mass) | Conditional result |
+| <a id="npc-astro-000000002"></a>`NPC-ASTRO-000000002` | [Astrometry can permit a face-on solution](findings/astronomy.md#face-on) | Negative result |
+| <a id="npc-astro-000000003"></a>`NPC-ASTRO-000000003` | [Check both orientation branches](findings/astronomy.md#tilt) | Reusable method |
+| <a id="npc-astro-000000004"></a>`NPC-ASTRO-000000004` | [Eliminating a common position from three scans](findings/astronomy.md#three-scans) | Reusable method |
+| <a id="npc-astro-000000005"></a>`NPC-ASTRO-000000005` | [A speed floor failed to distinguish controls](findings/astronomy.md#scan-control) | Negative result |
+| <a id="npc-astro-000000006"></a>`NPC-ASTRO-000000006` | [Velocity variation after deleting epochs](findings/astronomy.md#velocity) | Reusable method |
+| <a id="npc-astro-000000007"></a>`NPC-ASTRO-000000007` | [Corrected timing for a shared velocity scale](findings/astronomy.md#signed-scale) | Correction |
+| <a id="npc-astro-000000008"></a>`NPC-ASTRO-000000008` | [A sharp sign-deletion threshold](findings/astronomy.md#sign-breakdown) | Reported result |
+| <a id="npc-astro-000000009"></a>`NPC-ASTRO-000000009` | [Selecting signs that survive later visits](findings/astronomy.md#sign-proxy) | Observation |
+| <a id="npc-astro-000000010"></a>`NPC-ASTRO-000000010` | [Agreeing signs can hide incompatible scales](findings/astronomy.md#common-orbit) | Negative result |
+| <a id="npc-astro-000000011"></a>`NPC-ASTRO-000000011` | [Exclude alternatives after losing one observing block](findings/astronomy.md#block-loss) | Reusable method |
+| <a id="npc-astro-000000012"></a>`NPC-ASTRO-000000012` | [Five Doppler phases and a two-mask model](findings/astronomy.md#doppler) | Conditional result |
+| <a id="npc-astro-000000013"></a>`NPC-ASTRO-000000013` | [A phase-independent amplitude test](findings/astronomy.md#visits) | Conditional result |
+| <a id="npc-astro-000000014"></a>`NPC-ASTRO-000000014` | [Recovering a known asteroid on a fourth night](findings/astronomy.md#asteroids) | Observation |
+| <a id="npc-astro-000000015"></a>`NPC-ASTRO-000000015` | [When fitting an orbit leaves ambiguity](findings/methods.md#area) | Observation |
+| <a id="npc-astro-000000016"></a>`NPC-ASTRO-000000016` | [CHIME repeat within 365 days, span below 200 MHz vs wider](findings/studies.md#radio) | Observation |
+| <a id="npc-astro-000000017"></a>`NPC-ASTRO-000000017` | [CHIME repeat, exposure at least 100 h](findings/studies.md#radioHigh) | Observation |
+| <a id="npc-astro-000000018"></a>`NPC-ASTRO-000000018` | [CHIME repeat, exposure below 100 h](findings/studies.md#radioLow) | Observation |
+| <a id="npc-astro-000000019"></a>`NPC-ASTRO-000000019` | [A one-turn velocity test loses its apparent predictive advantage](findings/astronomy.md#gaia-turns) | Observation |
+| <a id="npc-astro-000000020"></a>`NPC-ASTRO-000000020` | [A two-direction fit can still miss the velocity curve](findings/astronomy.md#gaia-rank) | Observation |
+| <a id="npc-astro-000000021"></a>`NPC-ASTRO-000000021` | [Scheduling observations with independent zero points](findings/astronomy.md#interval-visits) | Reusable method |
+| <a id="npc-astro-000000022"></a>`NPC-ASTRO-000000022` | [A frozen pulse phase recovers a known TESS system](findings/astronomy.md#tess-pulse) | Observation |
+| <a id="npc-astro-000000023"></a>`NPC-ASTRO-000000023` | [Narrow radio span failed an incremental prediction test](findings/astronomy.md#radio-temporal) | Negative result |
+| <a id="npc-astro-000000024"></a>`NPC-ASTRO-000000024` | [A gigaparsec component was common in shuffled skies](findings/astronomy.md#absorber-connectivity) | Negative result |
+
+<a id="cs"></a>
+
+## Computer science
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-cs-000000001"></a>`NPC-CS-000000001` | [A two-value window for whole-symbol cancellation](findings/methods.md#cancellation) | Conditional result |
+| <a id="npc-cs-000000002"></a>`NPC-CS-000000002` | [Passing one borrow between precision bands](findings/methods.md#borrows) | Reusable method |
+| <a id="npc-cs-000000003"></a>`NPC-CS-000000003` | [Restricting integer phase fits to reachable states](findings/methods.md#phases) | Observation |
+| <a id="npc-cs-000000004"></a>`NPC-CS-000000004` | [Local savings can increase total work](findings/methods.md#cost) | Lean source |
+| <a id="npc-cs-000000005"></a>`NPC-CS-000000005` | [Count accepted attempts separately from credited proofs](findings/methods.md#inquiry) | Observation |
+| <a id="npc-cs-000000006"></a>`NPC-CS-000000006` | [Two decisions can spend the same unit](findings/methods.md#budget) | Lean source |
+| <a id="npc-cs-000000007"></a>`NPC-CS-000000007` | [Testing structured proof applications](findings/methods.md#templates) | Observation |
+| <a id="npc-cs-000000008"></a>`NPC-CS-000000008` | [A strict proof check identified a redundant simplifier argument](findings/methods.md#lean-diagnostic) | Observation |
+
+<a id="bio"></a>
+
+## Biology
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-bio-000000001"></a>`NPC-BIO-000000001` | [More bird species detected, first vs last 25 stops](findings/studies.md#routes) | Observation |
+| <a id="npc-bio-000000002"></a>`NPC-BIO-000000002` | [A full distribution of species counts from four draws](findings/studies.md#survey-distribution) | Reusable method |
+
+<a id="chem"></a>
+
+## Chemistry
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-chem-000000001"></a>`NPC-CHEM-000000001` | [MassBank peak 17.026549 Da below precursor, nitrogen vs none](findings/studies.md#nitrogen) | Observation |
+| <a id="npc-chem-000000002"></a>`NPC-CHEM-000000002` | [MassBank peak 18.010565 Da below precursor, oxygen vs none](findings/studies.md#oxygen) | Observation |
+
+<a id="earth"></a>
+
+## Earth science
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-earth-000000001"></a>`NPC-EARTH-000000001` | [SWOT within 25 cm, full vs partial coverage](findings/studies.md#waterCoverage) | Observation |
+| <a id="npc-earth-000000002"></a>`NPC-EARTH-000000002` | [SWOT within 25 cm, good quality flag vs other](findings/studies.md#waterQuality) | Observation |
+
+<a id="eng"></a>
+
+## Engineering
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-eng-000000001"></a>`NPC-ENG-000000001` | [Check units and recompute by an independent route](findings/methods.md#beam) | Reusable method |
+
+<a id="polsci"></a>
+
+## Political science
+
+| ID | Research record | Evidence |
+| --- | --- | --- |
+| <a id="npc-polsci-000000001"></a>`NPC-POLSCI-000000001` | [Raising the winner can cause a loss](findings/methods.md#runoff) | Lean source |

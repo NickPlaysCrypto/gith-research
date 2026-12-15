@@ -20,12 +20,34 @@
 - [Sensitivity in a pyrite comparison](#superconductors)
 - [Nested Horizons. Which orbits distinguish hidden layers?](#nested-horizons)
 - [Recovering a dimensionless mass from two clock readings](#nested-clock-inverse)
+- [When does a finite clock track a rotation?](#clock-return)
+- [Inverting a periodic correction to a coordinate](#periodic-inverse)
+- [A positive dilation keeps a line in one open half-plane](#dilated-line)
+- [A mixed term survives superposition of two directional profiles](#two-center-mixing)
+- [Which quantity stays fixed when layers couple?](#kagome-filling)
+- [A speed bound from incompatible boundary directions](#boundary-speed)
+- [How many scalar readings identify an allocation?](#layer-count)
+- [Registering boundary rays by depth](#two-sweeps)
+- [The worst quadratic signal left after deleting readings](#robust-chord)
+- [Redundant gap readings can erase a genuine transfer](#harmonic-gap)
+- [A midpoint law forces a reciprocal potential](#shell-law)
+- [A potential contrast detects an adjacent mass transfer](#shell-contrast)
+- [When the lowest eigenspace cannot turn](#harmonic-ground)
+- [Energy confines a two-channel orbit to an annulus](#binding-window)
+- [Two squared mode frequencies recover a hidden rate](#two-mode-inverse)
+- [Reusing a cancelled equation lowers the required degree](#orbit-degree)
+- [Two circular rates can replace the fast peak](#missing-fast-mode)
+- [A broad reference sweep has one sample near zero bias](#reference-grid)
+- [Rescaling a spectrum and narrowing it are different tests](#scale-control)
+- [Constant two-band energies leave the projector metric free](#projector-metric)
+- [Two directions identify phase but can lose handedness](#angular-readout)
+- [Can a common dynamics generate five consistent shell readings?](#projection-hypothesis)
 
 <a id="nested"></a>
 
 ## Can a projected information counter reproduce orbital clocks?
 
-**Conjecture** · `nested`
+**Conjecture** · `nested` · [`NPC-PHYS-000000001`](../DISCOVERIES.md#npc-phys-000000001)
 
 The speculative model encodes orbit orientation and phase in a discrete state. A simple expansion-driven clock predicts additional timing drift that disagrees with the example under fixed corrections and no cancellation. Neither the decoder nor its physical interpretation is established.
 
@@ -35,7 +57,7 @@ The speculative model encodes orbit orientation and phase in a discrete state. A
 
 ## Scalar dilation alone cannot generate angular motion
 
-**Lean source** · `dilation`
+**Lean source** · `dilation` · [`NPC-PHYS-000000002`](../DISCOVERIES.md#npc-phys-000000002)
 
 For differentiable x,y,s, scaling the plane curve (x,y) by s multiplies x y′−y x′ by s². It preserves a zero signed area rate. Identical normalized drifts also cancel in a clock ratio. The calculus does not establish a cosmological or black-hole model.
 
@@ -45,7 +67,7 @@ For differentiable x,y,s, scaling the plane curve (x,y) by s multiplies x y′�
 
 ## An obstruction to energy quantization by scaling alone
 
-**Lean source** · `energy`
+**Lean source** · `energy` · [`NPC-PHYS-000000003`](../DISCOVERIES.md#npc-phys-000000003)
 
 In a real vector space suppose admissible fields are closed under all real scalings, energy is homogeneous of degree two and some admissible field has positive energy. Every positive target energy is then attainable by rescaling. Quantization needs another constraint.
 
@@ -55,7 +77,7 @@ In a real vector space suppose admissible fields are closed under all real scali
 
 ## Curl multiplicities in a finite group model
 
-**Lean source** · `curl-table`
+**Lean source** · `curl-table` · [`NPC-PHYS-000000004`](../DISCOVERIES.md#npc-phys-000000004)
 
 The formal ADE calculation relates character averages and series coefficients and gives a chiral gap criterion in the stated model. It does not infer an electromagnetic mass or validate a physical interpretation.
 
@@ -65,7 +87,7 @@ The formal ADE calculation relates character averages and series coefficients an
 
 ## Extremality and low modes of the Poincaré case
 
-**Lean source** · `poincare`
+**Lean source** · `poincare` · [`NPC-PHYS-000000005`](../DISCOVERIES.md#npc-phys-000000005)
 
 The assembled quaternion and series development gives exact first scalar and positive curl tables in its ADE family and enumerates Poincaré curl modes through 22. Extending the family requires new geometric input.
 
@@ -75,7 +97,7 @@ The assembled quaternion and series development gives exact first scalar and pos
 
 ## A two-sided test of the first positive eigenvalue
 
-**Conjecture** · `curl-two`
+**Conjecture** · `curl-two` · [`NPC-PHYS-000000006`](../DISCOVERIES.md#npc-phys-000000006)
 
 With the chosen orientation a binary icosahedral left factor paired with a coprime cyclic right factor is predicted to retain first positive curl eigenvalue 12. Its multiplicity drops from 11 to 1 for nontrivial right factors. The proposal extends beyond the formal table.
 
@@ -85,7 +107,7 @@ With the chosen orientation a binary icosahedral left factor paired with a copri
 
 ## Can a signed spectrum recover orientation?
 
-**Conjecture** · `curl-rigidity`
+**Conjecture** · `curl-rigidity` · [`NPC-PHYS-000000007`](../DISCOVERIES.md#npc-phys-000000007)
 
 For round spherical three-manifolds of curvature one the draft uses parity, first excess and two pole residues. It proposes oriented rigidity from complete signed nonzero multiplicities. Forgetting multiplicities admits collisions. Analytic inputs and the quotient classification need review.
 
@@ -95,7 +117,7 @@ For round spherical three-manifolds of curvature one the draft uses parity, firs
 
 ## A necessary frequency window
 
-**Lean source** · `spin-lower`
+**Lean source** · `spin-lower` · [`NPC-PHYS-000000008`](../DISCOVERIES.md#npc-phys-000000008)
 
 For prime order p ≥ 5 in the integer spin model, separating by a prefix of paired counts requires a last frequency at least ⌈(p+3)/4⌉. The order and frequency labels are known. This bound alone gives no sufficiency theorem.
 
@@ -105,7 +127,7 @@ For prime order p ≥ 5 in the integer spin model, separating by a prefix of pai
 
 ## Is the frequency bound sharp?
 
-**Conjecture** · `spin-upper`
+**Conjecture** · `spin-upper` · [`NPC-PHYS-000000009`](../DISCOVERIES.md#npc-phys-000000009)
 
 The candidate cutoff ⌈(p+3)/4⌉ passed exact checks for all 668 primes from 5 through 5003. A universal upper bound is open in this work. Test whether missing labels or an unknown order destroy the separation argument.
 
@@ -115,7 +137,7 @@ The candidate cutoff ⌈(p+3)/4⌉ passed exact checks for all 668 primes from 5
 
 ## Recovering a matrix with labelled probes
 
-**Lean source** · `labelled-traces`
+**Lean source** · `labelled-traces` · [`NPC-MATH-000000080`](../DISCOVERIES.md#npc-math-000000080)
 
 The trace recovery theorem uses labelled perturbations for symmetric matrices with nonnegative off-diagonal entries. The sign hypothesis removes a square-root ambiguity. Ordinary unlabelled eigenvalues provide less information.
 
@@ -125,7 +147,7 @@ The trace recovery theorem uses labelled perturbations for symmetric matrices wi
 
 ## Repairing an erased coefficient pair
 
-**Lean source** · `reciprocal`
+**Lean source** · `reciprocal` · [`NPC-MATH-000000081`](../DISCOVERIES.md#npc-math-000000081)
 
 The reciprocal polynomial identity supplies a second equation for missing coefficients under the degree and symmetry hypotheses of recover_pair. Check these hypotheses before applying it to corrupted spectra.
 
@@ -135,7 +157,7 @@ The reciprocal polynomial identity supplies a second equation for missing coeffi
 
 ## Matching input spectra need not fix a product
 
-**Negative result** · `virtual`
+**Negative result** · `virtual` · [`NPC-MATH-000000082`](../DISCOVERIES.md#npc-math-000000082)
 
 In F₅[t,t⁻¹,e]/(e⁴) tag coefficients by divisibility by powers of e through level four. U = e(1+t) and V = e(1−t) agree at each tag. The t coefficient of U² is 2e² while that of UV vanishes. The example concerns this abstract tag system only.
 
@@ -145,7 +167,7 @@ In F₅[t,t⁻¹,e]/(e⁴) tag coefficients by divisibility by powers of e throu
 
 ## Noncommuting children in a slope tree
 
-**Reusable method** · `slope-tree`
+**Reusable method** · `slope-tree` · [`NPC-MATH-000000083`](../DISCOVERIES.md#npc-math-000000083)
 
 For children (A,AB) and (AB,B) keep a commutator term in the local telescoping rule. Exact matrix tests covered 101 primitive directions. A finite expansion needs a convergence argument before passage to an infinite operator sum.
 
@@ -155,7 +177,7 @@ For children (A,AB) and (AB,B) keep a commutator term in the local telescoping r
 
 ## Pair counts can resolve graph collisions
 
-**Observation** · `graphs`
+**Observation** · `graphs` · [`NPC-MATH-000000084`](../DISCOVERIES.md#npc-math-000000084)
 
 In a finite refinement study a linear local count left 15 pairs among 281 four-vertex examples. Counting pairs of witnesses before a local cubic trace separated the examples. This measures compression of labelled information and gives no general graph-isomorphism algorithm.
 
@@ -165,7 +187,7 @@ In a finite refinement study a linear local count left 15 pairs among 281 four-v
 
 ## Signed closure on a six-site ring
 
-**Observation** · `kagome`
+**Observation** · `kagome` · [`NPC-PHYS-000000010`](../DISCOVERIES.md#npc-phys-000000010)
 
 In an ideal ring with unit internal hopping, 32 of 64 signed contact patterns close. Only two also pass the model eigenvalue condition. This adapts a cycle test to a localized wave model. The count alone cannot establish a transition or structural stability.
 
@@ -175,7 +197,7 @@ In an ideal ring with unit internal hopping, 32 of 64 signed contact patterns cl
 
 ## Sensitivity in a pyrite comparison
 
-**Observation** · `superconductors`
+**Observation** · `superconductors` · [`NPC-PHYS-000000011`](../DISCOVERIES.md#npc-phys-000000011)
 
 In 35 previously scored phases the predicted value for IrS₂ exceeded RhS₂ under eight matched settings. With settings varied separately the gap could shrink to 0.1101 K. These are re-ranked predictions with no experimental or ambient-stability claim.
 
@@ -185,7 +207,7 @@ In 35 previously scored phases the predicted value for IrS₂ exceeded RhS₂ un
 
 ## Nested Horizons. Which orbits distinguish hidden layers?
 
-**Conditional result** · `nested-horizons`
+**Conditional result** · `nested-horizons` · [`NPC-PHYS-000000012`](../DISCOVERIES.md#npc-phys-000000012)
 
 At fixed exterior and central mass, ordering the enclosed mass throughout a static cluster orders the inner clock rates. Without that ordering, two three-layer examples share the inner rate to numerical precision yet differ by about 3.12 degrees in a crossing orbit.
 
@@ -203,7 +225,7 @@ At fixed exterior and central mass, ordering the enclosed mass throughout a stat
 
 ## Recovering a dimensionless mass from two clock readings
 
-**Lean source** · `nested-clock-inverse`
+**Lean source** · `nested-clock-inverse` · [`NPC-PHYS-000000013`](../DISCOVERIES.md#npc-phys-000000013)
 
 For w = c(x − l) and z = c(1 − 3x), the ratio (w + lz)/(z + 3w) equals x. A second pair of lemmas compares the radial lapse gradients for ordered compactness inputs.
 
@@ -216,3 +238,381 @@ For w = c(x − l) and z = c(1 − 3x), the ratio (w + lz)/(z + 3w) equals x. A 
 **Reuse.** Use the same normalization for both clock readings. Degenerate coefficients or unknown radii prevent this simple inversion.
 
 [NH013_Proof.lean](../additions/nested-clock-inverse/NH013_Proof.lean)
+
+<a id="clock-return"></a>
+
+## When does a finite clock track a rotation?
+
+**Lean source** · `clock-return` · [`NPC-PHYS-000000014`](../DISCOVERIES.md#npc-phys-000000014)
+
+An autonomous deterministic clock with N states tracking a uniform rotation within strictly one quarter turn at every tick forces an integer multiple of the rotation step to be integral. The multiplier lies between 1 and N.
+
+**Assumptions.** The state fixes the angular readout, equal states have equal successors and the error bound holds modulo whole turns for every nonnegative integer tick.
+
+**Evidence.** Among the first N+1 states a repeat produces a cycle of length k. At one repeated state the change in integer wrap count stays within half a turn of k times the step. It must be constant. Any residual drift would eventually violate the bound. See finite_phase_return in the accompanying Lean proof.
+
+**Limits.** A finite observation window cannot force exact periodicity. The theorem makes no claim that a physical system has such a finite state.
+
+**Reuse.** For a step of p/q turns in lowest terms, the cycle length must be divisible by q. This gives a lower bound of q states.
+
+[NH004_Proof.lean](../additions/clock-return/NH004_Proof.lean)
+
+<a id="periodic-inverse"></a>
+
+## Inverting a periodic correction to a coordinate
+
+**Lean source** · `periodic-inverse` · [`NPC-PHYS-000000015`](../DISCOVERIES.md#npc-phys-000000015)
+
+On a complete normed additive commutative group, x ↦ x + g(x) is bijective for a strict contraction g. If p is a period of g, the output difference is p exactly when the input difference is p.
+
+**Assumptions.** A common Lipschitz constant below one holds on the whole group. The period condition must hold at every point.
+
+**Evidence.** For a target y, iterate x ↦ y − g(x). The unique fixed point gives the inverse. Translation by p commutes with the original map. See phase_bijection and phase_deck. A separate additive lemma, invariant_kernel, characterizes when an observation determines the next observation.
+
+**Limits.** The contraction hypothesis needs its own bound in any application. The proof does not establish an orbital model.
+
+**Reuse.** When unwrapping a phase, check the contraction bound first, then use the period condition to move the inverse between equivalent representatives.
+
+[NH006_Proof.lean](../additions/periodic-inverse/NH006_Proof.lean)
+
+<a id="dilated-line"></a>
+
+## A positive dilation keeps a line in one open half-plane
+
+**Lean source** · `dilated-line` · [`NPC-PHYS-000000016`](../DISCOVERIES.md#npc-phys-000000016)
+
+A straight line that misses the origin remains on one side of the parallel line through the origin even when each point receives a different positive radial scale.
+
+**Assumptions.** The direction v and the origin are fixed. A point x on the line satisfies det(v,x) ≠ 0 and every scale a(t) is positive.
+
+**Evidence.** The identity det(v,a(t)(x+t v)) = a(t) det(v,x) fixes the sign. The Lean theorem one_side proves positivity of the product for any pair of times. The file separately derives the condition u(R)u′(R) + Rω² = 0 for stationarity of u(r)² + r²ω².
+
+**Limits.** A moving origin or a vanishing scale breaks the argument. The calculus condition alone does not establish dynamics.
+
+**Reuse.** Before fitting an expansion law to a path, test whether the observed directions even admit a common open half-plane.
+
+[NH008_Proof.lean](../additions/dilated-line/NH008_Proof.lean)
+
+<a id="two-center-mixing"></a>
+
+## A mixed term survives superposition of two directional profiles
+
+**Lean source** · `two-center-mixing` · [`NPC-PHYS-000000017`](../DISCOVERIES.md#npc-phys-000000017)
+
+For the specified symmetric matrix at zero homogeneous background, the squared trace minus the trace of the square is 9ab y²/2. It cannot vanish when both amplitudes and y are nonzero.
+
+**Assumptions.** Take x²+y²=1. The diagonal entries are −a/2 + b(1−3x²/2), a + b(1−3y²/2) and a+b. The only off-diagonal pair lies in the first two coordinates and equals −3bxy/2.
+
+**Evidence.** Expand the trace identity and cancel the multiple of x²+y²−1. The Lean proof two_centers also allows adding H to each diagonal entry, giving extra terms 6H² + 6H(a+b).
+
+**Limits.** This algebraic obstruction is specific to this matrix family. No field equation, empirical prediction or spacetime construction follows from the identity alone.
+
+**Reuse.** When two individual terms satisfy a quadratic constraint, test their cross term before adding their profiles.
+
+[NH010_Proof.lean](../additions/two-center-mixing/NH010_Proof.lean)
+
+<a id="kagome-filling"></a>
+
+## Which quantity stays fixed when layers couple?
+
+**Observation** · `kagome-filling` · [`NPC-PHYS-000000018`](../DISCOVERIES.md#npc-phys-000000018)
+
+In six of nine comparisons the direction of the change in a model pairing threshold reversed when the starting electron count was held fixed instead of the chemical potential.
+
+**Assumptions.** A one-orbital model on three MC3D networks (34822, 72901, 29702) used interlayer hopping 0 to 0.10, thermal energy 0.05 and starting energy offsets −0.20, 0 and +0.20 in hopping units. There was no extra in-plane hopping.
+
+**Evidence.** All nine fixed-count thresholds rose. For the three offsets in order, relative increases lay in 20.50–20.76%, 27.04–27.43% and 5.23–5.37%. At fixed chemical potential the corresponding ranges were −12.47 to −12.38%, 26.80 to 27.24% and −7.92 to −7.55%. Each off-center column contributes three sign changes.
+
+**Limits.** These are exploratory simulation results with assumed hopping and separable attraction. The rounded comparisons do not determine a transition temperature or establish superconductivity.
+
+**Reuse.** Check both fixed-occupancy and reservoir assumptions before interpreting a simulated substitution trend.
+
+<a id="boundary-speed"></a>
+
+## A speed bound from incompatible boundary directions
+
+**Lean source** · `boundary-speed` · [`NPC-PHYS-000000019`](../DISCOVERIES.md#npc-phys-000000019)
+
+On a compact three-dimensional ball with two spherical holes, a smooth vector field of speed at least b > 0 on the boundary has a zero if all three normalized boundary degrees are ±1. Somewhere inside, the Laplacian of half its squared speed is at least 3b²/L², where L is the diameter.
+
+**Assumptions.** Use Euclidean coordinates and measure all sphere degrees with the normal pointing away from their own centers.
+
+**Evidence.** Without a zero, Stokes would equate the outer degree to the sum of the two inner degrees. At a zero p subtract b²|x−p|²/(2L²) from half the squared speed. The difference has an interior minimum. The Lean file checks the degree arithmetic and a six-point comparison principle with a limit hypothesis.
+
+**Limits.** The degree and differentiability arguments are on paper. Excluding a physical flow would require additional field equations and geometric assumptions.
+
+**Reuse.** Check the signed boundary degrees before trying a smooth nonvanishing interpolation.
+
+[NH012_Proof.lean](../additions/boundary-speed/NH012_Proof.lean)
+
+<a id="layer-count"></a>
+
+## How many scalar readings identify an allocation?
+
+**Lean source** · `layer-count` · [`NPC-PHYS-000000020`](../DISCOVERIES.md#npc-phys-000000020)
+
+Fewer than n−1 continuous real readings on the simplex of n layer fractions permit two disjoint allocations with identical readings. Every common estimate incurs an ℓ¹ error of at least one for one of them.
+
+**Assumptions.** The full closed simplex is admissible, n ≥ 2. For the matching upper bound take known layer radii, masses and calibration on the zero-radial-pressure branch with a stable clock in every gap.
+
+**Evidence.** On the unit sphere in the zero-sum hyperplane, normalize the positive and negative parts separately. Borsuk–Ulam identifies antipodal inputs for the readings of the positive part. Conversely n−1 cumulative readings suffice by differencing. Lean verifies the loss bound and a rational secant identity used to invert a calibrated clock.
+
+**Limits.** The topological step uses the classical theorem. Lower-dimensional families can use fewer readings. An instrumental clock law requires independent validation.
+
+**Reuse.** Check the dimension of the admissible family and whether boundary allocations are allowed.
+
+[NH015_Proof.lean](../additions/layer-count/NH015_Proof.lean)
+
+<a id="two-sweeps"></a>
+
+## Registering boundary rays by depth
+
+**Lean source** · `two-sweeps` · [`NPC-PHYS-000000021`](../DISCOVERIES.md#npc-phys-000000021)
+
+At a common depth, two distinct settings s and t with readings x = B − sC and y = B − tC determine C = (x−y)/(t−s) and B = (tx−sy)/(t−s). For three equally spaced settings the least uniform error of an affine fit is |x−2y+z|/4.
+
+**Assumptions.** For the geometric application assume a static spherical metric, calibrated boundary, full return-angle curves and a common monotone turning branch outside capture. Settings are squared mass to energy ratios.
+
+**Evidence.** Integrate the angular data before differentiation to register a common depth. Squared turning impact is affine in the setting with B = r²/A and C = r² for lapse coefficient A. Lean checks the linear inverse, the single-setting ambiguity and the exact three-point residual.
+
+**Limits.** The integral inversion and synthetic geometry are separate from the formal algebra. Closely spaced settings magnify errors. Ordinary telescope observations do not supply the assumed sweeps.
+
+**Reuse.** Reserve a third setting for a consistency check before interpreting a reconstructed metric.
+
+[NH017_Proof.lean](../additions/two-sweeps/NH017_Proof.lean)
+
+<a id="robust-chord"></a>
+
+## The worst quadratic signal left after deleting readings
+
+**Lean source** · `robust-chord` · [`NPC-PHYS-000000022`](../DISCOVERIES.md#npc-phys-000000022)
+
+For a quadratic with coefficient H sampled on a finite grid from l to r, the best uniform affine error equals |H| times the largest sampled value of (x−l)(r−x) divided by two.
+
+**Assumptions.** Both endpoints are sampled, l < r. For two explanations each allowing q arbitrary bad positions, consider grids after removing up to 2q positions.
+
+**Evidence.** At the largest gap from the chord the three residuals force the lower bound. Shift the chord by half the signed extreme gap for equality. With 2q+3 samples over length S the optimal guaranteed coefficient of |H| is S²/(8(q+1)²). Equal spacing attains it. Among q+1 successive disjoint pairs of adjacent gaps one has sum at most S/(q+1). Lean checks the chord and gap inequalities.
+
+**Limits.** The design argument uses independent settings and bounded errors. The proof file covers the component inequalities, not a detector calibration.
+
+**Reuse.** Account for both possible fault sets before choosing the sampling grid.
+
+[NH019_Proof.lean](../additions/robust-chord/NH019_Proof.lean)
+
+<a id="harmonic-gap"></a>
+
+## Redundant gap readings can erase a genuine transfer
+
+**Conditional result** · `harmonic-gap` · [`NPC-PHYS-000000023`](../DISCOVERIES.md#npc-phys-000000023)
+
+For n ordered shares with K Fourier harmonics, 1 ≤ K and 2K < n, the n−1 internal cumulative readings have minimum Hamming distance n−2K. Unique uniform correction of q arbitrary errors requires and suffices that n ≥ 2K+2q+1.
+
+**Assumptions.** Shares are nonnegative and sum to one. They equal 1/n times one plus a degree-K real trigonometric polynomial with zero constant term evaluated at the n equally spaced angles.
+
+**Evidence.** A cumulative difference has degree at most K and already vanishes at zero. Multiplying by the Kth power of the unit phasor bounds its further zeros by 2K−1. Impose that many homogeneous constraints on the 2K coefficients and perturb the uniform allocation slightly to attain equality. Two error balls intersect exactly when their centers differ in at most 2q positions.
+
+**Limits.** A real transfer between adjacent layers changes just one cumulative reading. A decoder can remove it as a fault if the actual source lies outside the harmonic family.
+
+**Reuse.** Compare the corrected profile with a measurement outside the decoding model.
+
+<a id="shell-law"></a>
+
+## A midpoint law forces a reciprocal potential
+
+**Lean source** · `shell-law` · [`NPC-PHYS-000000024`](../DISCOVERIES.md#npc-phys-000000024)
+
+If F(x)−F(y) = (x−y)g((x+y)/2) for every positive x,y and g(r) = rV(r), then V(r) = A+B/r for positive r.
+
+**Assumptions.** One pair of functions must work on the entire positive half-line. Equality of an exterior force alone is weaker.
+
+**Evidence.** Sum three differences around t−d, t+d and 2R+d−t. The resulting secants force g onto the line through its values at one and two. The Lean file also derives the inverse-square derivative and checks a quadratic counterexample to dropping the potential offset.
+
+**Limits.** The premise already imposes exact averaging consistency. It leaves the normalization, sign and physical mechanism open.
+
+**Reuse.** Test the potential itself when a radius-dependent offset would disappear under differentiation.
+
+[NH024_Proof.lean](../additions/shell-law/NH024_Proof.lean)
+
+<a id="shell-contrast"></a>
+
+## A potential contrast detects an adjacent mass transfer
+
+**Lean source** · `shell-contrast` · [`NPC-PHYS-000000025`](../DISCOVERIES.md#npc-phys-000000025)
+
+A nonzero transfer z between shells at 0 < r < s changes the reciprocal-radius weighted sum by z(1/r−1/s), even when total mass stays fixed.
+
+**Assumptions.** Use a common scale and potential reference, positive shell radii and a calibrated cumulative mass readout. Hold other contributions fixed.
+
+**Evidence.** Summation by parts expresses the depth in terms of cumulative shares and adjacent weight gaps. The Lean file gives the five-share identity, inversion of a circular reading, a nonzero transfer signal and the triangle bound on two error budgets.
+
+**Limits.** A detectable signal must exceed the combined uncertainty. Multiple transfers can cancel. This is a conditional diagnostic.
+
+**Reuse.** Use an independent depth contrast alongside a corrected set of gap readings.
+
+[NH025_Proof.lean](../additions/shell-contrast/NH025_Proof.lean)
+
+<a id="harmonic-ground"></a>
+
+## When the lowest eigenspace cannot turn
+
+**Conditional result** · `harmonic-ground` · [`NPC-PHYS-000000026`](../DISCOVERIES.md#npc-phys-000000026)
+
+A finite Hermitian matrix field with harmonic entries and harmonic lowest eigenvalue has the same ground subspace throughout a connected open region.
+
+**Assumptions.** All matrices act on one fixed finite-dimensional Hilbert space. Harmonicity holds throughout the region.
+
+**Evidence.** For a unit ground vector v at one point, the scalar function v*H(x)v minus the lowest eigenvalue is nonnegative, harmonic and zero there. The strong minimum principle makes it zero everywhere. Equality in the Rayleigh bound identifies v at every point. Exchange the two points for both inclusions.
+
+**Limits.** Harmonicity of the energy alone is insufficient. Position-dependent unitary conjugation preserves eigenvalues while moving the eigenspaces.
+
+**Reuse.** Before attributing geometric phase to an energy profile, examine how the spectral projector changes.
+
+<a id="binding-window"></a>
+
+## Energy confines a two-channel orbit to an annulus
+
+**Lean source** · `binding-window` · [`NPC-PHYS-000000027`](../DISCOVERIES.md#npc-phys-000000027)
+
+If r, k, a, b are positive, −k ≤ rU and a + Ur² ≤ −br², then a/k < r < k/b. A transverse velocity cross product alone does no work.
+
+**Assumptions.** In the model a is a positive angular barrier and −b a negative energy bound. The radial potential floor must be established separately.
+
+**Evidence.** The two inequalities give a+br² ≤ kr. The Lean proof separates the radii and also checks a two-state occupation bound and the channel cost required for an exact reciprocal tail.
+
+**Limits.** The inequalities alone neither construct a global solution nor show that one universal gravitational law governs different probes.
+
+**Reuse.** Check energy confinement separately from bending of the velocity direction.
+
+[NH027_Proof.lean](../additions/binding-window/NH027_Proof.lean)
+
+<a id="two-mode-inverse"></a>
+
+## Two squared mode frequencies recover a hidden rate
+
+**Lean source** · `two-mode-inverse` · [`NPC-PHYS-000000028`](../DISCOVERIES.md#npc-phys-000000028)
+
+Two distinct measured roots a,b of (3o−z)(w−z) = c(1+c)ow determine w = a+b−3o and the positive label c when o,w > 0.
+
+**Assumptions.** The circular squared rate o is known. Both measurements must follow one two-channel characteristic equation with c > 0.
+
+**Evidence.** Subtract the root equations and use ab = (3−c−c²)ow. The positive branch is injective. Lean also verifies the three-position affine residual and its error bound.
+
+**Limits.** Peak assignment and separation in noisy traces remain observational problems. No fit to a gravitational system is asserted.
+
+**Reuse.** Use a third radius to test a shared affine law instead of adding a separate parameter at every radius.
+
+[NH029_Proof.lean](../additions/two-mode-inverse/NH029_Proof.lean)
+
+<a id="orbit-degree"></a>
+
+## Reusing a cancelled equation lowers the required degree
+
+**Lean source** · `orbit-degree` · [`NPC-PHYS-000000029`](../DISCOVERIES.md#npc-phys-000000029)
+
+For P_z = (3o−z)(W−z)−oWU with U = c+c², set w = a+b−3o. A direct certificate for U−3+ab/(ow) from P_a,P_b needs product degree five. Reusing a derived row needs degree three.
+
+**Assumptions.** Work over a field with a ≠ b and ow ≠ 0. Only W and c are indeterminates. Direct cost is the maximum degree before adding the two products. Reuse permits linear combinations and multiplication of earlier rows by a variable.
+
+**Evidence.** At W = 0 both generators are constant, so linear multipliers cannot supply the quadratic coefficient. Subtracting gives (b−a)(W−w). Then (3o−a−oU)(W−w)−P_a = ow(U−3)+ab. Lean checks the coefficient obstruction and identities. The comparison adapts [Tux Pacific’s reuse example](https://github.com/tuxxy/math/tree/2d4b7dd9175825b626cc06ee41f6ff7f4dbfd412/algebraic-complexity).
+
+**Limits.** The degree accounting for the full derivation is a written argument. The bound concerns this encoding and target. It measures neither running time nor cryptographic security.
+
+**Reuse.** Look for a low-degree intermediate row before bounding the degree of an expanded proof.
+
+[NH030_Proof.lean](../additions/orbit-degree/NH030_Proof.lean)
+
+<a id="missing-fast-mode"></a>
+
+## Two circular rates can replace the fast peak
+
+**Conditional result** · `missing-fast-mode` · [`NPC-PHYS-000000030`](../DISCOVERIES.md#npc-phys-000000030)
+
+Two calibrated radii and their circular rates identify the two parameters of the proposed radial profile. One slow mode then fixes the missing squared internal rate.
+
+**Assumptions.** Let 0 < R₁ < R₂, Yᵢ = 2RᵢΩᵢ² = A(1−cᵢ), cᵢ = Rᵢ/√(Rᵢ²+ℓ²), A and ℓ positive. Require 1 < Y₁/Y₂ < (R₂/R₁)².
+
+**Evidence.** The log derivative of 1−cᵢ with respect to ℓ on logarithmic scales is cᵢ(1+cᵢ). Thus the ratio decreases strictly between its endpoint limits. Recover A by substitution. For o = Ω₁² and squared slow rate z, w = z(3o−z)/((3−c₁−c₁²)o−z) when the denominator is positive. The orbit-degree proof file checks this last inversion.
+
+**Limits.** The ratio becomes poorly conditioned near its endpoints. The equations describe a synthetic model.
+
+**Reuse.** Withhold another radius and compare its rate with the one predicted by the inferred parameters.
+
+<a id="reference-grid"></a>
+
+## A broad reference sweep has one sample near zero bias
+
+**Observation** · `reference-grid` · [`NPC-PHYS-000000031`](../DISCOVERIES.md#npc-phys-000000031)
+
+Each of two CsV₃Sb₅ reference bias grids has 701 points from approximately +600 to −600 mV with only one point within ±1 mV.
+
+**Assumptions.** Reanalysis of B. Jaeck, [Zenodo 22616161](https://doi.org/10.5281/zenodo.22616161), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use only the pristine and Ti-doped Fig. 1f reference tables.
+
+**Evidence.** The maximum pointwise bias mismatch was 0.004381 mV or less. The grids agree closely but sample the central interval sparsely.
+
+**Limits.** Grid spacing is distinct from instrumental resolution. This check cannot assign a microscopic peak or establish bulk symmetry breaking.
+
+**Reuse.** Inspect denser local scans and account for spatial averaging before relating local and bulk probes.
+
+<a id="scale-control"></a>
+
+## Rescaling a spectrum and narrowing it are different tests
+
+**Reusable method** · `scale-control` · [`NPC-PHYS-000000032`](../DISCOVERIES.md#npc-phys-000000032)
+
+In the three one-orbital kagome simulations, scaling the Hamiltonian, chemical potential and thermal energy together preserved the fractional window width and required attraction in hopping units.
+
+**Assumptions.** Use the same MC3D networks as the filling check, 24³ grid, nearest neighbors, interlayer hopping 0.10 and initial thermal energy 0.05 in hopping units.
+
+**Evidence.** Scales 0.25, 0.6 and 2 preserved both ratios within relative tolerance 10⁻¹⁰. At scale 0.25 the window went from 0.4 to 0.1 in the original units. Holding the temperature fixed broke the threshold invariance.
+
+**Limits.** This is a scale covariance check on a model. A change of units has no implication for measured superconductivity.
+
+**Reuse.** Report both absolute and fractional widths and keep a fixed-temperature control.
+
+<a id="projector-metric"></a>
+
+## Constant two-band energies leave the projector metric free
+
+**Reusable method** · `projector-metric` · [`NPC-PHYS-000000033`](../DISCOVERIES.md#npc-phys-000000033)
+
+For Hₙ(k) = sin(nk) σₓ + cos(nk) σ_z, integer n, both energies stay at ±1 while the fixed-basis band metric equals n²/4.
+
+**Assumptions.** Use Pauli matrices and the rank-one projector convention g = Tr((∂P)²)/2 in a fixed orbital basis.
+
+**Evidence.** Squaring Hₙ gives the identity. Differentiating P = (I−Hₙ)/2 gives (∂P)² = n²I/4. Taking half the trace gives the stated metric.
+
+**Limits.** The hopping range changes with n. Spectral flatness alone does not specify an interacting response.
+
+**Reuse.** Use the family to test inferences made from eigenvalues alone.
+
+<a id="angular-readout"></a>
+
+## Two directions identify phase but can lose handedness
+
+**Conditional result** · `angular-readout` · [`NPC-PHYS-000000034`](../DISCOVERIES.md#npc-phys-000000034)
+
+In the specified planar two-orbit model, the directions of the barycentric star position and negative acceleration identify both input angles. Opposite senses of motion can share these two readings at an instant.
+
+**Assumptions.** In complex coordinates use R = 19800 exp(iθ)/(1+0.1 cos θ), r = 0.96 exp(iψ)/(1+0.2 cos ψ), M = 4297000. Take the directions of MR/(M+11)+10r/11 and MR/|R|³+10r/|r|³ in a known frame.
+
+**Evidence.** Factoring out the dominant term in each sum leaves angular corrections of the form arg(1+z). The two ratios are below 0.000061 and 0.00191. With S = 1/9+1/4, the derivative row sums are bounded by 0.00191(2+2S)/(1−0.00191) < 0.0053. The periodic contraction result gives a global inverse modulo turns.
+
+**Limits.** The derivative estimate is a written calculation. Changing the origin, adding tides or freeing the orbital elements changes the problem. An instantaneous inverse need not predict tomorrow’s position.
+
+**Reuse.** Check whether observations with equal present readings have equal future readings before treating the inferred coordinates as a complete state.
+
+<a id="projection-hypothesis"></a>
+
+## Can a common dynamics generate five consistent shell readings?
+
+**Conjecture** · `projection-hypothesis` · [`NPC-PHYS-000000035`](../DISCOVERIES.md#npc-phys-000000035)
+
+An open model asks whether one autonomous evolution can generate a five-shell mass profile, the normalized shell averaging law, the associated test motions and calibrated circular clock readings together.
+
+**Assumptions.** The proposed preparation labels obey a²+b² < 1/4. For i = 0 through 4 the fractions are (1+a cos(2πi/5)+b sin(2πi/5))/5. The comparison is in a stationary weak-field regime.
+
+**Evidence.** The fractions are positive and sum to one. The midpoint result constrains the force law under a separate consistency assumption. A reciprocal-radius contrast can test a proposed mass transfer.
+
+**Limits.** No underlying dynamics satisfying all clauses has been constructed here. The harmonic choice and calibration are assumptions. The test does not establish that a black hole encodes local physics.
+
+**Reuse.** Freeze the calibration and permitted faults, then compare an independent potential measurement with the reconstructed shell shares.

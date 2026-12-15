@@ -1,7 +1,59 @@
 {
+  "additions/binding-window/NH027_Proof.lean": {
+    "root": "9c545cb0325647dab6d5dfc9e613ee937656209b708acf681db7b14e885f1404",
+    "existed_by_utc": "2026-12-14T22:33:14+00:00"
+  },
+  "additions/boundary-speed/NH012_Proof.lean": {
+    "root": "6674ad34e95c2bee5c2541fa90e9886f72606e90b2deb3195986f8ba28ded484",
+    "existed_by_utc": "2026-12-14T18:15:55+00:00"
+  },
+  "additions/clock-return/NH004_Proof.lean": {
+    "root": "28c8e87141c824ab5cc8a2a2b00fd4448839539d5ffe4f4b37e73ea124013bc6",
+    "existed_by_utc": "2026-12-14T17:13:21+00:00"
+  },
+  "additions/dilated-line/NH008_Proof.lean": {
+    "root": "3dded2823fe4d87321dabf99ca7c0d9fdf9078ce6904da2d69967709817e5a43",
+    "existed_by_utc": "2026-12-14T17:56:59+00:00"
+  },
+  "additions/layer-count/NH015_Proof.lean": {
+    "root": "fee9b7b0d8071367ff43c54a3261510f83527338b492c25c7a14613b6aa05c7b",
+    "existed_by_utc": "2026-12-14T19:07:00+00:00"
+  },
   "additions/nested-clock-inverse/NH013_Proof.lean": {
     "root": "75c250e2a89f0cba521b227dc3dff8311927695f3921c7fd3a312825657c09ea",
     "existed_by_utc": "2026-12-14T18:45:16+00:00"
+  },
+  "additions/orbit-degree/NH030_Proof.lean": {
+    "root": "1a9487f9452ab31817e95dfe748ec70f6f2b0ad44fc279c6b52d076aec2686f1",
+    "existed_by_utc": "2026-12-15T00:20:34+00:00"
+  },
+  "additions/periodic-inverse/NH006_Proof.lean": {
+    "root": "1a9d1d96809955439d656a27f323ec49af3f0287d6643eabcee3024cb52fe1ae",
+    "existed_by_utc": "2026-12-14T17:32:50+00:00"
+  },
+  "additions/robust-chord/NH019_Proof.lean": {
+    "root": "20ce399e4ed45ed85d0d27077aa54674996e39c2da2fb1e71908cb587ddfb133",
+    "existed_by_utc": "2026-12-14T21:22:38+00:00"
+  },
+  "additions/shell-contrast/NH025_Proof.lean": {
+    "root": "4e21cb9c97147f7303042287d514b63d952c134dcc8eb616082ef76f595916ee",
+    "existed_by_utc": "2026-12-14T22:03:18+00:00"
+  },
+  "additions/shell-law/NH024_Proof.lean": {
+    "root": "dae5d3392776111f3d742a7a348e351b30173fba61eeecf17658c40bf94795cb",
+    "existed_by_utc": "2026-12-14T21:58:23+00:00"
+  },
+  "additions/two-center-mixing/NH010_Proof.lean": {
+    "root": "5f3b5e09c7f7874c127e47f76b4415e44c0ce48ad79a9b0ed297ece003fc311c",
+    "existed_by_utc": "2026-12-14T18:07:34+00:00"
+  },
+  "additions/two-mode-inverse/NH029_Proof.lean": {
+    "root": "051bf5c9b89e1356ef2f4669097071ef3df5e40d0c37d250d5452da14a81c809",
+    "existed_by_utc": "2026-12-14T22:38:18+00:00"
+  },
+  "additions/two-sweeps/NH017_Proof.lean": {
+    "root": "ce7b6334251d455b513a6893e224fccb007a0e18fba14c7eb7108a2999e0db7d",
+    "existed_by_utc": "2026-12-14T19:20:30+00:00"
   },
   "formal/astrometry/Amplitude.lean": {
     "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59",

@@ -23,7 +23,7 @@
 
 ## Simultaneous lifting of event records
 
-**Working paper** · `signatures`
+**Working paper** · `signatures` · [`NPC-MATH-000000045`](../DISCOVERIES.md#npc-math-000000045)
 
 The five-type construction separates finite-depth feasibility from a single repetition valid at every depth. At modulus two the proposed first failed integral depth for L copies is three plus the largest power of two dividing L. The binomial formula was tested in 352 cases.
 
@@ -33,7 +33,7 @@ The five-type construction separates finite-depth feasibility from a single repe
 
 ## Growth of a repetition number
 
-**Conjecture** · `magnus`
+**Conjecture** · `magnus` · [`NPC-MATH-000000046`](../DISCOVERIES.md#npc-math-000000046)
 
 For partial projections of free groups the proposed law is Lₙ = Θ(n^k), with k counting obstruction primes. Horizontal Magnus coefficients give the lifting test in the paper. Do not infer the growth law for unrestricted projection systems.
 
@@ -43,7 +43,7 @@ For partial projections of free groups the proposed law is Lₙ = Θ(n^k), with 
 
 ## Full lines and universal faces
 
-**Working paper** · `latin`
+**Working paper** · `latin` · [`NPC-MATH-000000047`](../DISCOVERIES.md#npc-math-000000047)
 
 The proposed maximum M(n) = n for n ≥ 4 concerns the full-line problem of Linial, Luria and Trakhtman. The universality construction allows at most three entries per line. The note treats support size, rank and denominators separately.
 
@@ -53,7 +53,7 @@ The proposed maximum M(n) = n for n ≥ 4 concerns the full-line problem of Lini
 
 ## A census at order five
 
-**Observation** · `census`
+**Observation** · `census` · [`NPC-MATH-000000048`](../DISCOVERIES.md#npc-math-000000048)
 
 For simple index-two and complementary index-three supports the reported count is 2,728 main classes and 25,509,317,760 labelled objects. Convolution and stabilizer checks supplement the finite Lean cases. Higher-order exclusions require separate computation.
 
@@ -63,7 +63,7 @@ For simple index-two and complementary index-three supports the reported count i
 
 ## Packing deficits in connected supports
 
-**Working paper** · `packing`
+**Working paper** · `packing` · [`NPC-MATH-000000049`](../DISCOVERIES.md#npc-math-000000049)
 
 The construction gives exact deficits 2/49 and 1/25 with connected support. For the base-five family the reported reconfiguration depth lies between q and q+27. The estimates depend on the permitted moves.
 
@@ -73,7 +73,7 @@ The construction gives exact deficits 2/49 and 1/25 with connected support. For 
 
 ## Binary margins with three layers
 
-**Working paper** · `slim`
+**Working paper** · `slim` · [`NPC-MATH-000000050`](../DISCOVERIES.md#npc-math-000000050)
 
 A proposed answer to Yu’s §7 uses fractional coloring clauses, mirror cycles and paths. The strengthened construction places each positive pair in two or three triangles and preserves a strictly positive witness. Compare the [earlier construction](../papers/signature-lifting/slim.pdf).
 
@@ -83,7 +83,7 @@ A proposed answer to Yu’s §7 uses fractional coloring clauses, mirror cycles 
 
 ## The same polytope with different torsion
 
-**Conjecture** · `torsion`
+**Conjecture** · `torsion` · [`NPC-MATH-000000051`](../DISCOVERIES.md#npc-math-000000051)
 
 The draft proposes simultaneous realization of a positive-dimensional rational affine polytope and a finite abelian group with a marked class. A rational face description can discard the integral obstruction needed for lifting.
 
@@ -93,7 +93,7 @@ The draft proposes simultaneous realization of a positive-dimensional rational a
 
 ## A minimal switch with global consequences
 
-**Working paper** · `switch`
+**Working paper** · `switch` · [`NPC-MATH-000000052`](../DISCOVERIES.md#npc-math-000000052)
 
 Two binary margin instances differ by one rectangle switch. The proposed reduction encodes presentation triviality in homotopy equivalence and fundamental group isomorphism. The unchanged integral polytope alone cannot certify the topological claim.
 
@@ -103,7 +103,7 @@ Two binary margin instances differ by one rectangle switch. The proposed reducti
 
 ## Identical local profiles can hide different topology
 
-**Working paper** · `rips`
+**Working paper** · `rips` · [`NPC-MATH-000000053`](../DISCOVERIES.md#npc-math-000000053)
 
 Moving two labelled points changes four distances while preserving ranked distances at every point. The draft studies identical barcodes with different Rips homotopy behavior, motion planning and integral fibers. The complete geometric reduction remains a written argument.
 
@@ -113,7 +113,7 @@ Moving two labelled points changes four distances while preserving ranked distan
 
 ## Why fewer than four pairs do not suffice
 
-**Reusable method** · `minimality`
+**Reusable method** · `minimality` · [`NPC-MATH-000000054`](../DISCOVERIES.md#npc-math-000000054)
 
 Draw an edge for each changed distance. A leaf contradicts the fixed distance multiset at its vertex. A triangle cannot change all three values while preserving all three labelled multisets. This gives a quick obstruction before attempting a construction.
 
@@ -123,7 +123,7 @@ Draw an edge for each changed distance. A leaf contradicts the fixed distance mu
 
 ## Odd cycles and an integral cokernel
 
-**Lean source** · `odd-minor`
+**Lean source** · `odd-minor` · [`NPC-MATH-000000055`](../DISCOVERIES.md#npc-math-000000055)
 
 The 13m-square incidence minor has determinant 2^m and cokernel (ℤ/2ℤ)^m under the represented wiring assumptions. Triangular cofactors and alternating recurrence separate this statement from the cokernel of the whole matrix.
 
@@ -133,7 +133,7 @@ The 13m-square incidence minor has determinant 2^m and cokernel (ℤ/2ℤ)^m und
 
 ## Identical finite models and undecidable soficity
 
-**Conditional result** · `one-relation`
+**Conditional result** · `one-relation` · [`NPC-MATH-000000056`](../DISCOVERIES.md#npc-math-000000056)
 
 The one-relation construction assumes a torsion-free non-sofic group and a torsion-free finitely presented group with undecidable word problem. It encodes the word problem while preserving finite solution tuples. The Lean implications leave existence of the required inputs separate.
 
@@ -143,7 +143,7 @@ The one-relation construction assumes a torsion-free non-sofic group and a torsi
 
 ## Small triangle error need not imply small repair
 
-**Negative result** · `repair-failure`
+**Negative result** · `repair-failure` · [`NPC-MATH-000000057`](../DISCOVERIES.md#npc-math-000000057)
 
 For the two original wirings, the reported defect is 1/k while optimal worst-edge repair stays at 1/4 for k ≥ 2. Arbitrary amplification of the original local test cannot establish uniform repair.
 
@@ -153,7 +153,7 @@ For the two original wirings, the reported defect is 1/k while optimal worst-edg
 
 ## A bounded walk test for finite labels
 
-**Working paper** · `walk-repair`
+**Working paper** · `walk-repair` · [`NPC-MATH-000000058`](../DISCOVERIES.md#npc-math-000000058)
 
 The path substitution uses walks of length at most 13. Closed walks of length at most 14 give a residual between optimal maximum repair and 14 times that value in the stated finite-label model. Extra faces can change the fundamental group.
 
@@ -163,7 +163,7 @@ The path substitution uses walks of length at most 13. Closed walks of length at
 
 ## Recovering a triangle test on an enlarged graph
 
-**Working paper** · `disk-repair`
+**Working paper** · `disk-repair` · [`NPC-MATH-000000059`](../DISCOVERIES.md#npc-math-000000059)
 
 With the prescribed slot schedule, common disk fillings and cancelling prefixes give decoder constants 13 on the enlarged graph and 12 on disk edges. The sharpness construction tests the larger model. It does not repair the original counterexample without changing the graph.
 
@@ -173,7 +173,7 @@ With the prescribed slot schedule, common disk fillings and cancelling prefixes 
 
 ## Why contractible path substitutions can fail
 
-**Negative result** · `section`
+**Negative result** · `section` · [`NPC-MATH-000000060`](../DISCOVERIES.md#npc-math-000000060)
 
 A fixed path substitution which flattened every finite assignment via contractible comparisons would force a section to a free group. The surviving marker invisible to all finite images obstructs such a section under the construction’s hypotheses.
 

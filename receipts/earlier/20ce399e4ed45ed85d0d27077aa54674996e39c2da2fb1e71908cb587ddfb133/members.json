@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "237dea4cd2d24f4556ead9784ae3ff41b451718c760d862ca4a2beafebe9f1d8",
+        "event.json": "a3fba2847afbc9986f6ab75e9e2227cfc68f9dd478205993c37700ad4e159da4"
+      },
+      "id": "a3fba2847afbc9986f6ab75e9e2227cfc68f9dd478205993c37700ad4e159da4",
+      "index": 0,
+      "salt": "aba65ea6314eeedea22e6dbdc6fe324d214a29a935ae12557499e4f9a6beafbe",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "49880d24f39279be5457839dc3af6aa9a7cf292d4e124008909d70c197f9cf6f",
+      "6f6ad10f9373460f52df89f619a21b96d7ae69e3064504a5ace4da7c057b236d"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/robust-chord/NH019_Proof.lean"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "952d1fd8d7d05d0faf4f59ae7a2e461244ada272faf8e3f499a91665984b3f2b",
+        "event.json": "50a3007aeed277ce44dc705df539fe8dc1d4d38d9cd150deec1c9ddd1684d5e9"
+      },
+      "id": "50a3007aeed277ce44dc705df539fe8dc1d4d38d9cd150deec1c9ddd1684d5e9",
+      "index": 0,
+      "salt": "2c8803a5a5886e3ab05bba8c1827b5c8acbf4eef81a79e00b528d66129bb117d",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "aa02440f806e6e50789cac8cd283fc7f797a8f1f73fcf5fff601d8827d6391f4",
+      "346844e4fe8e477f2cd50354f895eba1951b62c661163469385c4867c3eca918"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/periodic-inverse/NH006_Proof.lean"
+    }
+  }
+]

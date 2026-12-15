@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "3f696f1dae7c58ac7cc085ba9ac97e4ab3c2130d18414d90741b6a4409a33872",
+        "event.json": "ca31d095b433153af258b08dceb39b1c907bc54a16b4915d5aa7de13e41cb26f"
+      },
+      "id": "ca31d095b433153af258b08dceb39b1c907bc54a16b4915d5aa7de13e41cb26f",
+      "index": 0,
+      "salt": "fb2737e12eb5d5ac22a75e2f18cb2dc8a12752052ae3421f16ab474874b14ef6",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "8b447a7fe68e3aa01fbebebf09c43465d790c4b6c77929407f6dbcbb489e5b85",
+      "618147192cd0d6cebc141b7dad3c1e944baad172d1200674557796c93bf88f97",
+      "deafd482b78ef60ff3be21e79afa1b4a32827e4d427a90ab277d7d7ff2c9bf3c"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/shell-law/NH024_Proof.lean"
+    }
+  }
+]

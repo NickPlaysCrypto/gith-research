@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "48e44bce517642fadaca1edbc9cfd499a5b7d504982389267f91735957ef6e16",
+        "event.json": "b5d632dcd1e7e69c816e135ce0678b1b6c8fae0e947b1a2abe7dff80a51d64f0"
+      },
+      "id": "b5d632dcd1e7e69c816e135ce0678b1b6c8fae0e947b1a2abe7dff80a51d64f0",
+      "index": 1,
+      "salt": "c90856d5ac6a89f5372f25922ea648c582d68f66523a065a0e1661733bf4913a",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "6f62b29c6e188b46181ee3b8d5c9e8697bc93cb68481f32f9ba050b1ce64e2ff",
+      "9348b299264ba9e5bc5f0d077317dd61d6461b8415e7e4be7c807148db8dc6c4"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/orbit-degree/NH030_Proof.lean"
+    }
+  }
+]

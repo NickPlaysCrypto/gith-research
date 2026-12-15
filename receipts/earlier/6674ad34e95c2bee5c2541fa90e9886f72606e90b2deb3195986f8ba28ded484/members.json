@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1c6c13e54ad0a7cf0c4b74c66543a2ff081cd5dc758d6834ca5df49c1720b350",
+        "event.json": "38baafc058d0d08186f41769f3529032059a86fef22d0f10c6447ed92a80619a"
+      },
+      "id": "38baafc058d0d08186f41769f3529032059a86fef22d0f10c6447ed92a80619a",
+      "index": 2,
+      "salt": "3e2e18027393769bceab52cca0db5279227f4c8a6c8f9fbf1675be3605852cd5",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "a5787e02e4fbf6cd56cccfae59b9b6f7de2533f3461a0aedd04bdce56a37535f",
+      "712d3cd5fb3b2bd052e4bddacddd6edba0d9c9badb3c8f0dade11e52d3d9f41a",
+      "e0d2be1cfdcb08360f30145d5ef3a5d9995ff484b3ee91156d78a08e6c678d9b"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/boundary-speed/NH012_Proof.lean"
+    }
+  }
+]

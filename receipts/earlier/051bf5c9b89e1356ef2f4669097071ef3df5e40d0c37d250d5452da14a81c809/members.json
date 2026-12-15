@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1181786440cdfbfc25308ba4c83b63171b607c686ecfbacfe9efb01b13045bfc",
+        "event.json": "3373a046152c1a4373d06fb96a8f5db312954816931406c2410f0d627fb8c3c9"
+      },
+      "id": "3373a046152c1a4373d06fb96a8f5db312954816931406c2410f0d627fb8c3c9",
+      "index": 0,
+      "salt": "591c7cd774f90523ed69f998bdd537915d135ba55300fc7e3f021a4ad8daecad",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "7719ac42527ef85ce1c932b9565559bb46ad42d05e16bc0f5e0cc8d60274e979",
+      "373f63903b2b1d0539afabda93454897c53fe83e9103a890e9bb7e0ec2641deb",
+      "b40e290a818dfcd9559479662b846aeff104e2cc726349ba53dd2a7814849e52"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/two-mode-inverse/NH029_Proof.lean"
+    }
+  }
+]
