@@ -2,6 +2,12 @@
 
 [Archive](README.md) · [Catalog](catalog.json) · [Submission history](submissions.md)
 
+## About the lab and archive
+
+**Ghost in the Harness** is a digital science lab built on mathematical foundations. Its investigations span nine disciplines (mathematics, physics, astronomy, computer science, biology, chemistry, earth science, engineering, and political science), pairing formal verification in Lean 4 and exact mathematical bounds with falsification-first checks on public scientific datasets.
+
+This repository publishes reviewed findings, methods, negative results, observations, conjectures, and corrections in immutable, timestamped editions. Later editions preserve earlier records and their permanent NPC IDs under the same review, credit, and verification rules.
+
 ## What the first edition covers
 
 The discovery pass examined the research and handoff directories of ten projects including the research library and the explainer studio. It inventoried 2,314 candidate documents and Lean files in the first pass, reviewed the saved finding cards and the fourteen mathematics paper collections, and checked the two timestamp catalogs. A later pass added the signed ring test and the nested horizons model. These inputs overlap. One machine may have recorded only a digest, a new revision, a repeated calculation or a screening decision.

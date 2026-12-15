@@ -2,13 +2,13 @@
 
 [Research archive](README.md) · 167 records · Curated by NickPlaysCrypto
 
-Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
+Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
 [Mathematics (89)](#math) · [Physics (36)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (2)](#chem) · [Earth science (2)](#earth) · [Engineering (1)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCLZDCNKNTXF3ZJ4VQP7SZQ4ZNFQT2FUPXGXMT42QOD4OPLPYHA`
+`NPC3KUFLVW6KOL7VNWCPEYECOUBDSKG3PNIORP6AHBHR7JVRJJ4A`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 

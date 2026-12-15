@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.14.4",
+  "edition": "2026.12.14.5",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1684,5 +1684,5 @@
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 22457
+  "display_nonce": 74437
 }

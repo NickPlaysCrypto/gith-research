@@ -2,6 +2,8 @@
 
 [Archive](README.md) · [Scope and credit](SCOPE.md) · [Formal replay list](verification/builds.json)
 
+This guide explains how to independently verify the timestamps, numerical replays, scientific dataset scripts, and Lean 4 proofs in the Ghost in the Harness digital science lab archive.
+
 ## Read the evidence label first
 
 | Label | What to check |
