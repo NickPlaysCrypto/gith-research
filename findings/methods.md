@@ -16,6 +16,7 @@
 - [Check units and recompute by an independent route](#beam)
 - [A strict proof check identified a redundant simplifier argument](#lean-diagnostic)
 - [Worst surviving quadratic contrast by endpoint search](#surviving-chord)
+- [An exact conductance penalty for splitting two equal pairs](#series-pair-ratio)
 
 <a id="reflection"></a>
 
@@ -170,3 +171,21 @@ After d deletions from n ordered scalar measurements, the least surviving maximu
 **Reuse.** Use as an exact worst-case check for repeated readings or for uniform-load beam moments with an affine bias.
 
 [Endpoints.md](../additions/surviving-chord/Endpoints.md)
+
+<a id="series-pair-ratio"></a>
+
+## An exact conductance penalty for splitting two equal pairs
+
+**Lean source** · `series-pair-ratio` · [`NPC-ENG-000000002`](../DISCOVERIES.md#npc-eng-000000002)
+
+Two parallel branches each contain two series resistors. Placing a and a in one branch and b and b in the other gives 1 + (a − b)²/(4ab) times the conductance of placing a and b in each branch.
+
+**Assumptions.** Both resistances are positive real numbers. Use ideal linear resistors with the same graph and the same four values in both layouts.
+
+**Evidence.** Divide 1/(2a) + 1/(2b) by 2/(a+b). The attached Lean proof verifies the ratio. With a = 1 and b = 100 the conductances are 101/200 and 2/101, a factor of 25.5025.
+
+**Limits.** This is a circuit identity. [Liao et al. on connectivity and site energies](https://doi.org/10.1038/s41467-026-79420-w) motivated this separate control. It makes no claim about an ionic or electronic mechanism.
+
+**Reuse.** Permute weights on a fixed graph before attributing a transport difference to the distribution of weights. The penalty vanishes exactly when a = b.
+
+[SeriesPairs.lean](../additions/series-pair-ratio/SeriesPairs.lean)

@@ -2,18 +2,18 @@
   {
     "manifest": {
       "files": {
-        "EDITION.json": "4f2d57b88be3a63ee05af4c060c3eb7407777f997a694c15f8463668d540294a",
-        "event.json": "22276f336d3bc4acd44a6c13608b6667f0d308b7abad124564fb6e537d0a9808"
+        "EDITION.json": "a58ef2556029f062c0aea0a59c56ae2de71ed34e85e4da0d5e4297df1a9ac49b",
+        "event.json": "a40e75dac76b9d097aa65c71e7a73cb73594d40d0782146ce4103090df19a517"
       },
-      "id": "22276f336d3bc4acd44a6c13608b6667f0d308b7abad124564fb6e537d0a9808",
+      "id": "a40e75dac76b9d097aa65c71e7a73cb73594d40d0782146ce4103090df19a517",
       "index": 0,
-      "salt": "73bfc38b8f66bfb73c12cdc705a3bc9d4315bf5670516241630dacba60fa16ec",
+      "salt": "8791a612aaba9b28afdeaba3f738d8cb08ac28719d2edd2c1908c8fe9faf9692",
       "size": 2,
       "stage": "milestone",
       "version": "gith-evidence-v1"
     },
     "siblings": [
-      "e2cdf58be2594c2c0fe56ac78760b315ef02887b23732b8382b1ff9baa9e7d37"
+      "63737892b8c5bb3830818da3a94b5f8a2086b470f1b89f453b75c11256cf7089"
     ],
     "disclosed": {
       "EDITION.json": "EDITION.json"

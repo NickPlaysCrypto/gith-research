@@ -42,6 +42,9 @@
 - [Constant two-band energies leave the projector metric free](#projector-metric)
 - [Two directions identify phase but can lose handedness](#angular-readout)
 - [Can a common dynamics generate five consistent shell readings?](#projection-hypothesis)
+- [A midpoint rules out one straight boundary for missing resistance](#gate-mask-midpoint)
+- [Charge balance leaves 62 of 106 site assignments ambiguous](#apatite-family-counts)
+- [A single same-sign edge breaks staggered cancellation](#staggered-pair-control)
 
 <a id="nested"></a>
 
@@ -616,3 +619,57 @@ An open model asks whether one autonomous evolution can generate a five-shell ma
 **Limits.** No underlying dynamics satisfying all clauses has been constructed here. The harmonic choice and calibration are assumptions. The test does not establish that a black hole encodes local physics.
 
 **Reuse.** Freeze the calibration and permitted faults, then compare an independent potential measurement with the reconstructed shell shares.
+
+<a id="gate-mask-midpoint"></a>
+
+## A midpoint rules out one straight boundary for missing resistance
+
+**Observation** · `gate-mask-midpoint` · [`NPC-PHYS-000000037`](../DISCOVERIES.md#npc-phys-000000037)
+
+In a dual-gate transport grid, all 1,359 undefined resistances occur at zero tabulated current. The affected back-gate sets grow in strictly nested intervals across 41 top-gate settings. No single affine threshold of the two voltages reproduces the mask.
+
+**Assumptions.** Use Fig4d.csv from [Bong et al., source data](https://doi.org/10.5281/zenodo.22076867) at the published precision. Treat division errors as missing. The test concerns the tabulated coordinates in volts.
+
+**Evidence.** The readings at (−16, 2.0) and (−26, 2.6) are undefined, yet their midpoint (−21, 2.3) has finite resistance. Every open or closed half-plane containing the two endpoints contains the midpoint. Lean checks that implication. A separate decimal replay checks all 9,646 grid cells and verifies that the 17,827 finite current–resistance products across panels d and e lie within 0.001 mV of 20 mV.
+
+**Limits.** The instrument floor and rounding process are unknown. The pattern cannot establish a material transition. The Lean statement covers the geometry alone.
+
+**Reuse.** Look for a recorded midpoint with the opposite label before fitting a linear censoring boundary. Preserve the mask in any subsequent fit.
+
+[Reproduce.md](../additions/gate-mask-midpoint/Reproduce.md) · [GateMask.lean](../additions/gate-mask-midpoint/GateMask.lean)
+
+<a id="apatite-family-counts"></a>
+
+## Charge balance leaves 62 of 106 site assignments ambiguous
+
+**Observation** · `apatite-family-counts` · [`NPC-CHEM-000000003`](../DISCOVERIES.md#npc-chem-000000003)
+
+A ten-site model of Cu-substituted lead apatite has 106 charge-balanced rows. Holding the Cu distribution fixed leaves 44 rows with one family allocation, 45 with two and 17 with four, for 202 row–allocation pairs.
+
+**Assumptions.** The two site families hold four and six positions. Each row has one or two Cu atoms, at most one additional dopant and at most one vacancy. The attached enumeration specifies all formal charges and anion choices.
+
+**Evidence.** At least two positions remain in each family after placing the Cu atoms. Each additional dopant and vacancy therefore has two independent choices. Enumeration over 660 rows confirms the count. [Wang, He and Li](https://arxiv.org/abs/2612.20332v1) motivated treating mixed occupancy explicitly.
+
+**Limits.** This counts family assignments only. It omits within-family permutations, correlations, energetics and experimental resolution.
+
+**Reuse.** Carry all feasible site assignments into a diffraction model before selecting a structure from its bulk composition.
+
+[Count.md](../additions/apatite-family-counts/Count.md)
+
+<a id="staggered-pair-control"></a>
+
+## A single same-sign edge breaks staggered cancellation
+
+**Reusable method** · `staggered-pair-control` · [`NPC-PHYS-000000038`](../DISCOVERIES.md#npc-phys-000000038)
+
+For real symmetric hopping K with zero diagonal and diagonal signs D, the matrix KD + DKᵀ vanishes exactly when every nonzero edge joins opposite signs. A sign assignment exists precisely for a bipartite support graph.
+
+**Assumptions.** The signs are +1 or −1. The finite example uses a periodic two-by-two array of three-site Lieb cells with unit hopping magnitude.
+
+**Evidence.** Each off-diagonal entry is the edge weight times the sum of its endpoint signs. Lean checks this scalar step. In a 12-site replay the maximum absolute entry is zero. Adding −2μD at μ = 1/4 raises it to 1/2. Independently, adding a unit rim-to-rim edge at μ = 0 raises it to 2.
+
+**Limits.** The test concerns one matrix expression. It supplies no thermodynamic or transition-temperature estimate. The replay cites the Hubbard-model and Lieb-lattice background.
+
+**Reuse.** Change one diagonal term and one same-sign edge in separate runs. Check where the first nonzero residual appears before interpreting the symmetry of a larger model.
+
+[Replay.md](../additions/staggered-pair-control/Replay.md) · [EdgeControl.lean](../additions/staggered-pair-control/EdgeControl.lean)

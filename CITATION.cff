@@ -4,10 +4,10 @@ title: "Ghost in the Harness research archive"
 abstract: "Public research archive of Ghost in the Harness, a digital science lab with mathematical foundations spanning mathematics, theoretical physics, astronomy, computer science, biology, chemistry, earth science, engineering, and political science."
 authors:
   - name: "NickPlaysCrypto"
-version: "2026.12.14.5"
-date-released: 2026-12-14
+version: "2026.12.15"
+date-released: 2026-12-15
 repository-code: "https://github.com/NickPlaysCrypto/gith-research"
-url: "https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14.5"
+url: "https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.15"
 keywords:
   - open science
   - computational science

@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 167 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 171 records · Curated by NickPlaysCrypto
 
 Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (89)](#math) · [Physics (36)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (2)](#chem) · [Earth science (2)](#earth) · [Engineering (1)](#eng) · [Political science (1)](#polsci)
+[Mathematics (89)](#math) · [Physics (38)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (2)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPC3KUFLVW6KOL7VNWCPEYECOUBDSKG3PNIORP6AHBHR7JVRJJ4A`
+`NPCYJUG4S25P63JCGIRUBV4YZHOG6Q23K6ZHGULFMZ3JOQE57EMA`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -150,6 +150,8 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000034"></a>`NPC-PHYS-000000034` | [Two directions identify phase but can lose handedness](findings/spectra.md#angular-readout) | Conditional result |
 | <a id="npc-phys-000000035"></a>`NPC-PHYS-000000035` | [Can a common dynamics generate five consistent shell readings?](findings/spectra.md#projection-hypothesis) | Conjecture |
 | <a id="npc-phys-000000036"></a>`NPC-PHYS-000000036` | [Worst surviving quadratic contrast by endpoint search](findings/methods.md#surviving-chord) | Reusable method |
+| <a id="npc-phys-000000037"></a>`NPC-PHYS-000000037` | [A midpoint rules out one straight boundary for missing resistance](findings/spectra.md#gate-mask-midpoint) | Observation |
+| <a id="npc-phys-000000038"></a>`NPC-PHYS-000000038` | [A single same-sign edge breaks staggered cancellation](findings/spectra.md#staggered-pair-control) | Reusable method |
 
 <a id="astro"></a>
 
@@ -216,6 +218,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | --- | --- | --- |
 | <a id="npc-chem-000000001"></a>`NPC-CHEM-000000001` | [MassBank peak 17.026549 Da below precursor, nitrogen vs none](findings/studies.md#nitrogen) | Observation |
 | <a id="npc-chem-000000002"></a>`NPC-CHEM-000000002` | [MassBank peak 18.010565 Da below precursor, oxygen vs none](findings/studies.md#oxygen) | Observation |
+| <a id="npc-chem-000000003"></a>`NPC-CHEM-000000003` | [Charge balance leaves 62 of 106 site assignments ambiguous](findings/spectra.md#apatite-family-counts) | Observation |
 
 <a id="earth"></a>
 
@@ -233,6 +236,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | ID | Research record | Evidence |
 | --- | --- | --- |
 | <a id="npc-eng-000000001"></a>`NPC-ENG-000000001` | [Check units and recompute by an independent route](findings/methods.md#beam) | Reusable method |
+| <a id="npc-eng-000000002"></a>`NPC-ENG-000000002` | [An exact conductance penalty for splitting two equal pairs](findings/methods.md#series-pair-ratio) | Lean source |
 
 <a id="polsci"></a>
 

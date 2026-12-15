@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.14.5",
+  "edition": "2026.12.15",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1681,8 +1681,48 @@
       "artifact": "additions/grouped-visits/Nights.md",
       "page": "findings/astronomy.md#grouped-visits",
       "npc_id": "NPC-ASTRO-000000025"
+    },
+    {
+      "id": "gate-mask-midpoint",
+      "section": "spectra",
+      "status": "observation",
+      "title": "A midpoint rules out one straight boundary for missing resistance",
+      "claim": "In a dual-gate transport grid, all 1,359 undefined resistances occur at zero tabulated current. The affected back-gate sets grow in strictly nested intervals across 41 top-gate settings. No single affine threshold of the two voltages reproduces the mask.",
+      "artifact": "additions/gate-mask-midpoint/Reproduce.md",
+      "page": "findings/spectra.md#gate-mask-midpoint",
+      "npc_id": "NPC-PHYS-000000037"
+    },
+    {
+      "id": "apatite-family-counts",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Charge balance leaves 62 of 106 site assignments ambiguous",
+      "claim": "A ten-site model of Cu-substituted lead apatite has 106 charge-balanced rows. Holding the Cu distribution fixed leaves 44 rows with one family allocation, 45 with two and 17 with four, for 202 row–allocation pairs.",
+      "artifact": "additions/apatite-family-counts/Count.md",
+      "page": "findings/spectra.md#apatite-family-counts",
+      "npc_id": "NPC-CHEM-000000003"
+    },
+    {
+      "id": "series-pair-ratio",
+      "section": "methods",
+      "status": "formal",
+      "title": "An exact conductance penalty for splitting two equal pairs",
+      "claim": "Two parallel branches each contain two series resistors. Placing a and a in one branch and b and b in the other gives 1 + (a − b)²/(4ab) times the conductance of placing a and b in each branch.",
+      "artifact": "additions/series-pair-ratio/SeriesPairs.lean",
+      "page": "findings/methods.md#series-pair-ratio",
+      "npc_id": "NPC-ENG-000000002"
+    },
+    {
+      "id": "staggered-pair-control",
+      "section": "spectra",
+      "status": "method",
+      "title": "A single same-sign edge breaks staggered cancellation",
+      "claim": "For real symmetric hopping K with zero diagonal and diagonal signs D, the matrix KD + DKᵀ vanishes exactly when every nonzero edge joins opposite signs. A sign assignment exists precisely for a bipartite support graph.",
+      "artifact": "additions/staggered-pair-control/Replay.md",
+      "page": "findings/spectra.md#staggered-pair-control",
+      "npc_id": "NPC-PHYS-000000038"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 74437
+  "display_nonce": 30436
 }

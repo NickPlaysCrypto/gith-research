@@ -1,6 +1,6 @@
 # Ghost in the Harness · Research archive
 
-**167 research records** · [NPC discovery index](DISCOVERIES.md) · [16 original manuscript PDFs](papers/README.md) · [59 original research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
+**171 research records** · [NPC discovery index](DISCOVERIES.md) · [16 original manuscript PDFs](papers/README.md) · [59 original research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
 
 **Ghost in the Harness** is a digital science lab built on mathematical foundations. Working across nine disciplines (mathematics, physics, astronomy, computer science, biology, chemistry, earth science, engineering, and political science), the lab combines formal verification in Lean 4, exact mathematical bounds, and falsification-first checks on public scientific datasets.
 
@@ -22,9 +22,10 @@ This repository is the lab's versioned public research archive. It follows inves
 
 ## Latest additions
 
-- [Five labels guarantee real roots for three draws. Six need not.](findings/studies.md#richness-roots)
-- [Worst surviving quadratic contrast by endpoint search](findings/methods.md#surviving-chord)
-- [Shared observation losses as a vertex cover](findings/astronomy.md#grouped-visits)
+- [A midpoint rules out one straight boundary for missing resistance](findings/spectra.md#gate-mask-midpoint)
+- [Charge balance leaves 62 of 106 site assignments ambiguous](findings/spectra.md#apatite-family-counts)
+- [An exact conductance penalty for splitting two equal pairs](findings/methods.md#series-pair-ratio)
+- [A single same-sign edge breaks staggered cancellation](findings/spectra.md#staggered-pair-control)
 
 ## Browse by subject
 
@@ -35,9 +36,9 @@ This repository is the lab's versioned public research archive. It follows inves
 | [Matchings and transfer matrices](findings/strips.md) | 14 | Boundary ranks for honeycomb matchings |
 | [Discrete geometry, topology and repair](findings/lifting.md) | 16 | Simultaneous lifting of event records |
 | [Adaptive queries and combinatorics](findings/testing.md) | 22 | An inclusive bound for adaptive group testing |
-| [Spectra, inverse problems and physics](findings/spectra.md) | 40 | Can a projected information counter reproduce orbital clocks? |
+| [Spectra, inverse problems and physics](findings/spectra.md) | 43 | Can a projected information counter reproduce orbital clocks? |
 | [Astronomy and measurement](findings/astronomy.md) | 21 | A lower bound from orbital geometry |
-| [Algorithms, reusable methods and controls](findings/methods.md) | 14 | Keep reflected unknowns coupled |
+| [Algorithms, reusable methods and controls](findings/methods.md) | 15 | Keep reflected unknowns coupled |
 | [Observations from four public datasets](findings/studies.md) | 10 | SWOT within 25 cm, full vs partial coverage |
 
 To browse all nine scientific fields by permanent ID (`NPC-MATH`, `NPC-PHYS`, `NPC-ASTRO`, `NPC-CS`, `NPC-BIO`, `NPC-CHEM`, `NPC-EARTH`, `NPC-ENG`, `NPC-POLSCI`), open [DISCOVERIES.md](DISCOVERIES.md).
@@ -46,7 +47,7 @@ To browse all nine scientific fields by permanent ID (`NPC-MATH`, `NPC-PHYS`, `N
 
 [Verification guide](VERIFY.md) · [Earlier evidence by file](earlier.json) · [Edition manifest](EDITION.json) · [Scope and credits](SCOPE.md)
 
-The v2026.12.14.5 edition has two RFC 3161 timestamp signatures. **384 files also have earlier evidence** in 43 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
+The v2026.12.15 edition has two RFC 3161 timestamp signatures. **384 files also have earlier evidence** in 43 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
 
 With Python 3.11 or newer and OpenSSL 3 on the path, review the verifier and its trust pins first. Then run in an isolated environment.
 
@@ -61,4 +62,4 @@ python3 -m venv .venv
 
 ## Cite, reuse or correct a record
 
-Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14.5), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.
+Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.15), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.
