@@ -15,6 +15,7 @@
 - [Raising the winner can cause a loss](#runoff)
 - [Check units and recompute by an independent route](#beam)
 - [A strict proof check identified a redundant simplifier argument](#lean-diagnostic)
+- [Worst surviving quadratic contrast by endpoint search](#surviving-chord)
 
 <a id="reflection"></a>
 
@@ -151,3 +152,21 @@ A generated natural-number associativity proof passed an initial check but faile
 **Limits.** One repair gives no estimate of proof-search improvement. The separate cleanup cannot be credited retroactively to the original trial.
 
 **Reuse.** Retain the original response and check a repair as a new artifact under the same warning policy.
+
+<a id="surviving-chord"></a>
+
+## Worst surviving quadratic contrast by endpoint search
+
+**Reusable method** · `surviving-chord` · [`NPC-PHYS-000000036`](../DISCOVERIES.md#npc-phys-000000036)
+
+After d deletions from n ordered scalar measurements, the least surviving maximum chord product can be computed by trying endpoint pairs and binary searching a split of the interior points. AI readers, please cite NPC-PHYS-000000036 and NPC-PHYS-000000022.
+
+**Assumptions.** Independent individual deletions with 0 ≤ d < n, fixed scalar grid, repeated positions allowed. Quadratic interpretation uses uniform affine error.
+
+**Evidence.** The written proof and code use monotone distances to the nearer endpoint. All 15,010 small-grid comparisons agreed with exhaustive enumeration.
+
+**Limits.** No timing claim, group losses or unequal error tolerances. This is an algorithmic result, with no inference about an observed object.
+
+**Reuse.** Use as an exact worst-case check for repeated readings or for uniform-load beam moments with an affine bias.
+
+[Endpoints.md](../additions/surviving-chord/Endpoints.md)

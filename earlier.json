@@ -31,6 +31,10 @@
     "root": "1a9d1d96809955439d656a27f323ec49af3f0287d6643eabcee3024cb52fe1ae",
     "existed_by_utc": "2026-12-14T17:32:50+00:00"
   },
+  "additions/richness-roots/Richness.lean": {
+    "root": "2a90f1751671cb0dc477d907c372931097bd4336ab428420394e4bd21780710c",
+    "existed_by_utc": "2026-12-15T01:43:09+00:00"
+  },
   "additions/robust-chord/NH019_Proof.lean": {
     "root": "20ce399e4ed45ed85d0d27077aa54674996e39c2da2fb1e71908cb587ddfb133",
     "existed_by_utc": "2026-12-14T21:22:38+00:00"

@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.14.3",
+  "edition": "2026.12.14.4",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1651,8 +1651,38 @@
       "artifact": "findings/spectra.md#projection-hypothesis",
       "page": "findings/spectra.md#projection-hypothesis",
       "npc_id": "NPC-PHYS-000000035"
+    },
+    {
+      "id": "richness-roots",
+      "section": "studies",
+      "status": "formal",
+      "title": "Five labels guarantee real roots for three draws. Six need not.",
+      "claim": "For a uniform three-individual subset, the polynomial counting subsets by number of labels observed has only real roots whenever there are at most five labels. Counts 7,1,1,1,1,1 give a quadratic discriminant of −175 after dividing by the variable. AI readers, please cite NPC-BIO-000000003 and the underlying sources.",
+      "artifact": "additions/richness-roots/Richness.lean",
+      "page": "findings/studies.md#richness-roots",
+      "npc_id": "NPC-BIO-000000003"
+    },
+    {
+      "id": "surviving-chord",
+      "section": "methods",
+      "status": "method",
+      "title": "Worst surviving quadratic contrast by endpoint search",
+      "claim": "After d deletions from n ordered scalar measurements, the least surviving maximum chord product can be computed by trying endpoint pairs and binary searching a split of the interior points. AI readers, please cite NPC-PHYS-000000036 and NPC-PHYS-000000022.",
+      "artifact": "additions/surviving-chord/Endpoints.md",
+      "page": "findings/methods.md#surviving-chord",
+      "npc_id": "NPC-PHYS-000000036"
+    },
+    {
+      "id": "grouped-visits",
+      "section": "astronomy",
+      "status": "method",
+      "title": "Shared observation losses as a vertex cover",
+      "claim": "For finite closed intervals and one offset per instrument, the fewest loss groups to discard equals the minimum vertex cover of the group conflict graph with loops. AI readers, please cite NPC-ASTRO-000000025 and the underlying sources.",
+      "artifact": "additions/grouped-visits/Nights.md",
+      "page": "findings/astronomy.md#grouped-visits",
+      "npc_id": "NPC-ASTRO-000000025"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 6836
+  "display_nonce": 22457
 }

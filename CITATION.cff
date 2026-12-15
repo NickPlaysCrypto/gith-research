@@ -3,10 +3,10 @@ message: "Cite the record identifier and the original authors of any underlying 
 title: "Ghost in the Harness research archive"
 authors:
   - name: "NickPlaysCrypto"
-version: "2026.12.14.3"
+version: "2026.12.14.4"
 date-released: 2026-12-14
 repository-code: "https://github.com/NickPlaysCrypto/gith-research"
-url: "https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14.3"
+url: "https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.14.4"
 keywords:
   - mathematics
   - Lean

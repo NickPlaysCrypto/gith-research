@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 164 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 167 records · Curated by NickPlaysCrypto
 
 Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (89)](#math) · [Physics (35)](#phys) · [Astronomy (24)](#astro) · [Computer science (8)](#cs) · [Biology (2)](#bio) · [Chemistry (2)](#chem) · [Earth science (2)](#earth) · [Engineering (1)](#eng) · [Political science (1)](#polsci)
+[Mathematics (89)](#math) · [Physics (36)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (2)](#chem) · [Earth science (2)](#earth) · [Engineering (1)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCFOQJWDICXAMVMV4C6CASR2C2M5K6Q4QO7ZROI5KUGYSLAEN3A`
+`NPCLZDCNKNTXF3ZJ4VQP7SZQ4ZNFQT2FUPXGXMT42QOD4OPLPYHA`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -149,6 +149,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000033"></a>`NPC-PHYS-000000033` | [Constant two-band energies leave the projector metric free](findings/spectra.md#projector-metric) | Reusable method |
 | <a id="npc-phys-000000034"></a>`NPC-PHYS-000000034` | [Two directions identify phase but can lose handedness](findings/spectra.md#angular-readout) | Conditional result |
 | <a id="npc-phys-000000035"></a>`NPC-PHYS-000000035` | [Can a common dynamics generate five consistent shell readings?](findings/spectra.md#projection-hypothesis) | Conjecture |
+| <a id="npc-phys-000000036"></a>`NPC-PHYS-000000036` | [Worst surviving quadratic contrast by endpoint search](findings/methods.md#surviving-chord) | Reusable method |
 
 <a id="astro"></a>
 
@@ -180,6 +181,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-astro-000000022"></a>`NPC-ASTRO-000000022` | [A frozen pulse phase recovers a known TESS system](findings/astronomy.md#tess-pulse) | Observation |
 | <a id="npc-astro-000000023"></a>`NPC-ASTRO-000000023` | [Narrow radio span failed an incremental prediction test](findings/astronomy.md#radio-temporal) | Negative result |
 | <a id="npc-astro-000000024"></a>`NPC-ASTRO-000000024` | [A gigaparsec component was common in shuffled skies](findings/astronomy.md#absorber-connectivity) | Negative result |
+| <a id="npc-astro-000000025"></a>`NPC-ASTRO-000000025` | [Shared observation losses as a vertex cover](findings/astronomy.md#grouped-visits) | Reusable method |
 
 <a id="cs"></a>
 
@@ -204,6 +206,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | --- | --- | --- |
 | <a id="npc-bio-000000001"></a>`NPC-BIO-000000001` | [More bird species detected, first vs last 25 stops](findings/studies.md#routes) | Observation |
 | <a id="npc-bio-000000002"></a>`NPC-BIO-000000002` | [A full distribution of species counts from four draws](findings/studies.md#survey-distribution) | Reusable method |
+| <a id="npc-bio-000000003"></a>`NPC-BIO-000000003` | [Five labels guarantee real roots for three draws. Six need not.](findings/studies.md#richness-roots) | Lean source |
 
 <a id="chem"></a>
 

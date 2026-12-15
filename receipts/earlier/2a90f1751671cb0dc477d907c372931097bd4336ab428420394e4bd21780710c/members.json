@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "41778512418ac2516763e56988a7ec96db71215d45b582d6e3b4fc84fe16865f",
+        "event.json": "9dedb82aec9c7a7cf46216bfd83dbc8901cd5d1de3cdbb364f5d91888900e750"
+      },
+      "id": "9dedb82aec9c7a7cf46216bfd83dbc8901cd5d1de3cdbb364f5d91888900e750",
+      "index": 0,
+      "salt": "f3d5a0d12ed5f390cf3174e30ce68b8da9ed75015c85fb820b80a9f354f96f22",
+      "size": 2,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "a5b028de584a9fef6c603221093ddbba5c760b7c99302ed85ff3b68859ebdd21"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/richness-roots/Richness.lean"
+    }
+  }
+]

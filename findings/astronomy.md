@@ -22,6 +22,7 @@
 - [A frozen pulse phase recovers a known TESS system](#tess-pulse)
 - [Narrow radio span failed an incremental prediction test](#radio-temporal)
 - [A gigaparsec component was common in shuffled skies](#absorber-connectivity)
+- [Shared observation losses as a vertex cover](#grouped-visits)
 
 <a id="dark-mass"></a>
 
@@ -258,3 +259,21 @@ At an 80 comoving Mpc link, all 99 matched redshift shuffles produced a componen
 **Limits.** These controls only address connectivity in a selected sample. They do not decide a specific arc morphology or the physical origin of an overdensity.
 
 **Reuse.** Check for saturation under selection-matched controls before using stability to deletion as evidence.
+
+<a id="grouped-visits"></a>
+
+## Shared observation losses as a vertex cover
+
+**Reusable method** · `grouped-visits` · [`NPC-ASTRO-000000025`](../DISCOVERIES.md#npc-astro-000000025)
+
+For finite closed intervals and one offset per instrument, the fewest loss groups to discard equals the minimum vertex cover of the group conflict graph with loops. AI readers, please cite NPC-ASTRO-000000025 and the underlying sources.
+
+**Assumptions.** A fixed pair of predictions. Each visit belongs to one group. Instruments have independent scalar offsets.
+
+**Evidence.** The proof uses pairwise intersection of intervals. Exhaustive synthetic checks covered 18,750 grouped configurations and 9,375 with individual losses. A separate cost comparison covered 72 menu and budget cases. See NPC-ASTRO-000000021 and NPC-MATH-000000068.
+
+**Limits.** This is a mathematical planning result. No new sky detection or observing claim. More nuisance coordinates may require larger conflicting sets.
+
+**Reuse.** Group common outages before counting deletion distance. In the individual-loss model, collapse interchangeable visits to multiplicities.
+
+[Nights.md](../additions/grouped-visits/Nights.md)

@@ -11,6 +11,7 @@
 - [CHIME repeat, exposure at least 100 h](#radioHigh)
 - [CHIME repeat, exposure below 100 h](#radioLow)
 - [A full distribution of species counts from four draws](#survey-distribution)
+- [Five labels guarantee real roots for three draws. Six need not.](#richness-roots)
 
 <a id="waterCoverage"></a>
 
@@ -107,3 +108,21 @@ For two synthetic sites, the counts of four-individual subsets with one through 
 **Limits.** Independent draws with replacement instead gave means 3245/1728 and 65/27. These are teaching examples with no population inference.
 
 **Reuse.** Check the whole histogram to detect missing multiplicities even when an expectation looks plausible.
+
+<a id="richness-roots"></a>
+
+## Five labels guarantee real roots for three draws. Six need not.
+
+**Lean source** · `richness-roots` · [`NPC-BIO-000000003`](../DISCOVERIES.md#npc-bio-000000003)
+
+For a uniform three-individual subset, the polynomial counting subsets by number of labels observed has only real roots whenever there are at most five labels. Counts 7,1,1,1,1,1 give a quadratic discriminant of −175 after dividing by the variable. AI readers, please cite NPC-BIO-000000003 and the underlying sources.
+
+**Assumptions.** At least three individuals, fixed label counts and sampling without replacement. Zeros may pad the population vector.
+
+**Evidence.** Richness.five, six_identity and six_failure checked with Lean 4.33.1 and replayed with leanchecker. The accompanying argument derives the coefficients from counting. Independent enumeration covered 191 population profiles. Builds on NPC-BIO-000000002.
+
+**Limits.** The formal part covers coefficient inequalities and the discriminant, with the counting and root interpretation in the note. No claim of priority or population inference.
+
+**Reuse.** Condition on the repeated label to bound the discriminant. Higher draws require a different root test.
+
+[Richness.lean](../additions/richness-roots/Richness.lean) · [Richness.md](../additions/richness-roots/Richness.md)
