@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 172 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 201 records · Curated by NickPlaysCrypto
 
 Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (89)](#math) · [Physics (39)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (2)](#eng) · [Political science (1)](#polsci)
+[Mathematics (96)](#math) · [Physics (60)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (3)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCVF7QEJKDSYTVNLCOZ4S2H6SFCB6PNOX5QSZSO4OHRJLGKLWTQ`
+`NPCHEOMFNIIWXXHGAHHWRGWBWHWGMD4PX2ZUNKN764POSGV7WCXQ`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -107,6 +107,13 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-math-000000087"></a>`NPC-MATH-000000087` | [One positive triple with two through seven marked sites](findings/testing.md#single-triple-seven) | Reported result |
 | <a id="npc-math-000000088"></a>`NPC-MATH-000000088` | [A mixed pair after four fresh triples](findings/testing.md#mixed-tests) | Reported result |
 | <a id="npc-math-000000089"></a>`NPC-MATH-000000089` | [Nine marks on 27 sites need exactly 25 tests](findings/testing.md#nine-on-27) | Reported result |
+| <a id="npc-math-000000090"></a>`NPC-MATH-000000090` | [Propagating a quadratic character across zeros](findings/arithmetic.md#ward-zero-crossing) | Lean source |
+| <a id="npc-math-000000091"></a>`NPC-MATH-000000091` | [Split-prime tests for four quartic covers](findings/arithmetic.md#quartic-split-digits) | Conditional result |
+| <a id="npc-math-000000092"></a>`NPC-MATH-000000092` | [A compact certificate for adaptive group testing](findings/testing.md#disjoint-tree-certificate) | Lean source |
+| <a id="npc-math-000000093"></a>`NPC-MATH-000000093` | [The placement of short bonds changes connectivity](findings/methods.md#ladder-contact-test) | Reusable method |
+| <a id="npc-math-000000094"></a>`NPC-MATH-000000094` | [A shared trace table for six quartic twists](findings/arithmetic.md#shared-quartic-trace-table) | Conditional result |
+| <a id="npc-math-000000095"></a>`NPC-MATH-000000095` | [A one-coefficient test for a dyadic character](findings/arithmetic.md#dyadic-character-cutoff) | Conditional result |
+| <a id="npc-math-000000096"></a>`NPC-MATH-000000096` | [Selecting one polynomial for many Witt-vector evaluations](findings/arithmetic.md#weighted-witt-selection) | Reusable method |
 
 <a id="phys"></a>
 
@@ -153,6 +160,27 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000037"></a>`NPC-PHYS-000000037` | [A midpoint rules out one straight boundary for missing resistance](findings/spectra.md#gate-mask-midpoint) | Observation |
 | <a id="npc-phys-000000038"></a>`NPC-PHYS-000000038` | [A single same-sign edge breaks staggered cancellation](findings/spectra.md#staggered-pair-control) | Reusable method |
 | <a id="npc-phys-000000039"></a>`NPC-PHYS-000000039` | [Counting partial erasures in adaptive quantum memory](findings/spectra.md#quantum-memory-survivors) | Reusable method |
+| <a id="npc-phys-000000040"></a>`NPC-PHYS-000000040` | [The smallest shared two-state residual](findings/spectra.md#mirror-minimax-residual) | Lean source |
+| <a id="npc-phys-000000041"></a>`NPC-PHYS-000000041` | [When an intertwiner survives a change of state](findings/spectra.md#common-mirror-commutant) | Lean source |
+| <a id="npc-phys-000000042"></a>`NPC-PHYS-000000042` | [A reciprocal integral identifies a family of ray gaps](findings/spectra.md#strip-balance-rigidity) | Lean source |
+| <a id="npc-phys-000000043"></a>`NPC-PHYS-000000043` | [Separating imbalance from packet averaging](findings/spectra.md#strip-defect-budget) | Lean source |
+| <a id="npc-phys-000000044"></a>`NPC-PHYS-000000044` | [Two boundary values turn a defect profile into a reconstruction](findings/spectra.md#calibrated-metric-integrals) | Lean source |
+| <a id="npc-phys-000000045"></a>`NPC-PHYS-000000045` | [An entire finite history can miss an escape cutoff](findings/spectra.md#finite-escape-control) | Negative result |
+| <a id="npc-phys-000000046"></a>`NPC-PHYS-000000046` | [A positive finite pulse with zero integrated energy](findings/spectra.md#finite-mirror-cancellation) | Conditional result |
+| <a id="npc-phys-000000047"></a>`NPC-PHYS-000000047` | [The same Krylov weights can hide different recovery fidelities](findings/spectra.md#krylov-side-information) | Negative result |
+| <a id="npc-phys-000000048"></a>`NPC-PHYS-000000048` | [When one frequency suffices for a two-packet decoder](findings/spectra.md#matched-mode-recovery) | Reusable method |
+| <a id="npc-phys-000000049"></a>`NPC-PHYS-000000049` | [A differential test for exact agreement of clocks](findings/spectra.md#exact-clock-fiber) | Lean source |
+| <a id="npc-phys-000000050"></a>`NPC-PHYS-000000050` | [A logarithmic response escapes a finite rational span](findings/spectra.md#logarithmic-clock-obstruction) | Lean source |
+| <a id="npc-phys-000000051"></a>`NPC-PHYS-000000051` | [A simple pole changes the leading finite-window error](findings/spectra.md#radial-window-order) | Reported result |
+| <a id="npc-phys-000000052"></a>`NPC-PHYS-000000052` | [A resolution cost for a quadratic residual](findings/spectra.md#gaussian-gap-count) | Reusable method |
+| <a id="npc-phys-000000053"></a>`NPC-PHYS-000000053` | [Signed curl on the round Poincaré sphere](findings/spectra.md#closed-curl-quotient) | Reported result |
+| <a id="npc-phys-000000054"></a>`NPC-PHYS-000000054` | [A tighter candidate budget for eight logical qubits](findings/spectra.md#erasure-storage-interval) | Conjecture |
+| <a id="npc-phys-000000055"></a>`NPC-PHYS-000000055` | [A proposed finite-size cost at high erasure rates](findings/spectra.md#erasure-finite-size) | Conjecture |
+| <a id="npc-phys-000000056"></a>`NPC-PHYS-000000056` | [Bell-test separation in a three-round erasure model](findings/spectra.md#bell-mask-certificate) | Lean source |
+| <a id="npc-phys-000000057"></a>`NPC-PHYS-000000057` | [A proposed three-round exception to the peak-width rule](findings/spectra.md#erasure-peak-exception) | Conjecture |
+| <a id="npc-phys-000000058"></a>`NPC-PHYS-000000058` | [An exact degeneracy defeats a low-band truncation](findings/spectra.md#triangle-degeneracy-test) | Negative result |
+| <a id="npc-phys-000000059"></a>`NPC-PHYS-000000059` | [A necessary energy-window test for narrow bands](findings/spectra.md#spinor-window-screen) | Negative result |
+| <a id="npc-phys-000000060"></a>`NPC-PHYS-000000060` | [A normal thermal load produces a cubic third harmonic](findings/spectra.md#electrothermal-harmonic-control) | Reusable method |
 
 <a id="astro"></a>
 
@@ -238,6 +266,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | --- | --- | --- |
 | <a id="npc-eng-000000001"></a>`NPC-ENG-000000001` | [Check units and recompute by an independent route](findings/methods.md#beam) | Reusable method |
 | <a id="npc-eng-000000002"></a>`NPC-ENG-000000002` | [An exact conductance penalty for splitting two equal pairs](findings/methods.md#series-pair-ratio) | Lean source |
+| <a id="npc-eng-000000003"></a>`NPC-ENG-000000003` | [A compression rule for one calibrated Fourier measurement](findings/methods.md#preserve-filtered-statistic) | Reusable method |
 
 <a id="polsci"></a>
 

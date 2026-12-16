@@ -17,6 +17,8 @@
 - [A strict proof check identified a redundant simplifier argument](#lean-diagnostic)
 - [Worst surviving quadratic contrast by endpoint search](#surviving-chord)
 - [An exact conductance penalty for splitting two equal pairs](#series-pair-ratio)
+- [The placement of short bonds changes connectivity](#ladder-contact-test)
+- [A compression rule for one calibrated Fourier measurement](#preserve-filtered-statistic)
 
 <a id="reflection"></a>
 
@@ -189,3 +191,35 @@ Two parallel branches each contain two series resistors. Placing a and a in one 
 **Reuse.** Permute weights on a fixed graph before attributing a transport difference to the distribution of weights. The penalty vanishes exactly when a = b.
 
 [SeriesPairs.lean](../additions/series-pair-ratio/SeriesPairs.lean)
+
+<a id="ladder-contact-test"></a>
+
+## The placement of short bonds changes connectivity
+
+**Reusable method** · `ladder-contact-test` · [`NPC-MATH-000000093`](../DISCOVERIES.md#npc-math-000000093)
+
+On an open four-stage ladder, the probability of reaching either right endpoint from the pair of left endpoints changes by 1417/8192 when the short rail alternates instead of staying on one side.
+
+**Assumptions.** List the upper edge, lower edge and right rung lengths of each stage. Compare four copies of (1,3,2) to alternating (1,3,2) and (3,1,2). Each edge independently opens with probability max(0,1−length/z), taking z = 4.
+
+**Evidence.** The [Wang et al. bond rule, Eq. 10](https://arxiv.org/abs/2603.16167) gives spanning probabilities 6085/16384 and 3251/16384. A four-state boundary update matched enumeration of all 4,096 edge masks for each of 24 choices of length pattern, contact and scale.
+
+**Limits.** This is a finite synthetic graph. No transport coefficient, pairing mechanism or transition follows.
+
+**Reuse.** When comparing networks, preserve the length histogram and vary bond placement and the contact set independently.
+
+<a id="preserve-filtered-statistic"></a>
+
+## A compression rule for one calibrated Fourier measurement
+
+**Reusable method** · `preserve-filtered-statistic` · [`NPC-ENG-000000003`](../DISCOVERIES.md#npc-eng-000000003)
+
+A single complex number per frequency group suffices to preserve a specified linear statistic. Storing an ordinary group average can destroy it, even without noise.
+
+**Assumptions.** For a fixed calibrated row q and available complex bins x, the requested statistic is the sum of conjugate(qⱼ)xⱼ. Access to the original bins is required before compression.
+
+**Evidence.** Store the partial inner product in each group and add the results. For two samples (1,−1) and matching weights, the unweighted mean is zero while the statistic is two. In a simulated two-leg scalar measurement at gap 1/256, simple 64 Hz grouping gave reported bias 0.000744. Weighted grouping retained the 8 Hz estimate to rounding precision.
+
+**Limits.** A different query generally requires different compressed data. Projection cannot recover already discarded frequencies or overcome an unknown calibration. The numerical example is synthetic.
+
+**Reuse.** Calculate the target weighting before storing coarse bins. Validate on a noiseless pair that cancels in the unweighted average.

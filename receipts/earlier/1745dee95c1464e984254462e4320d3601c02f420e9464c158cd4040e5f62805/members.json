@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "5df323fe6d77ac2966da5aaaf5db48550d0a973edfe6acc8d1453a37bb917da1",
+        "event.json": "d84b2123492cba91a7be39f83ae46e7cd5090ecf8f496e9a9b68d492f3a2cc61"
+      },
+      "id": "d84b2123492cba91a7be39f83ae46e7cd5090ecf8f496e9a9b68d492f3a2cc61",
+      "index": 2,
+      "salt": "9d2a0627448b2bf8da0f5e8627023baffc4f13ea2ebdbb5041c1dcf3a68af110",
+      "size": 7,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "227091ae6c2e71f5ff4be38858ed2456dd17a6eb47ae9ed07ad9d19de369b4fa",
+      "28b323e2d7265ac1ad4ce6e059d357997641208b52295433fdb405a53f8da836",
+      "06f20bbe309a1af5f2e224a7bf7a5aaac2de9c0e9ca0d3f38a703e136782aaff"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/logarithmic-clock-obstruction/NH044_Proof.lean"
+    }
+  }
+]

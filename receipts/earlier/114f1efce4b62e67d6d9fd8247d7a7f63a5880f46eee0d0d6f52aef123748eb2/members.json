@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b48cb57eda93cc772208a3942e5b5ca6ef70100b9a20e3d603656a9173cb0e18",
+        "event.json": "fa52605b318e1267381e13fd491579a1a9d2601693d30e4d335664d597211048"
+      },
+      "id": "fa52605b318e1267381e13fd491579a1a9d2601693d30e4d335664d597211048",
+      "index": 1,
+      "salt": "5a46299a674dc7697ad599e08b5bf116807cc7397c07b22893562d3c67358a15",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "830b17f762ee45013400da93f4e8e0bc889881f282f81784095f72076bc368dd",
+      "03bb34957e632a2a9673247e718e624387ef9a3f1376384f5b16df1c954ee496",
+      "abd36f233e1c299aa51015835806cc9c79eb06f506b23744b44a6ea6c0a3f899"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/calibrated-metric-integrals/NH040_Proof.lean"
+    }
+  }
+]

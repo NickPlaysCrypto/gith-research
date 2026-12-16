@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "443d2515634fd7b0d27faa53d51c92f9d1ab4f0b3a3b6390c6f592530c44bf99",
+        "event.json": "2eeec29e3b18f90f0fe74b4b3f9ae2fbab0dc49929f62579e130a8037fae50d4"
+      },
+      "id": "2eeec29e3b18f90f0fe74b4b3f9ae2fbab0dc49929f62579e130a8037fae50d4",
+      "index": 1,
+      "salt": "e8d6bb96a2a234f88602afa5929f3f10ec349ee02d3375135197c22fbde34c16",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "402021c598bcef29cf9b7037977669f18880c62b818cfe518b65a1312f56375a",
+      "a6e09b6846240f0c64500c22b3524409231685007e7dc5c8651a7e18ff3143df",
+      "2d51705febd6b58001aae33c56019d9fc4190411433a9d84f696bae1ac42c1c2"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/exact-clock-fiber/NH042_Proof.lean"
+    }
+  }
+]

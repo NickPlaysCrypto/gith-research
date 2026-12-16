@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "9318eb81a5386468abdf981c6bd256e70ba2d7a21f0209c62f7ecafe0259871f",
+        "event.json": "7f0345da7602e73294e0484582be41512bbe41341863b2e35a554620bc4d05a4"
+      },
+      "id": "7f0345da7602e73294e0484582be41512bbe41341863b2e35a554620bc4d05a4",
+      "index": 0,
+      "salt": "6447f41ffcc62d75989b28345cfa3007d5d032a5d88aaf9ca41242e2440f41f2",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3c75f5cbc90f7736522ee710e37f39429fbde7472bab16af00722c71c248308a",
+      "8ae40aa233e1c1a8301ca3035411db97db2a82559feea41eb9a20a70574c15b7",
+      "0ad5df070c016c35c37815b3f4d479e53f79d87ac274698cdd95633995fd1aef"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/common-mirror-commutant/NH034_Proof.lean"
+    }
+  }
+]

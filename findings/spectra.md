@@ -46,6 +46,27 @@
 - [Charge balance leaves 62 of 106 site assignments ambiguous](#apatite-family-counts)
 - [A single same-sign edge breaks staggered cancellation](#staggered-pair-control)
 - [Counting partial erasures in adaptive quantum memory](#quantum-memory-survivors)
+- [The smallest shared two-state residual](#mirror-minimax-residual)
+- [When an intertwiner survives a change of state](#common-mirror-commutant)
+- [A reciprocal integral identifies a family of ray gaps](#strip-balance-rigidity)
+- [Separating imbalance from packet averaging](#strip-defect-budget)
+- [Two boundary values turn a defect profile into a reconstruction](#calibrated-metric-integrals)
+- [An entire finite history can miss an escape cutoff](#finite-escape-control)
+- [A positive finite pulse with zero integrated energy](#finite-mirror-cancellation)
+- [The same Krylov weights can hide different recovery fidelities](#krylov-side-information)
+- [When one frequency suffices for a two-packet decoder](#matched-mode-recovery)
+- [A differential test for exact agreement of clocks](#exact-clock-fiber)
+- [A logarithmic response escapes a finite rational span](#logarithmic-clock-obstruction)
+- [A simple pole changes the leading finite-window error](#radial-window-order)
+- [A resolution cost for a quadratic residual](#gaussian-gap-count)
+- [Signed curl on the round Poincaré sphere](#closed-curl-quotient)
+- [A tighter candidate budget for eight logical qubits](#erasure-storage-interval)
+- [A proposed finite-size cost at high erasure rates](#erasure-finite-size)
+- [Bell-test separation in a three-round erasure model](#bell-mask-certificate)
+- [A proposed three-round exception to the peak-width rule](#erasure-peak-exception)
+- [An exact degeneracy defeats a low-band truncation](#triangle-degeneracy-test)
+- [A necessary energy-window test for narrow bands](#spinor-window-screen)
+- [A normal thermal load produces a cubic third harmonic](#electrothermal-harmonic-control)
 
 <a id="nested"></a>
 
@@ -692,3 +713,355 @@ For eight logical qubits stored over 100 steps with independent 1% flagged erasu
 **Reuse.** Apply the survivor thresholds to other memory sizes or to a line of equally noisy links with one batch per link. The assisted line construction requires perfect local buffers.
 
 [bound.md](../additions/quantum-memory-survivors/bound.md)
+
+<a id="mirror-minimax-residual"></a>
+
+## The smallest shared two-state residual
+
+**Lean source** · `mirror-minimax-residual` · [`NPC-PHYS-000000040`](../DISCOVERIES.md#npc-phys-000000040)
+
+For positive s and u, the least possible value of max(|sb−t|, |ub−v|) over real b is |sv−ut|/(s+u).
+
+**Assumptions.** The same real coefficient b acts on both input pairs. Targets t and v are real.
+
+**Evidence.** The weighted difference of the errors cancels b. At b = (t+v)/(s+u) the residuals are equal and opposite. See mirror_necessary and mirror_attained. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** The result concerns two scalar constraints. It supplies no physical coupling or identification of an interior observable.
+
+**Reuse.** Use the residual floor to distinguish a failed search from mutually inconsistent targets.
+
+[NH031_Proof.lean](../additions/mirror-minimax-residual/NH031_Proof.lean)
+
+<a id="common-mirror-commutant"></a>
+
+## When an intertwiner survives a change of state
+
+**Lean source** · `common-mirror-commutant` · [`NPC-PHYS-000000041`](../DISCOVERIES.md#npc-phys-000000041)
+
+If AC = CB and CD = 1, then A(UC) = (UC)B exactly when AU = UA. This equivalence holds in any monoid.
+
+**Assumptions.** C needs a right inverse. No inverse of U is used. For the separate phase test, s²+t² = 1 and a,b are real.
+
+**Evidence.** Right multiplication by D cancels C. For either simultaneous sign choice, form (sa±t)²+(tb±s)². The mean over the two choices is 1+s²a²+t²b², so the larger loss is at least one. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** The algebra does not show that two physical states have the assumed relationship.
+
+**Reuse.** Look for a fixed representative inside the commutant of the allowed changes. Test opposite phases before fitting parameters.
+
+[NH034_Proof.lean](../additions/common-mirror-commutant/NH034_Proof.lean)
+
+<a id="strip-balance-rigidity"></a>
+
+## A reciprocal integral identifies a family of ray gaps
+
+**Lean source** · `strip-balance-rigidity` · [`NPC-PHYS-000000042`](../DISCOVERIES.md#npc-phys-000000042)
+
+Write w′ = v and v′ = a. If −a/v equals the integral of −v/(w+z)² for z from zero to one everywhere, then w + log w = b−kx for constants b and k with k positive.
+
+**Assumptions.** The functions are defined on the real line with w positive and v negative. The interval and the coordinate scale are fixed.
+
+**Evidence.** The integral is −v/[w(1+w)]. Balance makes −v(1+w)/w constant and integration gives the stated form. See strip_integral and strip_rigidity. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** The two constants remain to be calibrated. The reciprocal kernel is a model assumption.
+
+**Reuse.** Fit the affine law to a time series and test it on independent intervals.
+
+[NH036_Proof.lean](../additions/strip-balance-rigidity/NH036_Proof.lean)
+
+<a id="strip-defect-budget"></a>
+
+## Separating imbalance from packet averaging
+
+**Lean source** · `strip-defect-budget` · [`NPC-PHYS-000000043`](../DISCOVERIES.md#npc-phys-000000043)
+
+For a positive gap w with negative derivative v, the difference −v′/v + v/[w(1+w)] is the derivative of −log(−v(1+w)/w). The charged expression in charged_defect leaves q w/(1+w)³.
+
+**Assumptions.** The derivatives exist at the evaluation point. Separately let p be normalized nonnegative weights on finitely many bins with transmissions g in [0,1] and occupancies n. Write N for the mean of gn.
+
+**Evidence.** The packet identity splits the mean of gn(1+n) into N(1+N), the variance of gn and the mean of g(1−g)n². The two excess terms are nonnegative. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** The derivative identity and packet identity are separate. The symbol q is a model parameter. No physical source is inferred from a residual.
+
+**Reuse.** Estimate the spread and attenuation terms before attributing a measured excess to a change in the underlying law.
+
+[NH038_Proof.lean](../additions/strip-defect-budget/NH038_Proof.lean)
+
+<a id="calibrated-metric-integrals"></a>
+
+## Two boundary values turn a defect profile into a reconstruction
+
+**Lean source** · `calibrated-metric-integrals` · [`NPC-PHYS-000000044`](../DISCOVERIES.md#npc-phys-000000044)
+
+Set D(x) = 2B′(x) − 4B(x)/[x(x−2)]. Then B(r)r/(r−2) equals B(R)R/(R−2) minus the integral of D(x)x/[2(x−2)] from r to R. Under the closure below, F(r)/(rB(r)²) equals F(R)/(RB(R)²) plus the integral of 1/(xB(x))² over the same interval.
+
+**Assumptions.** Take x greater than two throughout, B positive, and F′ = (F−1)/x + 2FB′/B. Both derivatives exist on the closed interval, both integrands are integrable and B(R), F(R) are supplied.
+
+**Evidence.** The two integrating factors are x/(x−2) and 1/(xB²). Differentiating the weighted functions gives the two integrands with opposite signs. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** The closure and calibration are inputs. Without them the model leaves degrees of freedom. Coordinate readout alone need not determine a physical metric.
+
+**Reuse.** Recover B first, then F. Test the closure against a second independently measured boundary pair.
+
+[NH040_Proof.lean](../additions/calibrated-metric-integrals/NH040_Proof.lean)
+
+<a id="finite-escape-control"></a>
+
+## An entire finite history can miss an escape cutoff
+
+**Negative result** · `finite-escape-control` · [`NPC-PHYS-000000045`](../DISCOVERIES.md#npc-phys-000000045)
+
+Two strictly increasing smooth ray maps can agree through any chosen time T, including all derivatives there, while one has a finite upper endpoint and the other is unbounded.
+
+**Assumptions.** Take p₀(x) = −exp(−x) and p₁(x) = p₀(x) + g(x−T). Set g(s) = 0 for s ≤ 0 and s exp(−1/s) otherwise. Allow smooth continuations without a prescribed equation of motion.
+
+**Evidence.** Every right derivative of g tends to zero at the join. Its derivative is positive for s > 0 and g grows without bound. Even at a single instant, gaps 1−x and exp(−x) at x = 0 give the same integral a/(1+a) over each interval [0,a] despite different second derivatives.
+
+**Limits.** These examples concern kinematics. Analytic continuation, energy constraints or a fixed dynamical law may remove the freedom.
+
+**Reuse.** Use continuations that agree throughout the observation window as controls for global claims based on local data.
+
+<a id="finite-mirror-cancellation"></a>
+
+## A positive finite pulse with zero integrated energy
+
+**Conditional result** · `finite-mirror-cancellation` · [`NPC-PHYS-000000046`](../DISCOVERIES.md#npc-phys-000000046)
+
+In the tuned moving-mirror trajectory, each side carries positive net energy on every symmetric finite laboratory window [−T,T] with T positive. The full-history integral on each side vanishes.
+
+**Assumptions.** Use the prescribed perfectly reflecting boundary in a flat 1+1 dimensional scalar vacuum, unit time scale and celerity W(t) = A tanh(t) − t with A = 3/2.
+
+**Evidence.** Integrating the flux of [Good and Linder, Eqs. 1–7](https://arxiv.org/abs/2612.19645v1) gives E(T) = sech²(T)(T−tanh T)/(4π). The second factor is the integral of tanh² from zero to T. The exponential decay dominates the linear term at infinity. A numerical replay reproduced the saved calculation.
+
+**Limits.** The endpoints are symmetric in lab time. Changing to symmetric null-time windows changes the integration region. This example gives no gravitational energy budget.
+
+**Reuse.** Retain both endpoint terms and vary the window before interpreting a signed integral as a conserved total.
+
+<a id="krylov-side-information"></a>
+
+## The same Krylov weights can hide different recovery fidelities
+
+**Negative result** · `krylov-side-information` · [`NPC-PHYS-000000047`](../DISCOVERIES.md#npc-phys-000000047)
+
+A random joint Z flip on data and an auxiliary qubit gives normalized Hilbert–Schmidt weights proportional to ((1−p)²,p²). At fixed p the optimal Bell overlap ranges from 1−p to one as the auxiliary state changes.
+
+**Assumptions.** Let the flip probability p lie in [0,1/2]. Use a plus probe or half a Bell pair as data. The decoder has the data and a known auxiliary input state a after the channel, with no access to the coin or reference.
+
+**Evidence.** The joint branches are orthogonal in both tests. For c = |⟨a|Z|a⟩|, binary discrimination of the auxiliary states gives fidelity (1+√(1−4p(1−p)c²))/2. Pulling the two Bell effects back through any decoder bounds it by the same discrimination optimum. Replayed 441 cases. The normalization follows [Teh and Orito, Eqs. 1–8](https://arxiv.org/abs/2510.22542v4).
+
+**Limits.** One dephasing bond with an accessible record is a finite counterexample. It gives no general relation for many-body dynamics.
+
+**Reuse.** Vary the distinguishability of an error record while keeping the probe distribution fixed. Always test recovery against an inaccessible reference.
+
+<a id="matched-mode-recovery"></a>
+
+## When one frequency suffices for a two-packet decoder
+
+**Reusable method** · `matched-mode-recovery` · [`NPC-PHYS-000000048`](../DISCOVERIES.md#npc-phys-000000048)
+
+If the joint state factors as ρ(R,d₂) ⊗ ρ(d₁) before known reversible mode mixing, the best Bell overlap using both output packets equals the best overlap using only d₂.
+
+**Assumptions.** The reference R is tied to the second frequency. The receiver can prepare the independent thermal state of d₁ locally and knows the mixing transformation.
+
+**Evidence.** Undo the mixing and discard d₁ to get one direction. In the reverse direction prepare d₁, mix locally and apply the proposed two-packet decoder. In the opposite-phase test, averaging the two signs removes the cross terms. Eight packet checks passed.
+
+**Limits.** A single mixed output need not suffice. Unknown relative phase and correlations between the two inputs can invalidate the simulation. This test concerns pre-existing entanglement.
+
+**Reuse.** Prove mutual simulation before assigning an improvement to redundant encoding. Check the common decoder separately when calibration is uncertain.
+
+<a id="exact-clock-fiber"></a>
+
+## A differential test for exact agreement of clocks
+
+**Lean source** · `exact-clock-fiber` · [`NPC-PHYS-000000049`](../DISCOVERIES.md#npc-phys-000000049)
+
+If c = C′(x) is onto and some v satisfies cv = 0 but D′(x)v ≠ 0, then in every neighborhood of x there are points with C unchanged and D shifted by any sufficiently small real t.
+
+**Assumptions.** C maps between real Banach spaces and D is scalar. Both maps are strictly Fréchet differentiable at x.
+
+**Evidence.** The invisible direction adjusts the last component without changing the others. The derivative of (C,D) is therefore onto. Local openness gives exact equality of the clocks, beyond first-order agreement. See exact_clock_fiber. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** An application must still prove strict differentiability, surjectivity and a separating direction. This theorem does not produce a specific pair of physical histories.
+
+**Reuse.** Check rank on the joint map and exhibit an invisible vector before trying to match several observables numerically.
+
+[NH042_Proof.lean](../additions/exact-clock-fiber/NH042_Proof.lean)
+
+<a id="logarithmic-clock-obstruction"></a>
+
+## A logarithmic response escapes a finite rational span
+
+**Lean source** · `logarithmic-clock-obstruction` · [`NPC-PHYS-000000050`](../DISCOVERIES.md#npc-phys-000000050)
+
+For real polynomials p,q with q nonzero, p(x) and q(x) log x must differ at some point of every open interval (l,u) with 0 ≤ l < u.
+
+**Assumptions.** Consider real arguments strictly inside the interval. For the application to a finite span, each comparison function must be rational on that interval.
+
+**Evidence.** Clearing common denominators reduces a proposed representation to log_not_rational_on_interval. A separate geometric-grid test in geometric_memory_obstruction detects a nonzero leading cubic coefficient on one of five points. Lean 4.33.1 checked the attached source against the registered statements. The proof, statement and scope hashes match the dual-kernel receipt.
+
+**Limits.** Identifying a nonzero logarithmic coefficient in a particular wave problem requires additional analysis. Neither proof treats arbitrary nonrational readouts.
+
+**Reuse.** Remove the rational terms first. A surviving nonzero rational multiple of log x supplies an independent direction.
+
+[NH044_Proof.lean](../additions/logarithmic-clock-obstruction/NH044_Proof.lean)
+
+<a id="radial-window-order"></a>
+
+## A simple pole changes the leading finite-window error
+
+**Reported result** · `radial-window-order` · [`NPC-PHYS-000000051`](../DISCOVERIES.md#npc-phys-000000051)
+
+The quadratic finite-window estimate for bounded contamination fails in a radial scalar model. A transported simple pole leaves a term linear in the ray gap w after normalization.
+
+**Assumptions.** Compare smooth spherical collapse to a shell with a complementary incoming current, calibrated geometric clocks and the final characteristic transfer removed. The numerical comparison uses logarithmic frequency 0.5.
+
+**Evidence.** The relative size of a simple pole compared with a double pole is proportional to w. The model calculation uses exterior redshift variation to subtract leading linear and logarithmic terms. Twelve reported sweeps then showed a residual consistent with quadratic decay. Thirteen local wave tests passed on replay.
+
+**Limits.** The asymptotic statement is conditional on the transport analysis. Finite numerical sweeps alone cannot establish it. This is a prescribed geometry with known incident data.
+
+**Reuse.** Fit the raw and corrected orders separately under gap halving. Check singular contamination before using a smooth-background error estimate.
+
+<a id="gaussian-gap-count"></a>
+
+## A resolution cost for a quadratic residual
+
+**Reusable method** · `gaussian-gap-count` · [`NPC-PHYS-000000052`](../DISCOVERIES.md#npc-phys-000000052)
+
+If the distance between two allowed Gaussian mean families in whitened coordinates is d, the minimax error for n independent observations is Φ(−√n d/2) under the conditions below. For d proportional to w², fixed error below one half requires a count proportional to w⁻⁴.
+
+**Assumptions.** Use two affine mean sets in finite dimensions with a common known positive definite noise covariance. Each observation has the same unknown mean. Φ is the standard normal distribution function.
+
+**Evidence.** The closest pair gives a lower bound by binary testing. The line joining a closest pair is orthogonal to both nuisance directions. Project the sample mean on this line and threshold at the midpoint to attain that bound. Intersecting sets give error one half by randomization.
+
+**Limits.** Correlated errors, nonlinear nuisance sets or unknown calibration can change the count. This scaling applies to the observed separation after all filtering.
+
+**Reuse.** Whiten and project out allowed offsets before estimating integration time. If filtering makes the sets intersect, repeating the same measurement cannot restore the lost distinction.
+
+<a id="closed-curl-quotient"></a>
+
+## Signed curl on the round Poincaré sphere
+
+**Reported result** · `closed-curl-quotient` · [`NPC-PHYS-000000053`](../DISCOVERIES.md#npc-phys-000000053)
+
+For the closed real curl operator in the window 0 < |t| ≤ 22 the signed eigenvalues and multiplicities are −2 (3), +12 (11), −14 (15), +20 (19) and −22 (23). On the coexact space the inverse is compact with norm 1/2.
+
+**Assumptions.** Take the unit round three-sphere modulo the left binary icosahedral action. Use normalized quotient measure and the orientation giving left-invariant forms curl −2. Fields are represented in a global frame.
+
+**Evidence.** On a scalar block of eigenvalue t(t+2) and dimension h, compare traces of C²+(t+2)C for curl C. For nonzero t this gives (t+1)m(t) = (t−1)h. The counts agree with [Bär, Theorem 5.5](https://arxiv.org/pdf/1702.02044#page=14). A fresh local replay checked 341 supplementary theorems and rejected ten mutations. An independent kernel log covers the same 30 source modules including 60 base theorems.
+
+**Limits.** This reports an implementation of a classical spectrum. Review of the analytic operator identification is separate from kernel checking. The full space retains a zero-mode obstruction. The spectrum alone gives no observational evidence for a spatial topology.
+
+**Reuse.** Compare both signs and the ground triplet before using unsigned frequencies. Restrict to the coexact subspace before interpreting an inverse norm.
+
+<a id="erasure-storage-interval"></a>
+
+## A tighter candidate budget for eight logical qubits
+
+**Conjecture** · `erasure-storage-interval` · [`NPC-PHYS-000000054`](../DISCOVERIES.md#npc-phys-000000054)
+
+The proposed interval for minimum worst-path storage is 1,492 to 1,668 physical qubit-steps. This strengthens the necessary condition in NPC-PHYS-000000039 under the same noise and error conventions.
+
+**Assumptions.** Store eight arbitrary logical qubits for 100 steps. Every physical qubit has independent flagged erasure probability 0.01 per step. Require full diamond distance at most 0.001. Use ideal local control, no quantum bypass and the largest total width on a realizable path.
+
+**Evidence.** Starting from [Bharti, Haug and Tanggara](https://arxiv.org/html/2608.26272v1), the calculation constrains overlapping recovery tests on a common state and propagates a conditional loss bound. Replayed arithmetic placed the cutoff at 1,492 and rejected 14 coefficient changes. For the upper bound, 16- and 17-qubit blocks give error at most 0.000988655311 at cost 1,668.
+
+**Limits.** The analytic converse awaits independent review. Checking the cutoff implication in Lean does not justify every physical premise. Failure at cost 1,667 was checked only for two specified recovery designs.
+
+**Reuse.** Keep the same reference state across erasure masks and charge the continuation cost on each branch. Treat a constructive schedule separately from a converse.
+
+<a id="erasure-finite-size"></a>
+
+## A proposed finite-size cost at high erasure rates
+
+**Conjecture** · `erasure-finite-size` · [`NPC-PHYS-000000055`](../DISCOVERIES.md#npc-phys-000000055)
+
+For one qubit let q be the product of survival probabilities gᵢ, bᵢ = √((1−gᵢ)/gᵢ) and H = q/[4(1+q)]. The proposed minimum full diamond error at total budget B is 1−q + H(Σbᵢ)²/B + O(B^(−5/4)). At peak width N the proposed correction is HΣbᵢ²/N with remainder O(N^(−5/4)).
+
+**Assumptions.** Fix the number of rounds and 0 < gᵢ ≤ 1/2. Each qubit has an independent flag. Width is chosen before each mask. Permit ideal operations and classical feedback, with no quantum bypass, pre-shared entanglement across the cut or postselection.
+
+**Evidence.** The candidate converse compares disjoint survivor records and tilts their probabilities. The matching construction refreshes a single excitation. Local checks covered eight channels, 3,396 mask histories and 54 Choi matrices. For one half survival the proposed limiting error is 1−2^(−s) over s rounds.
+
+**Limits.** The asymptotic remainder is a proposal for fixed lifetime. Simulations check finite examples. A multi-qubit register with a separate flag on each qubit need not have the same coefficient as one higher-dimensional carrier.
+
+**Reuse.** Compare an adaptive policy to a predetermined allocation proportional to bᵢ. Use separate limits for total storage and peak width.
+
+<a id="bell-mask-certificate"></a>
+
+## Bell-test separation in a three-round erasure model
+
+**Lean source** · `bell-mask-certificate` · [`NPC-PHYS-000000056`](../DISCOVERIES.md#npc-phys-000000056)
+
+For the three-wire measurement model, the mean Bell probability is at most 1279872247/2560000000, strictly below one half. For the specified four-wire refreshed-mode witness the channel score exceeds 0.500502063.
+
+**Assumptions.** The reference is uniform and the eight first masks are equally likely. The empty mask gives a replacement. The three complementary cuts must satisfy the stated joint measurement and tomography conditions, with a realizable full-mask test. The positive witness uses its specified evolution and Pauli tests.
+
+**Evidence.** ErasureStar.converse, ErasureStar.distinguish_bound and FourWitness.channel_advantage give the bounds and their operational tests. The standalone source expands two matrix literals into constructors. The original and expanded versions each passed a fresh Lean 4.33.1 kernel check with 204 axiom reports and only standard axioms. Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474.
+
+**Limits.** The two models are explicit. Extending them to every adaptive channel and identifying an unrestricted diamond norm require further arguments. The formal result makes no claim about a lifetime beyond the specified experiment.
+
+**Reuse.** Bound mixed quadratic terms by positive endpoint weights. After clearing denominators, the 93 operator bounds reduce to finite coefficient comparisons.
+
+[BellBounds.lean](../additions/bell-mask-certificate/BellBounds.lean)
+
+<a id="erasure-peak-exception"></a>
+
+## A proposed three-round exception to the peak-width rule
+
+**Conjecture** · `erasure-peak-exception` · [`NPC-PHYS-000000057`](../DISCOVERIES.md#npc-phys-000000057)
+
+For one unknown qubit the proposed least peak width for full diamond distance strictly below one is S at lifetime S, except that three rounds require four wires.
+
+**Assumptions.** Each live qubit independently survives each round with probability one half. The first encoder may keep independent randomness. It cannot store an input-dependent record before the first mask. Later processing is ideal and all quantum storage faces the noise.
+
+**Evidence.** Pair complementary masks for the converse. A four-wire witness gave a replayed four-round distance of 0.99899587343. A final decoder can simulate its last round to cover three rounds. The proposed longer construction uses the encoding of [Castro-Landolt, Ahmed and Smith, Eq. 16](https://arxiv.org/html/2611.30902v2).
+
+**Limits.** The statement for arbitrary channels and every lifetime remains a proposal. The finite Bell-test proof covers narrower hypotheses. Changing the initial classical record changes the problem.
+
+**Reuse.** Compare a strict threshold with a fixed fidelity target. A protocol just below distance one may retain very little quantum advantage.
+
+<a id="triangle-degeneracy-test"></a>
+
+## An exact degeneracy defeats a low-band truncation
+
+**Negative result** · `triangle-degeneracy-test` · [`NPC-PHYS-000000058`](../DISCOVERIES.md#npc-phys-000000058)
+
+All 27 scalar hopping models tested have a contact at the top of the lowest third of the bands. The contact is at Γ for the Rh network of InRh₃PbS₂ and at A = (0,0,1/2) for Al in Sc₂Al₃Ru and Mg in Ca₂Mg₃Si.
+
+**Assumptions.** The three site networks use [Huber et al., MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) structures 34822, 72901 and 29702. Each of the two additional hopping amplitudes independently ranges over −0.1, 0 and 0.1 in model units.
+
+**Evidence.** At the selected point the model decomposes into r identical triangles with positive edge weight w. Opposite interlayer phases cancel at A. Each triangle has eigenvalues −w, −w, 2w. Cutting after r states splits a 2r-dimensional eigenspace. The replay tied the settings to 81 scan rows and passed 135 direction tests and controls. Γ alone missed 12 contacts.
+
+**Limits.** These are scalar toy Hamiltonians. Increasing the retained subspace need not open a global gap. The next boundary also touched in 21 of the 27 settings.
+
+**Reuse.** Check symmetry planes analytically and approach a suspected crossing from two directions before using an isolated-band projector.
+
+<a id="spinor-window-screen"></a>
+
+## A necessary energy-window test for narrow bands
+
+**Negative result** · `spinor-window-screen` · [`NPC-PHYS-000000059`](../DISCOVERIES.md#npc-phys-000000059)
+
+None of three coarse spinor calculations supports a band at most 50 meV wide with midpoint at most 50 meV from the Fermi energy. Such a band needs a state within 75 meV at every sampled momentum.
+
+**Assumptions.** Use the fixed-geometry, nonmagnetic PBE pilots with a 2 × 2 × 2 charge mesh. Compare all computed spinor energies at each point to that calculation’s Fermi level.
+
+**Evidence.** Regrouping 4,576 levels gives maximum nearest-state distances of 438.1 meV for InRh₃PbS₂ at (−1/9,2/9,−1/9), 225.5 meV for Sc₂Al₃Ru at (0,0,1/2), and 300.4 meV for Ca₂Mg₃Si at (1/3,1/3,0). In Sc₂Al₃Ru the basal point (2/9,2/9,0) gives 183.2 meV. Including the axial segment raises the maximum.
+
+**Limits.** This is an exclusion within computed spectra. Energies are mesh sensitive and floating-point warnings remain unresolved. It establishes neither convergence nor a conclusion about superconductivity.
+
+**Reuse.** Minimize the absolute energy offset over states at each momentum before taking the maximum over momenta. A single failing point suffices even if band identities switch.
+
+<a id="electrothermal-harmonic-control"></a>
+
+## A normal thermal load produces a cubic third harmonic
+
+**Reusable method** · `electrothermal-harmonic-control` · [`NPC-PHYS-000000060`](../DISCOVERIES.md#npc-phys-000000060)
+
+The complex third-harmonic voltage divided by the cube of the drive amplitude is 1/[4(1+2iωτ)] in a linear thermal model with a temperature-dependent resistance.
+
+**Assumptions.** Use I = I₀ cos(ωt), τ dθ/dt + θ = I² and V = I(1+θ), in steady state with unit coefficients. Use peak phasors.
+
+**Evidence.** Squaring the drive makes a second harmonic of amplitude I₀²/2. Thermal filtering multiplies it by 1/(1+2iωτ). Mixing with I supplies the remaining factor I₀/2. At ωτ = 1/2 the normalized value is 0.125−0.125i. The control is motivated by [van der Kolk et al.](https://arxiv.org/abs/2612.24161).
+
+**Limits.** This counterexample does not fit a device or identify the source of an observed voltage. Other nonlinearities can also generate the harmonic.
+
+**Reuse.** Measure both quadratures while varying the thermal link. A cubic power law alone cannot distinguish the mechanisms.

@@ -1,0 +1,46 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ac569754f36e84f69cc98c12f5a0d3bf1fbe217ab1b58aa6cafeb4e238546773",
+        "event.json": "eeaa52b347c2d3c9176eadcd5bc9b3dc6aada10d63ffec46f697dfc86e27801a"
+      },
+      "id": "eeaa52b347c2d3c9176eadcd5bc9b3dc6aada10d63ffec46f697dfc86e27801a",
+      "index": 0,
+      "salt": "679faf3c420263151d8e5a79d5d8ca67280d8b5dac17b8742df154a21f563122",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "a16f934c3332dea9294604e05c413ca3af8e6e6f7ddf5bfdee018bb0f99cf32b",
+      "356538f09f860cc97ed6b6ef1188d6fb84439a3a970c0767cf55e7bae37c0c56",
+      "83d016bcf1e5751969e7f31eb4816ca88f155aa674ce688a690a44ec5d8de21a"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/strip-balance-rigidity/NH036_Proof.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "c953d406f143d8abc0f2d1cacb2ccf99c988591f3fb1ac3e093fce7d0ce83079",
+        "event.json": "08b7d24f8c51a2dff55b95ae44b5d4506e288e98918ed5ce1c2908fb9087cb2a"
+      },
+      "id": "08b7d24f8c51a2dff55b95ae44b5d4506e288e98918ed5ce1c2908fb9087cb2a",
+      "index": 2,
+      "salt": "d5efe3f14afb69fe2b1144608bef67e37624f9b5b20998688ceede266faa1749",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "cf8d191d72d8e65346ae1d82af341313136a23bc902a7dda93af34cad56b5ecf",
+      "72393d8e92737abf4eb91a5c4967d80ebddd4a019824365623a114e5345cdaa5",
+      "83d016bcf1e5751969e7f31eb4816ca88f155aa674ce688a690a44ec5d8de21a"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/strip-defect-budget/NH038_Proof.lean"
+    }
+  }
+]

@@ -7,17 +7,41 @@
     "root": "6674ad34e95c2bee5c2541fa90e9886f72606e90b2deb3195986f8ba28ded484",
     "existed_by_utc": "2026-12-14T18:15:55+00:00"
   },
+  "additions/calibrated-metric-integrals/NH040_Proof.lean": {
+    "root": "114f1efce4b62e67d6d9fd8247d7a7f63a5880f46eee0d0d6f52aef123748eb2",
+    "existed_by_utc": "2026-12-15T15:43:41+00:00"
+  },
   "additions/clock-return/NH004_Proof.lean": {
     "root": "28c8e87141c824ab5cc8a2a2b00fd4448839539d5ffe4f4b37e73ea124013bc6",
     "existed_by_utc": "2026-12-14T17:13:21+00:00"
+  },
+  "additions/common-mirror-commutant/NH034_Proof.lean": {
+    "root": "e56b9c939eba4bc9ebd05964109b7d1e8e0a7171c94bcaa4693d86f9b43f4c3b",
+    "existed_by_utc": "2026-12-15T15:14:12+00:00"
   },
   "additions/dilated-line/NH008_Proof.lean": {
     "root": "3dded2823fe4d87321dabf99ca7c0d9fdf9078ce6904da2d69967709817e5a43",
     "existed_by_utc": "2026-12-14T17:56:59+00:00"
   },
+  "additions/disjoint-tree-certificate/HHW.lean": {
+    "root": "3ec24cc2377af40294cdef78b73ceae8d6b618d7190ccd1e795c2359312619c7",
+    "existed_by_utc": "2026-12-15T17:02:29+00:00"
+  },
+  "additions/exact-clock-fiber/NH042_Proof.lean": {
+    "root": "b6dc39c9f5f45370a809b0bd03d695e6cb07af01709f73a5ca24043538651941",
+    "existed_by_utc": "2026-12-16T14:38:59+00:00"
+  },
   "additions/layer-count/NH015_Proof.lean": {
     "root": "fee9b7b0d8071367ff43c54a3261510f83527338b492c25c7a14613b6aa05c7b",
     "existed_by_utc": "2026-12-14T19:07:00+00:00"
+  },
+  "additions/logarithmic-clock-obstruction/NH044_Proof.lean": {
+    "root": "1745dee95c1464e984254462e4320d3601c02f420e9464c158cd4040e5f62805",
+    "existed_by_utc": "2026-12-16T14:50:55+00:00"
+  },
+  "additions/mirror-minimax-residual/NH031_Proof.lean": {
+    "root": "6d0a8a0c49c5b60ee37f87ec6690a79d560221a2f7a148a8905eea3b7a52f8ac",
+    "existed_by_utc": "2026-12-15T15:09:08+00:00"
   },
   "additions/nested-clock-inverse/NH013_Proof.lean": {
     "root": "75c250e2a89f0cba521b227dc3dff8311927695f3921c7fd3a312825657c09ea",
@@ -47,6 +71,14 @@
     "root": "dae5d3392776111f3d742a7a348e351b30173fba61eeecf17658c40bf94795cb",
     "existed_by_utc": "2026-12-14T21:58:23+00:00"
   },
+  "additions/strip-balance-rigidity/NH036_Proof.lean": {
+    "root": "4beff6aa3a8797ae2104cc9884288fc709828ca269edfbadc8bc6c0db6b7c049",
+    "existed_by_utc": "2026-12-15T15:38:37+00:00"
+  },
+  "additions/strip-defect-budget/NH038_Proof.lean": {
+    "root": "4beff6aa3a8797ae2104cc9884288fc709828ca269edfbadc8bc6c0db6b7c049",
+    "existed_by_utc": "2026-12-15T15:38:37+00:00"
+  },
   "additions/two-center-mixing/NH010_Proof.lean": {
     "root": "5f3b5e09c7f7874c127e47f76b4415e44c0ce48ad79a9b0ed297ece003fc311c",
     "existed_by_utc": "2026-12-14T18:07:34+00:00"
@@ -58,6 +90,10 @@
   "additions/two-sweeps/NH017_Proof.lean": {
     "root": "ce7b6334251d455b513a6893e224fccb007a0e18fba14c7eb7108a2999e0db7d",
     "existed_by_utc": "2026-12-14T19:20:30+00:00"
+  },
+  "additions/ward-zero-crossing/Ward.lean": {
+    "root": "2686c94d3ff1abd8d9dee411156ed5b45617392ef59d7ccbe59c0b861afe952c",
+    "existed_by_utc": "2026-12-15T23:37:25+00:00"
   },
   "formal/astrometry/Amplitude.lean": {
     "root": "d072beeee7d693741085af7e866527771a378c433ee04a393b3a565c06ea5c59",

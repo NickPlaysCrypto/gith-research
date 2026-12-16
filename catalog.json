@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.15.1",
+  "edition": "2026.12.16",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1731,8 +1731,298 @@
       "artifact": "additions/quantum-memory-survivors/bound.md",
       "page": "findings/spectra.md#quantum-memory-survivors",
       "npc_id": "NPC-PHYS-000000039"
+    },
+    {
+      "id": "ward-zero-crossing",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Propagating a quadratic character across zeros",
+      "claim": "Let c be an integer sequence with zeros exactly at multiples of r ≥ 4 and c(1) = c(2) = 1. Under the three local recurrences below, every nonzero term equals one.",
+      "artifact": "additions/ward-zero-crossing/Ward.lean",
+      "page": "findings/arithmetic.md#ward-zero-crossing",
+      "npc_id": "NPC-MATH-000000090"
+    },
+    {
+      "id": "quartic-split-digits",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "Split-prime tests for four quartic covers",
+      "claim": "For (a,b) = (1,4), (4,7), (4,5), (1,6), set p = a⁴+b⁴. Conditional on rank one over K = ℚ(√(2p)), the points with rational projective image on the specified elliptic curve are ±P and ±P+T.",
+      "artifact": "findings/arithmetic.md#quartic-split-digits",
+      "page": "findings/arithmetic.md#quartic-split-digits",
+      "npc_id": "NPC-MATH-000000091"
+    },
+    {
+      "id": "disjoint-tree-certificate",
+      "section": "testing",
+      "status": "formal",
+      "title": "A compact certificate for adaptive group testing",
+      "claim": "Nine marked items among 27 can be located in at most 25 adaptive tests. The certificate for this upper bound needs 5,074 states. Each state counts a set of valid inputs distinguished by its subtree.",
+      "artifact": "additions/disjoint-tree-certificate/HHW.lean",
+      "page": "findings/testing.md#disjoint-tree-certificate",
+      "npc_id": "NPC-MATH-000000092"
+    },
+    {
+      "id": "mirror-minimax-residual",
+      "section": "spectra",
+      "status": "formal",
+      "title": "The smallest shared two-state residual",
+      "claim": "For positive s and u, the least possible value of max(|sb−t|, |ub−v|) over real b is |sv−ut|/(s+u).",
+      "artifact": "additions/mirror-minimax-residual/NH031_Proof.lean",
+      "page": "findings/spectra.md#mirror-minimax-residual",
+      "npc_id": "NPC-PHYS-000000040"
+    },
+    {
+      "id": "common-mirror-commutant",
+      "section": "spectra",
+      "status": "formal",
+      "title": "When an intertwiner survives a change of state",
+      "claim": "If AC = CB and CD = 1, then A(UC) = (UC)B exactly when AU = UA. This equivalence holds in any monoid.",
+      "artifact": "additions/common-mirror-commutant/NH034_Proof.lean",
+      "page": "findings/spectra.md#common-mirror-commutant",
+      "npc_id": "NPC-PHYS-000000041"
+    },
+    {
+      "id": "strip-balance-rigidity",
+      "section": "spectra",
+      "status": "formal",
+      "title": "A reciprocal integral identifies a family of ray gaps",
+      "claim": "Write w′ = v and v′ = a. If −a/v equals the integral of −v/(w+z)² for z from zero to one everywhere, then w + log w = b−kx for constants b and k with k positive.",
+      "artifact": "additions/strip-balance-rigidity/NH036_Proof.lean",
+      "page": "findings/spectra.md#strip-balance-rigidity",
+      "npc_id": "NPC-PHYS-000000042"
+    },
+    {
+      "id": "strip-defect-budget",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Separating imbalance from packet averaging",
+      "claim": "For a positive gap w with negative derivative v, the difference −v′/v + v/[w(1+w)] is the derivative of −log(−v(1+w)/w). The charged expression in charged_defect leaves q w/(1+w)³.",
+      "artifact": "additions/strip-defect-budget/NH038_Proof.lean",
+      "page": "findings/spectra.md#strip-defect-budget",
+      "npc_id": "NPC-PHYS-000000043"
+    },
+    {
+      "id": "calibrated-metric-integrals",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Two boundary values turn a defect profile into a reconstruction",
+      "claim": "Set D(x) = 2B′(x) − 4B(x)/[x(x−2)]. Then B(r)r/(r−2) equals B(R)R/(R−2) minus the integral of D(x)x/[2(x−2)] from r to R. Under the closure below, F(r)/(rB(r)²) equals F(R)/(RB(R)²) plus the integral of 1/(xB(x))² over the same interval.",
+      "artifact": "additions/calibrated-metric-integrals/NH040_Proof.lean",
+      "page": "findings/spectra.md#calibrated-metric-integrals",
+      "npc_id": "NPC-PHYS-000000044"
+    },
+    {
+      "id": "finite-escape-control",
+      "section": "spectra",
+      "status": "negative",
+      "title": "An entire finite history can miss an escape cutoff",
+      "claim": "Two strictly increasing smooth ray maps can agree through any chosen time T, including all derivatives there, while one has a finite upper endpoint and the other is unbounded.",
+      "artifact": "findings/spectra.md#finite-escape-control",
+      "page": "findings/spectra.md#finite-escape-control",
+      "npc_id": "NPC-PHYS-000000045"
+    },
+    {
+      "id": "finite-mirror-cancellation",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "A positive finite pulse with zero integrated energy",
+      "claim": "In the tuned moving-mirror trajectory, each side carries positive net energy on every symmetric finite laboratory window [−T,T] with T positive. The full-history integral on each side vanishes.",
+      "artifact": "findings/spectra.md#finite-mirror-cancellation",
+      "page": "findings/spectra.md#finite-mirror-cancellation",
+      "npc_id": "NPC-PHYS-000000046"
+    },
+    {
+      "id": "krylov-side-information",
+      "section": "spectra",
+      "status": "negative",
+      "title": "The same Krylov weights can hide different recovery fidelities",
+      "claim": "A random joint Z flip on data and an auxiliary qubit gives normalized Hilbert–Schmidt weights proportional to ((1−p)²,p²). At fixed p the optimal Bell overlap ranges from 1−p to one as the auxiliary state changes.",
+      "artifact": "findings/spectra.md#krylov-side-information",
+      "page": "findings/spectra.md#krylov-side-information",
+      "npc_id": "NPC-PHYS-000000047"
+    },
+    {
+      "id": "matched-mode-recovery",
+      "section": "spectra",
+      "status": "method",
+      "title": "When one frequency suffices for a two-packet decoder",
+      "claim": "If the joint state factors as ρ(R,d₂) ⊗ ρ(d₁) before known reversible mode mixing, the best Bell overlap using both output packets equals the best overlap using only d₂.",
+      "artifact": "findings/spectra.md#matched-mode-recovery",
+      "page": "findings/spectra.md#matched-mode-recovery",
+      "npc_id": "NPC-PHYS-000000048"
+    },
+    {
+      "id": "exact-clock-fiber",
+      "section": "spectra",
+      "status": "formal",
+      "title": "A differential test for exact agreement of clocks",
+      "claim": "If c = C′(x) is onto and some v satisfies cv = 0 but D′(x)v ≠ 0, then in every neighborhood of x there are points with C unchanged and D shifted by any sufficiently small real t.",
+      "artifact": "additions/exact-clock-fiber/NH042_Proof.lean",
+      "page": "findings/spectra.md#exact-clock-fiber",
+      "npc_id": "NPC-PHYS-000000049"
+    },
+    {
+      "id": "logarithmic-clock-obstruction",
+      "section": "spectra",
+      "status": "formal",
+      "title": "A logarithmic response escapes a finite rational span",
+      "claim": "For real polynomials p,q with q nonzero, p(x) and q(x) log x must differ at some point of every open interval (l,u) with 0 ≤ l < u.",
+      "artifact": "additions/logarithmic-clock-obstruction/NH044_Proof.lean",
+      "page": "findings/spectra.md#logarithmic-clock-obstruction",
+      "npc_id": "NPC-PHYS-000000050"
+    },
+    {
+      "id": "radial-window-order",
+      "section": "spectra",
+      "status": "reported",
+      "title": "A simple pole changes the leading finite-window error",
+      "claim": "The quadratic finite-window estimate for bounded contamination fails in a radial scalar model. A transported simple pole leaves a term linear in the ray gap w after normalization.",
+      "artifact": "findings/spectra.md#radial-window-order",
+      "page": "findings/spectra.md#radial-window-order",
+      "npc_id": "NPC-PHYS-000000051"
+    },
+    {
+      "id": "gaussian-gap-count",
+      "section": "spectra",
+      "status": "method",
+      "title": "A resolution cost for a quadratic residual",
+      "claim": "If the distance between two allowed Gaussian mean families in whitened coordinates is d, the minimax error for n independent observations is Φ(−√n d/2) under the conditions below. For d proportional to w², fixed error below one half requires a count proportional to w⁻⁴.",
+      "artifact": "findings/spectra.md#gaussian-gap-count",
+      "page": "findings/spectra.md#gaussian-gap-count",
+      "npc_id": "NPC-PHYS-000000052"
+    },
+    {
+      "id": "closed-curl-quotient",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Signed curl on the round Poincaré sphere",
+      "claim": "For the closed real curl operator in the window 0 < |t| ≤ 22 the signed eigenvalues and multiplicities are −2 (3), +12 (11), −14 (15), +20 (19) and −22 (23). On the coexact space the inverse is compact with norm 1/2.",
+      "artifact": "findings/spectra.md#closed-curl-quotient",
+      "page": "findings/spectra.md#closed-curl-quotient",
+      "npc_id": "NPC-PHYS-000000053"
+    },
+    {
+      "id": "erasure-storage-interval",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A tighter candidate budget for eight logical qubits",
+      "claim": "The proposed interval for minimum worst-path storage is 1,492 to 1,668 physical qubit-steps. This strengthens the necessary condition in NPC-PHYS-000000039 under the same noise and error conventions.",
+      "artifact": "findings/spectra.md#erasure-storage-interval",
+      "page": "findings/spectra.md#erasure-storage-interval",
+      "npc_id": "NPC-PHYS-000000054"
+    },
+    {
+      "id": "erasure-finite-size",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A proposed finite-size cost at high erasure rates",
+      "claim": "For one qubit let q be the product of survival probabilities gᵢ, bᵢ = √((1−gᵢ)/gᵢ) and H = q/[4(1+q)]. The proposed minimum full diamond error at total budget B is 1−q + H(Σbᵢ)²/B + O(B^(−5/4)). At peak width N the proposed correction is HΣbᵢ²/N with remainder O(N^(−5/4)).",
+      "artifact": "findings/spectra.md#erasure-finite-size",
+      "page": "findings/spectra.md#erasure-finite-size",
+      "npc_id": "NPC-PHYS-000000055"
+    },
+    {
+      "id": "bell-mask-certificate",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Bell-test separation in a three-round erasure model",
+      "claim": "For the three-wire measurement model, the mean Bell probability is at most 1279872247/2560000000, strictly below one half. For the specified four-wire refreshed-mode witness the channel score exceeds 0.500502063.",
+      "artifact": "additions/bell-mask-certificate/BellBounds.lean",
+      "page": "findings/spectra.md#bell-mask-certificate",
+      "npc_id": "NPC-PHYS-000000056"
+    },
+    {
+      "id": "erasure-peak-exception",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A proposed three-round exception to the peak-width rule",
+      "claim": "For one unknown qubit the proposed least peak width for full diamond distance strictly below one is S at lifetime S, except that three rounds require four wires.",
+      "artifact": "findings/spectra.md#erasure-peak-exception",
+      "page": "findings/spectra.md#erasure-peak-exception",
+      "npc_id": "NPC-PHYS-000000057"
+    },
+    {
+      "id": "ladder-contact-test",
+      "section": "methods",
+      "status": "method",
+      "title": "The placement of short bonds changes connectivity",
+      "claim": "On an open four-stage ladder, the probability of reaching either right endpoint from the pair of left endpoints changes by 1417/8192 when the short rail alternates instead of staying on one side.",
+      "artifact": "findings/methods.md#ladder-contact-test",
+      "page": "findings/methods.md#ladder-contact-test",
+      "npc_id": "NPC-MATH-000000093"
+    },
+    {
+      "id": "triangle-degeneracy-test",
+      "section": "spectra",
+      "status": "negative",
+      "title": "An exact degeneracy defeats a low-band truncation",
+      "claim": "All 27 scalar hopping models tested have a contact at the top of the lowest third of the bands. The contact is at Γ for the Rh network of InRh₃PbS₂ and at A = (0,0,1/2) for Al in Sc₂Al₃Ru and Mg in Ca₂Mg₃Si.",
+      "artifact": "findings/spectra.md#triangle-degeneracy-test",
+      "page": "findings/spectra.md#triangle-degeneracy-test",
+      "npc_id": "NPC-PHYS-000000058"
+    },
+    {
+      "id": "spinor-window-screen",
+      "section": "spectra",
+      "status": "negative",
+      "title": "A necessary energy-window test for narrow bands",
+      "claim": "None of three coarse spinor calculations supports a band at most 50 meV wide with midpoint at most 50 meV from the Fermi energy. Such a band needs a state within 75 meV at every sampled momentum.",
+      "artifact": "findings/spectra.md#spinor-window-screen",
+      "page": "findings/spectra.md#spinor-window-screen",
+      "npc_id": "NPC-PHYS-000000059"
+    },
+    {
+      "id": "electrothermal-harmonic-control",
+      "section": "spectra",
+      "status": "method",
+      "title": "A normal thermal load produces a cubic third harmonic",
+      "claim": "The complex third-harmonic voltage divided by the cube of the drive amplitude is 1/[4(1+2iωτ)] in a linear thermal model with a temperature-dependent resistance.",
+      "artifact": "findings/spectra.md#electrothermal-harmonic-control",
+      "page": "findings/spectra.md#electrothermal-harmonic-control",
+      "npc_id": "NPC-PHYS-000000060"
+    },
+    {
+      "id": "shared-quartic-trace-table",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "A shared trace table for six quartic twists",
+      "claim": "For p = a⁴+b⁴ an odd prime and D = p−ab√(2p), compute good local factors of y² = x³+2Dx²−D²x over ℚ(√(2p)) from the trace A of the rational curve with D = 1 and auxiliary generators in ℤ[√2].",
+      "artifact": "findings/arithmetic.md#shared-quartic-trace-table",
+      "page": "findings/arithmetic.md#shared-quartic-trace-table",
+      "npc_id": "NPC-MATH-000000094"
+    },
+    {
+      "id": "dyadic-character-cutoff",
+      "section": "arithmetic",
+      "status": "conditional",
+      "title": "A one-coefficient test for a dyadic character",
+      "claim": "In K = ℚ(η) with η = exp(2πi/16), the proposed conductor for the action on α = 2^(1/32) is the ideal (16). For w = Σ wⱼηʲ in the power basis, the exponent c(1+4w) is −4w₄ modulo 16.",
+      "artifact": "findings/arithmetic.md#dyadic-character-cutoff",
+      "page": "findings/arithmetic.md#dyadic-character-cutoff",
+      "npc_id": "NPC-MATH-000000095"
+    },
+    {
+      "id": "weighted-witt-selection",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "Selecting one polynomial for many Witt-vector evaluations",
+      "claim": "One nonzero polynomial can satisfy a family of linear constraints and retain a uniform divisibility guarantee for every power e and every Witt multiplier u. The evaluation at the coordinates of xᵉu is divisible by x₀ raised to max(eD−E,0).",
+      "artifact": "findings/arithmetic.md#weighted-witt-selection",
+      "page": "findings/arithmetic.md#weighted-witt-selection",
+      "npc_id": "NPC-MATH-000000096"
+    },
+    {
+      "id": "preserve-filtered-statistic",
+      "section": "methods",
+      "status": "method",
+      "title": "A compression rule for one calibrated Fourier measurement",
+      "claim": "A single complex number per frequency group suffices to preserve a specified linear statistic. Storing an ordinary group average can destroy it, even without noise.",
+      "artifact": "findings/methods.md#preserve-filtered-statistic",
+      "page": "findings/methods.md#preserve-filtered-statistic",
+      "npc_id": "NPC-ENG-000000003"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 62698
+  "display_nonce": 33640
 }

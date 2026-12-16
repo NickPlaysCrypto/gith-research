@@ -24,6 +24,7 @@
 - [One positive triple with two through seven marked sites](#single-triple-seven)
 - [A mixed pair after four fresh triples](#mixed-tests)
 - [Nine marks on 27 sites need exactly 25 tests](#nine-on-27)
+- [A compact certificate for adaptive group testing](#disjoint-tree-certificate)
 
 <a id="cutoff"></a>
 
@@ -264,3 +265,21 @@ For ordinary adaptive group testing, M(8,26) = 23 and M(9,27) = 25. The latter c
 **Reuse.** Use the upper trees alone to check the counterexample. Check the lower graphs separately for exact optimality.
 
 [Verification.md](../additions/nine-on-27/Verification.md) · [lb20.md](../additions/nine-on-27/lb20.md) · [lb23.md](../additions/nine-on-27/lb23.md) · [lb26.md](../additions/nine-on-27/lb26.md) · [policy20_16.md](../additions/nine-on-27/policy20_16.md) · [policy20_18.md](../additions/nine-on-27/policy20_18.md) · [policy23_18.md](../additions/nine-on-27/policy23_18.md) · [policy26_18.md](../additions/nine-on-27/policy26_18.md) · [un26h22.md](../additions/nine-on-27/un26h22.md) · [un27h24.md](../additions/nine-on-27/un27h24.md)
+
+<a id="disjoint-tree-certificate"></a>
+
+## A compact certificate for adaptive group testing
+
+**Lean source** · `disjoint-tree-certificate` · [`NPC-MATH-000000092`](../DISCOVERIES.md#npc-math-000000092)
+
+Nine marked items among 27 can be located in at most 25 adaptive tests. The certificate for this upper bound needs 5,074 states. Each state counts a set of valid inputs distinguished by its subtree.
+
+**Assumptions.** The number marked is known. Each noiseless query reports whether its subset contains at least one marked item. After a positive initial pair, one singleton identifies a marked item and leaves eight among 26.
+
+**Evidence.** The two child embeddings are injective and force opposite answers. Their counts add. At the 26-item root the total reaches all 1,562,275 eight-subsets. The [exhaustive strategy note](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/933) supplied the trees. HHW.refutation and GroupCutoff.Strategy.Sparse.nine passed Lean 4.33.1, axiom inspection and leanchecker replay with Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+**Limits.** This is a compact proof of the upper bound in NPC-MATH-000000089. It gives no matching lower bound by itself. The standalone formulation is separate from [the proposed statement](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/937) and [gabriellignelli’s earlier proposal](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/55). No upstream acceptance is claimed.
+
+**Reuse.** Allow an incomplete family at each intermediate node. Certify disjoint injections locally and require exhaustive coverage only at the root.
+
+[HHW.lean](../additions/disjoint-tree-certificate/HHW.lean)

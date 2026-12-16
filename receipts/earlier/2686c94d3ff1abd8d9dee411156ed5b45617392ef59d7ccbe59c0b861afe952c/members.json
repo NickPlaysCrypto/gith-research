@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1463a21113268e66da8cdd31d6fd1894deadd20beb15fb0c2929da3feb06498b",
+        "event.json": "f3c3246b2182437b743ba446a65e260cd0bfac533eceb24af39064132357d43e"
+      },
+      "id": "f3c3246b2182437b743ba446a65e260cd0bfac533eceb24af39064132357d43e",
+      "index": 0,
+      "salt": "ff06c1a8318444aebe91808164f74a008f4b3aeb963e9c0a8b2722eccbb5cb1e",
+      "size": 2,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "185a9a2e7da65fa8dd6a537be0e67ace1a8ca0aa975e9a2955d3f942c7ae973c"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/ward-zero-crossing/Ward.lean"
+    }
+  }
+]

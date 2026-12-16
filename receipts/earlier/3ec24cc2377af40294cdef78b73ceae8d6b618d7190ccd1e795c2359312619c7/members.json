@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b81e613841a9637d02c59c6e4477779164bf287f800250103cf7adf53fe29085",
+        "event.json": "ad2741835bc243b3fee87a88930215290d3a4b73c82e4667f9c72f38d8ab8c63"
+      },
+      "id": "ad2741835bc243b3fee87a88930215290d3a4b73c82e4667f9c72f38d8ab8c63",
+      "index": 1,
+      "salt": "1298875e845d1ec2c678c1a7fff74b700ba4e1df0539f59e4b1957a399fd8cbd",
+      "size": 7,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "553a2eb12ee7c71ef4a797208d9fb16af3cb7e6f763d558fbdaae312b22bbef4",
+      "a653e7d64428c708b4a547b8ed8a08676e0f9ced96ab4d63a38f8f77a6b50bda",
+      "33b925937099d9bd661ea540e90f6ef413459369412f25fe29ef18a3c2b16cce"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/disjoint-tree-certificate/HHW.lean"
+    }
+  }
+]
