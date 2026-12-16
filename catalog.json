@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.15",
+  "edition": "2026.12.15.1",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -1721,8 +1721,18 @@
       "artifact": "additions/staggered-pair-control/Replay.md",
       "page": "findings/spectra.md#staggered-pair-control",
       "npc_id": "NPC-PHYS-000000038"
+    },
+    {
+      "id": "quantum-memory-survivors",
+      "section": "spectra",
+      "status": "method",
+      "title": "Counting partial erasures in adaptive quantum memory",
+      "claim": "For eight logical qubits stored over 100 steps with independent 1% flagged erasures and diamond error at most 0.001, we derive a necessary budget of at least 1,094 physical qubit-steps. The explicit lower bound in Corollary 14 of [Bharti, Haug and Tanggara](https://arxiv.org/abs/2608.26272) gives 800 here.",
+      "artifact": "additions/quantum-memory-survivors/bound.md",
+      "page": "findings/spectra.md#quantum-memory-survivors",
+      "npc_id": "NPC-PHYS-000000039"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 30436
+  "display_nonce": 62698
 }

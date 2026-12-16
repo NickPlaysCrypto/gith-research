@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 171 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 172 records · Curated by NickPlaysCrypto
 
 Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (89)](#math) · [Physics (38)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (2)](#eng) · [Political science (1)](#polsci)
+[Mathematics (89)](#math) · [Physics (39)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (2)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCYJUG4S25P63JCGIRUBV4YZHOG6Q23K6ZHGULFMZ3JOQE57EMA`
+`NPCVF7QEJKDSYTVNLCOZ4S2H6SFCB6PNOX5QSZSO4OHRJLGKLWTQ`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -152,6 +152,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000036"></a>`NPC-PHYS-000000036` | [Worst surviving quadratic contrast by endpoint search](findings/methods.md#surviving-chord) | Reusable method |
 | <a id="npc-phys-000000037"></a>`NPC-PHYS-000000037` | [A midpoint rules out one straight boundary for missing resistance](findings/spectra.md#gate-mask-midpoint) | Observation |
 | <a id="npc-phys-000000038"></a>`NPC-PHYS-000000038` | [A single same-sign edge breaks staggered cancellation](findings/spectra.md#staggered-pair-control) | Reusable method |
+| <a id="npc-phys-000000039"></a>`NPC-PHYS-000000039` | [Counting partial erasures in adaptive quantum memory](findings/spectra.md#quantum-memory-survivors) | Reusable method |
 
 <a id="astro"></a>
 

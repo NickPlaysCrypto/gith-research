@@ -45,6 +45,7 @@
 - [A midpoint rules out one straight boundary for missing resistance](#gate-mask-midpoint)
 - [Charge balance leaves 62 of 106 site assignments ambiguous](#apatite-family-counts)
 - [A single same-sign edge breaks staggered cancellation](#staggered-pair-control)
+- [Counting partial erasures in adaptive quantum memory](#quantum-memory-survivors)
 
 <a id="nested"></a>
 
@@ -673,3 +674,21 @@ For real symmetric hopping K with zero diagonal and diagonal signs D, the matrix
 **Reuse.** Change one diagonal term and one same-sign edge in separate runs. Check where the first nonzero residual appears before interpreting the symmetry of a larger model.
 
 [Replay.md](../additions/staggered-pair-control/Replay.md) · [EdgeControl.lean](../additions/staggered-pair-control/EdgeControl.lean)
+
+<a id="quantum-memory-survivors"></a>
+
+## Counting partial erasures in adaptive quantum memory
+
+**Reusable method** · `quantum-memory-survivors` · [`NPC-PHYS-000000039`](../DISCOVERIES.md#npc-phys-000000039)
+
+For eight logical qubits stored over 100 steps with independent 1% flagged erasures and diamond error at most 0.001, we derive a necessary budget of at least 1,094 physical qubit-steps. The explicit lower bound in Corollary 14 of [Bharti, Haug and Tanggara](https://arxiv.org/abs/2608.26272) gives 800 here.
+
+**Assumptions.** Each width is chosen before that step’s erasures. All quantum storage crosses the noisy step. Recovery is ideal and the total budget applies to every history. We use the full diamond norm.
+
+**Evidence.** The fewest surviving qubits on a history bound its final entanglement fidelity. Balanced integer widths maximize each survival threshold simultaneously. Two exact recursions passed 1,800 small comparisons. The linked note includes the derivation, arithmetic and related work.
+
+**Limits.** This lower bound does not show that 1,094 locations suffice. The asymptotic order is unchanged. Independent review and priority remain open.
+
+**Reuse.** Apply the survivor thresholds to other memory sizes or to a line of equally noisy links with one batch per link. The assisted line construction requires perfect local buffers.
+
+[bound.md](../additions/quantum-memory-survivors/bound.md)
