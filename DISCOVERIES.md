@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 201 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 202 records · Curated by NickPlaysCrypto
 
 Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (96)](#math) · [Physics (60)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (3)](#eng) · [Political science (1)](#polsci)
+[Mathematics (96)](#math) · [Physics (61)](#phys) · [Astronomy (25)](#astro) · [Computer science (8)](#cs) · [Biology (3)](#bio) · [Chemistry (3)](#chem) · [Earth science (2)](#earth) · [Engineering (3)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCHEOMFNIIWXXHGAHHWRGWBWHWGMD4PX2ZUNKN764POSGV7WCXQ`
+`NPCJDNM4JC2HL2FYXO4EIFUBD2KIIIOVPK3BFGPQ3CN62VLWHHHA`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -181,6 +181,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000058"></a>`NPC-PHYS-000000058` | [An exact degeneracy defeats a low-band truncation](findings/spectra.md#triangle-degeneracy-test) | Negative result |
 | <a id="npc-phys-000000059"></a>`NPC-PHYS-000000059` | [A necessary energy-window test for narrow bands](findings/spectra.md#spinor-window-screen) | Negative result |
 | <a id="npc-phys-000000060"></a>`NPC-PHYS-000000060` | [A normal thermal load produces a cubic third harmonic](findings/spectra.md#electrothermal-harmonic-control) | Reusable method |
+| <a id="npc-phys-000000061"></a>`NPC-PHYS-000000061` | [Sharp contraction of Petz metrics under a uniform output eigenvalue bound](findings/spectra.md#petz-contraction) | Working paper |
 
 <a id="astro"></a>
 

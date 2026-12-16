@@ -67,6 +67,7 @@
 - [An exact degeneracy defeats a low-band truncation](#triangle-degeneracy-test)
 - [A necessary energy-window test for narrow bands](#spinor-window-screen)
 - [A normal thermal load produces a cubic third harmonic](#electrothermal-harmonic-control)
+- [Sharp contraction of Petz metrics under a uniform output eigenvalue bound](#petz-contraction)
 
 <a id="nested"></a>
 
@@ -1065,3 +1066,21 @@ The complex third-harmonic voltage divided by the cube of the drive amplitude is
 **Limits.** This counterexample does not fit a device or identify the source of an observed voltage. Other nonlinearities can also generate the harmonic.
 
 **Reuse.** Measure both quadratures while varying the thermal link. A cubic power law alone cannot distinguish the mechanisms.
+
+<a id="petz-contraction"></a>
+
+## Sharp contraction of Petz metrics under a uniform output eigenvalue bound
+
+**Working paper** · `petz-contraction` · [`NPC-PHYS-000000061`](../DISCOVERIES.md#npc-phys-000000061)
+
+If a trace-preserving complex-linear map satisfies Φ(ρ) ≥ δI in Löwner order for every density matrix ρ with a common δ > 0, the squared Petz metric contraction coefficients are at most (1 − dδ)² / (1 − (d − 2)δ). The largest coefficient is the larger of the SLD and RLD values. For each output dimension d ≥ 2 one binary quantum channel with commuting outputs attains the bound for every normalized symmetric metric.
+
+**Assumptions.** Finite matrices, genuine density matrices including pure inputs for the floor, and 0 < δ ≤ 1/d. Ratios use traceless Hermitian tangents at faithful states. The metric parameter runs over Borel probability measures on the closed unit interval.
+
+**Evidence.** The preprint by nickplayscrypto addresses the uniform-contraction question in [Lluis Eriksson’s Problem 2](https://doi.org/10.5281/zenodo.25276842). The argument combines a trace-preserving split of tangents with a two-coordinate estimate. Gu and Polyanskiy had identified the same constant for classical Potts relative entropy. The author checked fourteen statements including three examples with Lean, SafeVerify and nanoda. The public package reproduces the Lean and axiom checks. [Zenodo preprint](https://doi.org/10.5281/zenodo.25301666).
+
+**Limits.** The formal proof starts with the integral representation. Sections 5 and 6 give written proofs of the depolarizing equality cases, singular Choi example and relative entropy bound. The continuity problem remains separate. No score or storage guarantee follows.
+
+**Reuse.** For a positive residual map, test the two endpoint metrics first. At dimension three with floor one quarter, the optimal coefficient is 1/12 even though the naive square gives 1/16. If any output is singular this floor argument does not apply.
+
+[petz-contraction.pdf](../additions/petz-contraction/petz-contraction.pdf) · [manuscript.tex](../additions/petz-contraction/manuscript.tex) · [manuscript.md](../additions/petz-contraction/manuscript.md) · [references.bib](../additions/petz-contraction/references.bib) · [Petz_Proof.lean](../additions/petz-contraction/Petz_Proof.lean) · [Examples.lean](../additions/petz-contraction/Examples.lean) · [Audit.lean](../additions/petz-contraction/Audit.lean) · [README.md](../additions/petz-contraction/README.md)

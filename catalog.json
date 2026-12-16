@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.16",
+  "edition": "2026.12.16.1",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -2021,8 +2021,18 @@
       "artifact": "findings/methods.md#preserve-filtered-statistic",
       "page": "findings/methods.md#preserve-filtered-statistic",
       "npc_id": "NPC-ENG-000000003"
+    },
+    {
+      "id": "petz-contraction",
+      "section": "spectra",
+      "status": "paper",
+      "title": "Sharp contraction of Petz metrics under a uniform output eigenvalue bound",
+      "claim": "If a trace-preserving complex-linear map satisfies Φ(ρ) ≥ δI in Löwner order for every density matrix ρ with a common δ > 0, the squared Petz metric contraction coefficients are at most (1 − dδ)² / (1 − (d − 2)δ). The largest coefficient is the larger of the SLD and RLD values. For each output dimension d ≥ 2 one binary quantum channel with commuting outputs attains the bound for every normalized symmetric metric.",
+      "artifact": "additions/petz-contraction/petz-contraction.pdf",
+      "page": "findings/spectra.md#petz-contraction",
+      "npc_id": "NPC-PHYS-000000061"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 33640
+  "display_nonce": 23842
 }
