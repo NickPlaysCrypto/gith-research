@@ -68,6 +68,27 @@
 - [A necessary energy-window test for narrow bands](#spinor-window-screen)
 - [A normal thermal load produces a cubic third harmonic](#electrothermal-harmonic-control)
 - [Sharp contraction of Petz metrics under a uniform output eigenvalue bound](#petz-contraction)
+- [From a quaternion frame to the closed Hodge curl operator](#intrinsic-curl-graph)
+- [Recovering the domain of the curl square from weak tests](#weak-laplacian-domain)
+- [Five is the smallest modulus that identifies every encoded left action](#unsigned-ranks-mod-five)
+- [A discrete Maxwell spectrum allows continuously variable energy](#maxwell-fixed-helicity)
+- [What a finite linear instrument can miss for all time](#maxwell-unseen-energy)
+- [Exactly 23 complex channels recover the first five signed frequencies](#maxwell-first-band-readout)
+- [Four snapshots suffice with 23 complex channels on the first band](#maxwell-four-snapshots)
+- [Thirty ideal threshold values recover the Klein coefficients](#klein-threshold-readout)
+- [A six-value distribution for the difference of observation thresholds](#threshold-bias-blocks)
+- [Exact time filters on an even frequency lattice](#even-frequency-time-filter)
+- [A proposed sharp interval for fermionic logarithmic negativity](#fermion-cross-block-interval)
+- [A proposed contraction formula for a biased qubit bath](#biased-damping-coefficient)
+- [An off-axis tangent beats every axial test](#axis-restriction-fails)
+- [Remembering erasure flags changes local contraction](#flagged-mode-information)
+- [A passive three-round memory needs between 11 and 13 carriers under proposed bounds](#passive-erasure-width)
+- [A network signature can outlive a whole-cell comparison](#kagome-coordinate-screen)
+- [A rigid reference shift still leaves seven pilot spectra outside the target window](#rigid-band-window)
+- [An odd filling flags a gap claim for a second look](#odd-filling-screen)
+- [A shorter Rh–Ge contact than Rh–Rh in an ordered rhombohedral model](#rh-ge-neighbor-shells)
+- [Two transverse-response shapes agree through cubic order](#nernst-cubic-degeneracy)
+- [Two thicknesses test a common-scale transport explanation](#sheet-determinant-control)
 
 <a id="nested"></a>
 
@@ -1084,3 +1105,349 @@ If a trace-preserving complex-linear map satisfies Φ(ρ) ≥ δI in Löwner ord
 **Reuse.** For a positive residual map, test the two endpoint metrics first. At dimension three with floor one quarter, the optimal coefficient is 1/12 even though the naive square gives 1/16. If any output is singular this floor argument does not apply.
 
 [petz-contraction.pdf](../additions/petz-contraction/petz-contraction.pdf) · [manuscript.tex](../additions/petz-contraction/manuscript.tex) · [manuscript.md](../additions/petz-contraction/manuscript.md) · [references.bib](../additions/petz-contraction/references.bib) · [Petz_Proof.lean](../additions/petz-contraction/Petz_Proof.lean) · [Examples.lean](../additions/petz-contraction/Examples.lean) · [Audit.lean](../additions/petz-contraction/Audit.lean) · [README.md](../additions/petz-contraction/README.md)
+
+<a id="intrinsic-curl-graph"></a>
+
+## From a quaternion frame to the closed Hodge curl operator
+
+**Reported result** · `intrinsic-curl-graph` · [`NPC-PHYS-000000062`](../DISCOVERIES.md#npc-phys-000000062)
+
+Reading a smooth one-form on the three descended axes sends its Hodge curl to the frame curl. The resulting isometry identifies the full closed graphs, including their operator domains.
+
+**Assumptions.** The unit round three-sphere carries the outward orientation. Use normalized volume, left multiplication by an encoded finite subgroup of unit quaternions and the frame (qi,qj,qk).
+
+**Evidence.** For the frame map F and frame curl C, the smooth identity is F(∗dα) = C(Fα). The normalized metric pairing gives a surjective isometry U on completions. Taking graph closures in both directions transports the domain. The 404-statement frame result and 680-statement extension passed independent SafeVerify checks. This supplies the operator identification left separate in NPC-PHYS-000000053. For classical context see [Bär](https://arxiv.org/abs/1702.02044).
+
+**Limits.** The result concerns real one-forms and the specified left actions. It does not identify an arbitrary quotient or infer an observed space from spectral data.
+
+**Reuse.** When translating a differential operator between representations, verify the volume factor, sign and both directions of graph membership. Equality on smooth fields alone leaves the domain question open.
+
+<a id="weak-laplacian-domain"></a>
+
+## Recovering the domain of the curl square from weak tests
+
+**Reported result** · `weak-laplacian-domain` · [`NPC-PHYS-000000063`](../DISCOVERIES.md#npc-phys-000000063)
+
+On the coexact subspace the positive weak coderivative applied to the exterior derivative has the same graph as the square of closed curl. Smooth coexact fields form a core for the square.
+
+**Assumptions.** The unit round three-sphere carries the outward orientation. Use normalized volume, left multiplication by an encoded finite subgroup of unit quaternions and the frame (qi,qj,qk). The two-form metric is transported by the Hodge star. Test against the full smooth coexact family.
+
+**Evidence.** Testing on a total eigenfamily fixes each output coefficient to the input coefficient times the squared frequency. The bounded inverse recovers the two consecutive domain conditions. Finite spectral truncations give graph convergence. The independently checked 699-statement extension adds 19 statements on the weak operator and square.
+
+**Limits.** The result concerns the graph in the Hilbert completion. No coordinate Sobolev regularity estimate is claimed.
+
+**Reuse.** To compare a weak realization with a composed operator, recover the intermediate domain explicitly and approximate in the graph norm.
+
+<a id="unsigned-ranks-mod-five"></a>
+
+## Five is the smallest modulus that identifies every encoded left action
+
+**Reported result** · `unsigned-ranks-mod-five` · [`NPC-PHYS-000000064`](../DISCOVERIES.md#npc-phys-000000064)
+
+For the encoded left actions, unsigned curl multiplicities reduced modulo five distinguish all group parameters. Every smaller positive modulus admits a collision.
+
+**Assumptions.** The unit round three-sphere carries the outward orientation. Use normalized volume, left multiplication by an encoded finite subgroup of unit quaternions and the frame (qi,qj,qk). The input contains a count at every integer frequency k ≥ 2, including zeros. Unsigned means that the multiplicities at k and −k are added.
+
+**Evidence.** If dⱼ is the invariant dimension in degree j, the count is (k−1)dₖ+(k+1)dₖ₋₂. The residues at 2, 3, 4 and 8 distinguish families. For a cyclic group of order m, a prefix through max(8,m+2) suffices. For a binary dihedral group of order 4b the endpoint is max(8,2b+2). The sphere and real projective space collide modulo four, and real projective space and the quaternion quotient collide modulo three. These statements are part of the independently checked 914-statement extension.
+
+**Limits.** This uses a fixed scale, complete labels and the specified family. It does not classify all spherical actions. The missing-frequency criterion at eight overlaps a [related recognition argument by Maldonato](https://doi.org/10.5281/zenodo.25138072). No priority claim is made.
+
+**Reuse.** When a coefficient multiplying a new invariant vanishes modulo five, inspect the next frequency of the same parity before discarding the information.
+
+<a id="maxwell-fixed-helicity"></a>
+
+## A discrete Maxwell spectrum allows continuously variable energy
+
+**Reported result** · `maxwell-fixed-helicity` · [`NPC-PHYS-000000065`](../DISCOVERIES.md#npc-phys-000000065)
+
+On the unit round Poincaré quotient the exact energy range of strong source-free solutions at inverse-curl helicity H is E ≥ max(−2H,12H). The least positive common period is π at unit speed.
+
+**Assumptions.** Use the coexact field convention electric field plus i times magnetic field and the orientation giving left-invariant forms curl −2. Normalize the modal energies e so that E is their sum and H is the sum of e divided by signed frequency.
+
+**Evidence.** All frequencies are even integers and −2 occurs. The modes at −2 and 12 attain the whole interval. For H = 1, energies 1 and 18 in these modes give total energy 19. Each other signed frequency obeys the same two inequalities. The registered evolution and domain results passed independent kernel comparison.
+
+**Limits.** This is a classical evolution result with a common period across all solutions. Individual solutions may repeat sooner. No quantization of energy or inference about particle mass follows.
+
+**Reuse.** At fixed helicity, compare E+2H and E−12H with the energy outside each endpoint eigenspace. The best lower factors are 6/7 and 2/5, attained at −14 and 20 respectively.
+
+<a id="maxwell-unseen-energy"></a>
+
+## What a finite linear instrument can miss for all time
+
+**Reported result** · `maxwell-unseen-energy` · [`NPC-PHYS-000000066`](../DISCOVERIES.md#npc-phys-000000066)
+
+For m channels, let r < 0 < s be the nearest frequencies to zero on each side whose multiplicity exceeds m. Every such instrument misses some strong solution of energy E and helicity H throughout its evolution exactly when E ≥ max(rH,sH).
+
+**Assumptions.** Use the same unit-speed Poincaré model and all time-independent bounded linear readouts into m real or m complex channels, over the corresponding scalars. The invisible solution may depend on the readout.
+
+**Evidence.** Each endpoint eigenspace has a nonzero kernel vector for any given instrument. The two-weight construction then gives the desired pair. Conversely, suitably chosen readouts resolve intermediate eigenspaces by Fourier separation over a period. The verified cases include (−2,12) for 0–2 channels, (−14,12) for 3–10, (−14,20) for 11–14 and (−22,20) for 15–18.
+
+**Limits.** For real instruments the converse separates the two signs with different readouts. The quantifiers do not supply one field invisible to every instrument. Adaptive sensing, noise, discrete sampling and arbitrary point observations lie outside the model.
+
+**Reuse.** Use the first multiplicity strictly exceeding the number of channels. A mode of equal multiplicity can still be resolved.
+
+<a id="maxwell-first-band-readout"></a>
+
+## Exactly 23 complex channels recover the first five signed frequencies
+
+**Reported result** · `maxwell-first-band-readout` · [`NPC-PHYS-000000067`](../DISCOVERIES.md#npc-phys-000000067)
+
+Continuous observation through a fixed complex linear map over one period determines every state supported on the five specified frequencies exactly when one can choose at least 23 complex output channels.
+
+**Assumptions.** Use the unit coexact Poincaré model. Restrict to signed frequencies −2, 12, −14, 20 and −22. Read the whole noiseless time trace on [0,π]. The map may be any bounded complex linear map.
+
+**Evidence.** The respective multiplicities are 3, 11, 15, 19 and 23. A map into fewer than 23 coordinates has a kernel on the last eigenspace, and evolution there is scalar. Conversely, embed each eigenspace into the same 23 coordinates and use Fourier separation to recover the five images. The registered theorem Poincare.sharp_channels passed independent kernel comparison. The character calculation reproduced the five ranks.
+
+**Limits.** This is existence of a suitable instrument. The full space has unbounded multiplicities. The result gives no reconstruction guarantee for a specified detector, real-only readout or noisy samples.
+
+**Reuse.** For continuous observation on a finite spectral band compare the channel count with the largest eigenspace dimension. Frequencies can share channels because their time dependence separates them.
+
+<a id="maxwell-four-snapshots"></a>
+
+## Four snapshots suffice with 23 complex channels on the first band
+
+**Conditional result** · `maxwell-four-snapshots` · [`NPC-PHYS-000000068`](../DISCOVERIES.md#npc-phys-000000068)
+
+For the same five frequencies, recovery by some fixed linear map with m complex outputs at n prescribed equally spaced times kπ/23, 0 ≤ k < n, is possible exactly when m ≥ 23 and mn ≥ 71. In particular the minimum at 23 outputs is four snapshots.
+
+**Assumptions.** Assume a direct sum of five complex eigenspaces of dimensions 3, 11, 15, 19 and 23 at frequencies −2, 12, −14, 20 and −22. Time acts by exp(−iωt). Choose arbitrary linear combinations of modal coordinates and measure them exactly. The state has no other modes.
+
+**Evidence.** The largest eigenspace and total dimension give the two necessary bounds. Number a concatenated eigenbasis from zero and sum coordinates by index modulo m. Each channel sees at most n distinct frequencies because each block has width at most m. The five half-frequencies are distinct modulo 23. A channel with d terms therefore has an invertible Vandermonde system in its first d samples. At m = 23 two channels have four terms and 21 have three. An exact rank test using the order-23 element 2 modulo 47 gave total rank 71 for each m from 23 through 71 at minimum n.
+
+**Limits.** This finite-sample extension is a separate written deduction. The five checked Lean lemmas cover the integer routing, bounds and residues only. Neither the complex inversion nor instrument construction is certified by those lemmas. Noise and conditioning remain open.
+
+**Reuse.** On a finite band, place consecutive coordinates of each eigenspace in successive channels cyclically. Choose a time step that separates the phases before inverting each smaller system.
+
+[BandRouting.lean](../additions/maxwell-four-snapshots/BandRouting.lean)
+
+<a id="klein-threshold-readout"></a>
+
+## Thirty ideal threshold values recover the Klein coefficients
+
+**Reported result** · `klein-threshold-readout` · [`NPC-PHYS-000000069`](../DISCOVERIES.md#npc-phys-000000069)
+
+Let Lₘ be the least energy at helicity −1 that every m-channel real linear instrument can miss, allowing a different solution for each instrument. For t = j modulo 30, the degree-2j invariant dimension equals floor(j/30) plus one if L at budget 2t+1 equals 2t+2, and equals floor(j/30) otherwise.
+
+**Assumptions.** Use the unit round Poincaré quotient with the signed frame convention and exact minimax thresholds for bounded time-independent measurements. Assume the degree-60 recurrence for invariant dimensions.
+
+**Evidence.** The negative multiplicity at −(2j+2) is (2j+3)d₂ⱼ. The first block consists of zeros and ones. The threshold test recovers those bits, and increasing j by 30 adds one. An exact character calculation checked 1,501 spins and 100,001 channel budgets. A consecutive scan first sees every first-block minimum at budget 57.
+
+**Limits.** These are extrema over a class of measurements. A single trace does not supply them. The bound of 30 refers to this reconstruction rule and does not assert minimum query complexity.
+
+**Reuse.** Record first exceedances instead of assuming the multiplicities are monotone. Use the recurrence to distinguish the finite lookup step from its infinite continuation.
+
+<a id="threshold-bias-blocks"></a>
+
+## A six-value distribution for the difference of observation thresholds
+
+**Reported result** · `threshold-bias-blocks` · [`NPC-PHYS-000000070`](../DISCOVERIES.md#npc-phys-000000070)
+
+Subtract the least invisible energy at helicity −1 from the corresponding energy at +1. As the number of channels varies, this difference takes only −2, 0, 2, 4, 6 and 10. Its sum on the first block is 110 and on every subsequent block is 122.
+
+**Assumptions.** Use the same Poincaré minimax model. The block indexed by q starts at channel count q(60q−1) and ends just before (q+1)(60q+59), for integers q ≥ 0.
+
+**Evidence.** In the displayed value order the counts at q = 0 are (14,6,22,10,4,3). For q ≥ 1 they are (74q+13,6(q+1),22(q+1),10(q+1),4(q+1),4(q+1)). The attached counting argument reduces every block to the same table of 60 integers plus a constant segment. The cumulative 984-statement package passed the original kernel and independent SafeVerify checks. Its source digest matches those receipts. An additional kernel replay for this edition timed out after 904 seconds. A separate character computation reproduced 40 complete blocks.
+
+**Limits.** The missing values concern a difference of thresholds. They are not gaps in the curl spectrum. Orientation and scale are fixed.
+
+**Reuse.** Sum the six counts to check the block length 120q+59. The total bias over n complete blocks is 122n−12 for n ≥ 1.
+
+[Counting.md](../additions/threshold-bias-blocks/Counting.md)
+
+<a id="even-frequency-time-filter"></a>
+
+## Exact time filters on an even frequency lattice
+
+**Reusable method** · `even-frequency-time-filter` · [`NPC-PHYS-000000071`](../DISCOVERIES.md#npc-phys-000000071)
+
+For a self-adjoint operator C supported on nonzero even integer frequencies, averaging cos(t(C+2I)) over the interval [−π/2,π/2] projects onto frequency −2. Integrating sin(tC) against sign(t)/2−t/π on that interval gives the inverse of C.
+
+**Assumptions.** Use the normalized average for the cosine and ordinary integration for the sine. The stated spectral support holds on the unit coexact Poincaré model with the indicated orientation.
+
+**Evidence.** At a single frequency λ the cosine integral divided by π vanishes unless λ+2 = 0. Integration by parts gives 2 times the integral of (1/2−t/π) sin(λt) from zero to π/2 equal to 1/λ. Bounded spectral calculus gives the operator identities. Quadrature on the first 50 positive even frequencies agreed to within 10⁻¹³.
+
+**Limits.** This is a mathematical identity for exact frequencies. It does not specify a sampling rate, a noise model or a physical implementation.
+
+**Reuse.** Translate the cosine by the target lattice point before averaging. Keep the inverse weight odd so the result changes sign with frequency.
+
+<a id="fermion-cross-block-interval"></a>
+
+## A proposed sharp interval for fermionic logarithmic negativity
+
+**Conjecture** · `fermion-cross-block-interval` · [`NPC-PHYS-000000072`](../DISCOVERIES.md#npc-phys-000000072)
+
+For fixed yⱼ equal to twice the singular values of the cross block of the one-particle correlation matrix, the proposed lower bound is Σ log(yⱼ+√((1−yⱼ)²+yⱼ²)) and the proposed upper bound is Σ log(1+yⱼ). Both bounds have explicit equality families.
+
+**Assumptions.** Use a finite particle-number-conserving Gaussian state, correlation matrix 0 ≤ C ≤ I, the partial time-reversal convention and natural logarithms.
+
+**Evidence.** The argument uses a determinant witness for the lower bound and a matrix norm estimate for the upper bound. For a noncommuting lower example take Y = diag(t,1−t), P = √(t(1−t)) times the Pauli X matrix, and 2C−I with both diagonal blocks P and off-diagonal blocks Y. Take 0 < t < 1 with t ≠ 1/2. Its eigenvalues are 1,−1,0,0. Replayed 3,000 covariance tests and direct Fock-space controls. Compare [Eriksson, Remark 2.2](https://github.com/lluiseriksson/magnetic-vacuum-negativity-lean4/blob/fbc29891ad2f52d3b1e305672db0a128c098d3b5/paper/main.tex#L476-L480) and [Matsuda and Gong](https://arxiv.org/abs/2507.20947).
+
+**Limits.** The full determinant proof awaits independent review. Agreement on finite samples and a checked scalar inequality do not certify the full matrix bounds. The weaker additive estimate also has a route via one-sided mixing.
+
+**Reuse.** Include the noncommuting two-mode example when testing any proposed classification of equality. Simultaneous diagonalization can exclude genuine candidates.
+
+<a id="biased-damping-coefficient"></a>
+
+## A proposed contraction formula for a biased qubit bath
+
+**Conjecture** · `biased-damping-coefficient` · [`NPC-PHYS-000000073`](../DISCOVERIES.md#npc-phys-000000073)
+
+Write a = 1−γ and t = |2ν−1| for damping γ and equilibrium population ν. For an extreme Petz metric indexed by 0 ≤ s ≤ 1, put u = (1−s)/(1+s). The proposed squared contraction coefficient is 1−2γ/(γ+√(γ²+4a/(1−u²t²))).
+
+**Assumptions.** Assume 0 < γ < 1 and 0 < ν < 1. Orient the axis so the Bloch map is (x,y,z) ↦ (√a x,√a y,az+γt). Take the supremum of squared tangent length ratios over full-rank inputs.
+
+**Evidence.** The proposed reduction compares radial and transverse contributions before optimizing along the bath axis. In the ordinary damping calculation the extreme parameter u is replaced by ut. At t = 0 the expression reduces to a. The damping replay tested the dual inequality at 60,000 points. The smallest eigenvalue was within 3×10⁻¹⁶ of zero. See [Eriksson, Theorem 6.2 and Problem 3](https://doi.org/10.5281/zenodo.25276842).
+
+**Limits.** This is a written qubit argument. No claim is made for higher-dimensional damping, or that averaging exact coefficients gives the exact coefficient of a mixture.
+
+**Reuse.** Use the unital midpoint and the limiting pure bath as controls. Compare the full tangent optimization with the axial optimizer for each kernel separately.
+
+<a id="axis-restriction-fails"></a>
+
+## An off-axis tangent beats every axial test
+
+**Negative result** · `axis-restriction-fails` · [`NPC-PHYS-000000074`](../DISCOVERIES.md#npc-phys-000000074)
+
+In the specified qubit model every axial input gives a squared tangent ratio at most 1/2. The input (1/10,0,39/40) with tangent (3,0,−1) gives a ratio above 0.51206.
+
+**Assumptions.** Use the Bloch map (x,y,z) ↦ (√c x,√c y,(1+z)/2), c = (3+2√2)/16. At squared radius V use g(v) = h(V)‖v‖²+j(V)(b·v)² for Bloch vector b, with h(V) = 19/20+5/(100−99V) and j(V) = (19/20+1/[20(100−99V)])/(1−V).
+
+**Evidence.** On the axis the radial and transverse directions decouple. ChannelAudit.axial bounds both and ChannelAudit.off_axis checks the strict comparison after substitution. Three scalar theorems passed Lean kernel and axiom checks. Independent rational bounds place the exhibited ratio between 0.512060 and 0.512061.
+
+**Limits.** The proof checks the scalar inequalities. The full metric interpretation uses the supplied formula. This point is a lower witness for the supremum and need not be optimal. The map has a pure fixed point, outside the uniform positive floor in NPC-PHYS-000000061.
+
+**Reuse.** Include non-axial states with mixed longitudinal and transverse tangents when testing symmetry reductions for metric mixtures.
+
+[Axial.lean](../additions/axis-restriction-fails/Axial.lean)
+
+<a id="flagged-mode-information"></a>
+
+## Remembering erasure flags changes local contraction
+
+**Conditional result** · `flagged-mode-information` · [`NPC-PHYS-000000075`](../DISCOVERIES.md#npc-phys-000000075)
+
+For a single refreshed excitation with random cumulative survival fraction Z, write q = E[Z] and w = E[√Z]. The proposed right logarithmic derivative contraction is w²/q after averaging histories and Pr(Z>0) when the history is retained.
+
+**Assumptions.** Use a fixed background, input-independent erasures, 0 < q < 1 and the squared tangent norm. A history acts by amplitude damping with survival Z. With flags use the fixed output support on the zero-survival branches.
+
+**Evidence.** The average channel has transverse multiplier w and population multiplier q. With flags the output metric adds over the classical blocks. A common limiting transverse tangent tests every nonempty block. For three independent rounds of four carriers surviving with probability 1/2, the replay gives 0.718314 without flags and 0.823975 with them. Cauchy–Schwarz gives w² ≤ q Pr(Z>0).
+
+**Limits.** The channel reduction is a written argument. Neither coefficient measures end-to-end diamond error or accounts for arbitrary feedback and initialization.
+
+**Reuse.** Compute the distinguishability with and without the record before deciding whether the quantum output itself retains the information.
+
+<a id="passive-erasure-width"></a>
+
+## A passive three-round memory needs between 11 and 13 carriers under proposed bounds
+
+**Conjecture** · `passive-erasure-width` · [`NPC-PHYS-000000076`](../DISCOVERIES.md#npc-phys-000000076)
+
+For one qubit held through three independent half-erasure rounds with no intermediate recovery, the proposed minimum width for full diamond distance strictly below one lies between 11 and 13.
+
+**Assumptions.** Encode once, wait and decode after the final round. Every carrier survives with probability 1/8. Erasures are flagged. Allow independent shared randomness and no protected bypass or input-dependent initial record.
+
+**Evidence.** Uniformly route each carrier to one of eight receivers. The Bell projector bound for k nonempty outputs is (k+1)/2 in total. Each empty output contributes 1/4. Thus the average Bell overlap at width ten is at most 2133443855/4294967296, below one half. A two-background encoding at width 13 with a final Pauli twirl gave error below 0.993812 by rational arithmetic and direct channel replay. The encoding builds on [Castro-Landolt, Ahmed and Smith](https://arxiv.org/abs/2611.30902v2).
+
+**Limits.** The analytic argument awaits independent review. Widths 11 and 12 remain unresolved. NPC-PHYS-000000057 allows recovery between rounds, which changes the storage problem.
+
+**Reuse.** Use a multi-receiver coupling for the lower bound. Count the empty outputs separately, as treating every output as live loses the finite-width obstruction.
+
+<a id="kagome-coordinate-screen"></a>
+
+## A network signature can outlive a whole-cell comparison
+
+**Observation** · `kagome-coordinate-screen` · [`NPC-PHYS-000000077`](../DISCOVERIES.md#npc-phys-000000077)
+
+Of 128 additional structural candidates with the selected kagome signature, 57 had a verified whole-cell counterpart across the two structure collections. One of these was the CoSn control, leaving 56 pilot inputs.
+
+**Assumptions.** The screen began with a pinned shortlist, full occupancies and four near neighbors on the target sites. It required a shared ICSD reference and a species-preserving coordinate comparison between Materials Project and [MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) cells.
+
+**Evidence.** The archived structural count was reproduced. In 70 cases the alias existed but no counterpart was available in the checked MC3D releases. One additional record lacked a matching alias. Fourteen local workflow tests passed.
+
+**Limits.** Missing coordinates leave the comparison unresolved. The fraction 57/128 measures coverage of this shortlist. It does not estimate prevalence or predict an electronic band.
+
+**Reuse.** Keep the topology, provenance link and whole-cell test as separate columns. Count unmatched records separately from geometric contradictions.
+
+<a id="rigid-band-window"></a>
+
+## A rigid reference shift still leaves seven pilot spectra outside the target window
+
+**Negative result** · `rigid-band-window` · [`NPC-PHYS-000000078`](../DISCOVERIES.md#npc-phys-000000078)
+
+Even allowing a rigid chemical potential shift up to 0.02 Ry in either direction, the smallest feasible enclosing interval in seven frozen spinor pilots was 142.32 meV. The target was at most 50 meV wide.
+
+**Assumptions.** Allow an arbitrary band choice at each sampled basal momentum and a midpoint within 50 meV of the shifted reference. Keep all computed levels fixed. These are coarse nonmagnetic spinor calculations on fixed cells.
+
+**Evidence.** For each center minimize absolute offset over states at each momentum and double the largest offset. Minimizing over allowed centers gave widths in meV of 665.20 for InRh₃PbS₂, 281.58 for Sc₂Al₃Ru, 142.32 for Ca₂Mg₃Si, 1776.95 for Hf₄Al₃, 1717.21 for Zr₄Al₃, 394.21 for Mg₂SiNi₃ and 494.59 for Mg₂Ni₃P. The decimal extraction, seven interval witnesses and independent feasibility check replayed. The Lean file checks integer contradictions after outward rounding to microelectronvolts.
+
+**Limits.** This extends NPC-PHYS-000000059 using basal points only. The earlier full-path maximum for Sc₂Al₃Ru includes the axial segment. These are necessary window sizes in the model. Mesh sensitivity and floating-point warnings remain. Lean does not verify the electronic solver.
+
+**Reuse.** Exclude a proposed width by intersecting unions of allowed center intervals. A contradiction survives any relabeling of bands at crossings.
+
+[BandWindows.lean](../additions/rigid-band-window/BandWindows.lean)
+
+<a id="odd-filling-screen"></a>
+
+## An odd filling flags a gap claim for a second look
+
+**Conditional result** · `odd-filling-screen` · [`NPC-PHYS-000000079`](../DISCOVERIES.md#npc-phys-000000079)
+
+The neutral primitive cell of ordered Mg₂Ni₃P has odd electron count. In ordinary time-reversal-symmetric spinful band theory with the same translations, it cannot support a fully filled isolated group of occupied bands at that filling.
+
+**Assumptions.** Use the ordered six-atom cell, charge neutrality, Kramers pairing and a band-insulator description. The structural comparison follows [Keimes and Mewis](https://doi.org/10.1515/znb-1992-1002).
+
+**Evidence.** The all-electron count is 2×12 + 3×28 + 15 = 123. The chosen valence count is 79. Both are odd, while the occupied rank at a time-reversal-invariant momentum must be even. The neutral and valence parity checks agreed across 59 prepared phases, including 26 odd cases. The integer step is odd_filling_obstruction in the band-window attachment.
+
+**Limits.** A magnetic state, cell enlargement, disorder, charge transfer or physics beyond the assumed independent bands changes the test. A small positive mesh gap alone cannot resolve the discrepancy.
+
+**Reuse.** Check the primitive cell and both electron counts before spending compute on a small numerical gap. Then inspect symmetry and occupations.
+
+<a id="rh-ge-neighbor-shells"></a>
+
+## A shorter Rh–Ge contact than Rh–Rh in an ordered rhombohedral model
+
+**Observation** · `rh-ge-neighbor-shells` · [`NPC-CHEM-000000004`](../DISCOVERIES.md#npc-chem-000000004)
+
+The relaxed Y₂Rh₃Ge cell has nearest Rh–Ge and Rh–Rh distances of approximately 2.52376 Å and 2.75626 Å respectively.
+
+**Assumptions.** Use the ordered PBEsol-v2 structure MC3D 17523 and the hexagonal setting. The calculation concerns the geometry of a specific relaxed cell.
+
+**Evidence.** Periodic image enumeration gave a = 5.51252 Å, c = 11.75305 Å and c/a = 2.13206. Three image ranges gave the same nearest distances. Compare the structure work by [Cenzual, Chabot and Parthé](https://www.sciencedirect.com/science/article/pii/0022459687900612) and the [MC3D collection](https://archive.materialscloud.org/records/szjaf-cfv74).
+
+**Limits.** Shared diffraction provenance is possible. Distances establish neither hybridization nor a transport mechanism.
+
+**Reuse.** When tracing the character of the Rh network, inspect Ge projections alongside Rh and check convergence of the periodic neighbor shell.
+
+<a id="nernst-cubic-degeneracy"></a>
+
+## Two transverse-response shapes agree through cubic order
+
+**Reusable method** · `nernst-cubic-degeneracy` · [`NPC-PHYS-000000080`](../DISCOVERIES.md#npc-phys-000000080)
+
+For a response a x/(1+r x²) + b tanh(x), the linear and cubic coefficients cannot distinguish a from b when r = 1/3. The fifth coefficient is then (5a+6b)/45.
+
+**Assumptions.** Normalize the field as x = B/B₀ and take r = (μB₀)². The two coefficients a and b are slopes with respect to x. The diagnostic uses the response form in [Chen et al., Eq. 1](https://arxiv.org/abs/2612.20398).
+
+**Evidence.** At the matching value the first two terms are (a+b)(x−x³/3). If two proposed fits differ in the linear and 45-times-fifth coefficients by at most e and h respectively, their slope differences are bounded by 6e+h and 5e+h. Taylor checks reproduced the coefficients. The attached Lean lemmas check the scaled integer identities and inequalities.
+
+**Limits.** The real linear bounds also follow by inverting the two-by-two coefficient matrix. These are deterministic coefficient bounds under exact matching. No experimental parameters or confidence intervals were inferred.
+
+**Reuse.** Reserve higher-field measurements to separate the shapes. A good low-field residual can coexist with large changes in the allocation of slope.
+
+[Transverse.lean](../additions/nernst-cubic-degeneracy/Transverse.lean)
+
+<a id="sheet-determinant-control"></a>
+
+## Two thicknesses test a common-scale transport explanation
+
+**Reusable method** · `sheet-determinant-control` · [`NPC-PHYS-000000081`](../DISCOVERIES.md#npc-phys-000000081)
+
+Let G(t) = tB+S be the vector of longitudinal and Hall sheet conductances. Then det(G(u),G(v)) = (u−v)det(B,S). A common multiplicative scale on a single vector gives zero determinant.
+
+**Assumptions.** Compare two distinct thicknesses at fixed temperature, orientation and field. Assume a thickness-independent bulk vector B and parallel sheet vector S. The control is motivated by [Chen et al.](https://arxiv.org/abs/2612.20417).
+
+**Evidence.** Bilinearity cancels the two same-vector terms. The two-channel and common-scale identities appear in the transverse proof. Exact synthetic tests used five thicknesses with both collinear and noncollinear sheet vectors. For independent measurement errors of variance v, subtracting a shared reference gives diagonal variance 2v and off-diagonal covariance v.
+
+**Limits.** A collinear extra channel is invisible to this test. A nonzero determinant alone cannot identify a surface state, and common-reference errors can distort slope uncertainty.
+
+**Reuse.** Check the determinant before fitting a decomposition. Carry the shared reference through the full covariance matrix.

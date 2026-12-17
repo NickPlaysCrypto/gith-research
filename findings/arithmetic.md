@@ -31,6 +31,10 @@
 - [A shared trace table for six quartic twists](#shared-quartic-trace-table)
 - [A one-coefficient test for a dyadic character](#dyadic-character-cutoff)
 - [Selecting one polynomial for many Witt-vector evaluations](#weighted-witt-selection)
+- [Which sparse odd weights escape every unit test?](#unit-sawtooth-support)
+- [A uniform cutoff for detecting asymmetry](#unit-sawtooth-cutoff)
+- [Two signed weights give an exact energy interval](#two-weight-energy-cone)
+- [An exact scalar optimum in a fermion correlation bound](#cayley-scalar-optimum)
 
 <a id="quartic-257"></a>
 
@@ -353,3 +357,73 @@ One nonzero polynomial can satisfy a family of linear constraints and retain a u
 **Limits.** The exponent is a guaranteed lower bound on divisibility. The constraints and level inequalities are hypotheses. This transfer gives no new proof of the abc conjecture.
 
 **Reuse.** Choose the support using a weighted dimension comparison before applying coefficient bounds. This keeps the polynomial independent of the later input.
+
+<a id="unit-sawtooth-support"></a>
+
+## Which sparse odd weights escape every unit test?
+
+**Lean source** · `unit-sawtooth-support` · [`NPC-MATH-000000097`](../DISCOVERIES.md#npc-math-000000097)
+
+For odd N, a nonzero odd complex weight supported on at most 16 units can escape every test exactly at N = 21 or 39. Both have minimum support 12. For even N with support at most eight the complete list is 14, 42, 78 with minimum six and 20, 24, 30, 60, 120 with minimum eight.
+
+**Assumptions.** Take N positive, G the units modulo N and B(x) the least residue divided by N minus 1/2, with B(0) = 0. Odd means W(−a) = −W(a). Require Σ W(a)B(am) = 0 over a in G for every m in G. Support counts both signs.
+
+**Evidence.** The attached proof reduces the infinite problem to an arithmetic sieve and verifies the finite cases using explicit witnesses and lower bounds. See Separation.odd_iff and Separation.even_iff. A fresh kernel comparison passed with no admissions on Lean 4.33.1 with Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. The 180 registered statements match the fidelity and independent SafeVerify reports. An exact arithmetic replay screened 3,168 divisors.
+
+**Limits.** The two support ceilings differ by parity. This does not classify all larger supports. Even weights disappear in every test by cancellation.
+
+**Reuse.** For a general weight, form W(a)−W(−a) before counting support. Outside the exceptions, a sufficiently sparse difference must vanish.
+
+[EM003g_Proof.lean](../additions/unit-sawtooth-support/EM003g_Proof.lean)
+
+<a id="unit-sawtooth-cutoff"></a>
+
+## A uniform cutoff for detecting asymmetry
+
+**Reusable method** · `unit-sawtooth-cutoff` · [`NPC-MATH-000000098`](../DISCOVERIES.md#npc-math-000000098)
+
+Suppose the first periodic Bernoulli tests vanish at all unit multipliers. If the difference W(a)−W(−a) is supported at most at n units, then N > (4n)! ((2n+1)ⁿ−1) forces W to be even.
+
+**Assumptions.** The modulus N is positive. The complex weight is on the units modulo N. The test sums W(a)B(am), where B is the least residue divided by N minus 1/2 away from zero, with B(0) = 0.
+
+**Evidence.** The character argument restricts a surviving odd component through a missing Euler factor. Finite Fourier inversion and a support estimate bound the order. See Uniform.uniform_all in the accompanying sparse-weight proof. The bound uses cutoff(2n).
+
+**Limits.** This sufficient cutoff grows rapidly. The smaller arithmetic sieve is more useful for finding the exceptional small supports. There is no conclusion that W itself vanishes.
+
+**Reuse.** Separate the parity obstruction first. Then use the order bound to replace an unbounded search with a finite one.
+
+<a id="two-weight-energy-cone"></a>
+
+## Two signed weights give an exact energy interval
+
+**Lean source** · `two-weight-energy-cone` · [`NPC-MATH-000000100`](../DISCOVERIES.md#npc-math-000000100)
+
+For real r < 0 < s, nonnegative x and y can satisfy x+y = E and x/r + y/s = H exactly when E ≥ max(rH,sH).
+
+**Assumptions.** The two weights are nonzero and the energy contributions may vary continuously. The lemma is purely algebraic.
+
+**Evidence.** The solution is x = −r(E−sH)/(s−r) and y = s(E−rH)/(s−r). Both directions and the example r = −2, s = 12, E = 19, H = 1 passed kernel and axiom checks on Lean 4.33.1 with Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+**Limits.** The proof assumes that both weights are available. It establishes no spectral or dynamical premise.
+
+**Reuse.** Use the two endpoints to construct a state at a prescribed moment. Check physical attainability and any observational constraints separately.
+
+[SignedWeights.lean](../additions/two-weight-energy-cone/SignedWeights.lean)
+
+<a id="cayley-scalar-optimum"></a>
+
+## An exact scalar optimum in a fermion correlation bound
+
+**Lean source** · `cayley-scalar-optimum` · [`NPC-MATH-000000101`](../DISCOVERIES.md#npc-math-000000101)
+
+For 0 ≤ y ≤ 1 the maximum over real k of ((1+yk)²−k²(1−y)²)/(1+k²) is y+√((1−y)²+y²). It lies between 1+y²/2 and 1+y.
+
+**Assumptions.** The scalar parameter y is twice a cross-block singular value in the intended Gaussian application. The attached proof assumes only its numerical range.
+
+**Evidence.** Put R = √((1−y)²+y²). The optimum occurs at k = y/(1−y+R). Clearing denominators leaves a nonnegative square that vanishes there. Five scalar lemmas passed fresh kernel and axiom checks on Lean 4.33.1 with Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+**Limits.** Only the scalar optimization is formalized here. The reduction from a fermionic trace norm requires additional matrix arguments.
+
+**Reuse.** For a proposed determinant witness, optimize each scalar factor exactly and preserve the equality parameter for testing a sharpness example.
+
+[Witness.lean](../additions/cayley-scalar-optimum/Witness.lean)

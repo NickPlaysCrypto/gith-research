@@ -19,6 +19,9 @@
 - [An exact conductance penalty for splitting two equal pairs](#series-pair-ratio)
 - [The placement of short bonds changes connectivity](#ladder-contact-test)
 - [A compression rule for one calibrated Fourier measurement](#preserve-filtered-statistic)
+- [A binary lower bound on the support of a rational kernel](#primitive-kernel-support)
+- [Why matching theorem headers can miss a Lean assembly change](#lean-elaboration-comparison)
+- [Identical bond marginals can give three different spanning probabilities](#correlated-path-control)
 
 <a id="reflection"></a>
 
@@ -223,3 +226,51 @@ A single complex number per frequency group suffices to preserve a specified lin
 **Limits.** A different query generally requires different compressed data. Projection cannot recover already discarded frequencies or overcome an unknown calibration. The numerical example is synthetic.
 
 **Reuse.** Calculate the target weighting before storing coarse bins. Validate on a noiseless pair that cancels in the unweighted average.
+
+<a id="primitive-kernel-support"></a>
+
+## A binary lower bound on the support of a rational kernel
+
+**Reusable method** · `primitive-kernel-support` · [`NPC-MATH-000000099`](../DISCOVERIES.md#npc-math-000000099)
+
+Suppose the systematic nullspace basis of a rational matrix, built using free coordinates, is integral. The minimum nonzero Hamming weight in the binary span of that basis bounds the minimum support of a complex null vector from below.
+
+**Assumptions.** Use a nontrivial kernel. The free rows of the basis matrix must form an identity block. Check integrality after eliminating over the rationals.
+
+**Evidence.** A complex dependence on selected columns gives a rational one by equality of ranks. Clear denominators and remove the common divisor. The resulting primitive vector has at least one odd entry. Its free coordinates express it integrally in the systematic basis, so reduction gives a nonzero binary word supported on the same or fewer coordinates. Replaying 13 unit-test matrices reproduced the matching witness sizes.
+
+**Limits.** Reducing the original matrix can enlarge its kernel. For example, (2,2) reduces to a zero row, while its rational kernel has minimum support two. Equality requires an additional upper witness.
+
+**Reuse.** Enumerate the reduced basis span, then produce a rational witness of that weight. This can be much smaller than searching over column subsets.
+
+<a id="lean-elaboration-comparison"></a>
+
+## Why matching theorem headers can miss a Lean assembly change
+
+**Reusable method** · `lean-elaboration-comparison` · [`NPC-CS-000000009`](../DISCOVERIES.md#npc-cs-000000009)
+
+Combining Lean modules can change the compiled constants used inside public definitions even when all theorem types match. Local notation can also introduce module-specific private declarations.
+
+**Assumptions.** The two cases arose when converting separate modules to standalone statements and proofs under Lean 4.33.1. The target definitions were frozen before checking each version.
+
+**Evidence.** In one assembly all 404 headers and axiom probes agreed. A comparison of compiled definition bodies found a generated case matcher shared with a private recursion. Separating one branch restored agreement. In a second case expanding local notation removed a mismatch involving 11 private declarations. Pairwise comparisons retained 680 theorem types and 412 public definitions. Both revised packages have independent kernel receipts.
+
+**Limits.** Generated names depend on toolchain and elaboration order. A mismatch alone does not establish a mathematical difference. Comparing names alone also cannot establish proof validity.
+
+**Reuse.** Keep the rejected pair. Compare the referenced constants in each public value, then compare elaborated types and definitions on a versioned replacement and rerun both kernel checks.
+
+<a id="correlated-path-control"></a>
+
+## Identical bond marginals can give three different spanning probabilities
+
+**Reusable method** · `correlated-path-control` · [`NPC-ENG-000000004`](../DISCOVERIES.md#npc-eng-000000004)
+
+Two parallel paths of two series edges each have spanning probability 7/16, 3/4 or zero with exactly the same one-edge opening probabilities.
+
+**Assumptions.** Paths are independent. Within each path the two fair binary edges are independent, identical or complementary respectively. Open edges have unit conductance. Closed edges disconnect the path.
+
+**Evidence.** One path conducts with probability p equal to 1/4, 1/2 or zero. Thus the spanning probability is 1−(1−p)² and the mean conductance is p. Exhaustive enumeration reproduced all three pairs. This extends the placement control in NPC-MATH-000000093. A [silver-network study](https://doi.org/10.1039/D5MH02328A) motivates distinguishing contact connectivity from optical coverage.
+
+**Limits.** The network is synthetic. No numerical critical threshold transfers from this example to a material.
+
+**Reuse.** Compare joint edge frequencies and path connectivity even when all marginal availability estimates agree.

@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.16.1",
+  "edition": "2026.12.17",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -2031,8 +2031,288 @@
       "artifact": "additions/petz-contraction/petz-contraction.pdf",
       "page": "findings/spectra.md#petz-contraction",
       "npc_id": "NPC-PHYS-000000061"
+    },
+    {
+      "id": "unit-sawtooth-support",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Which sparse odd weights escape every unit test?",
+      "claim": "For odd N, a nonzero odd complex weight supported on at most 16 units can escape every test exactly at N = 21 or 39. Both have minimum support 12. For even N with support at most eight the complete list is 14, 42, 78 with minimum six and 20, 24, 30, 60, 120 with minimum eight.",
+      "artifact": "additions/unit-sawtooth-support/EM003g_Proof.lean",
+      "page": "findings/arithmetic.md#unit-sawtooth-support",
+      "npc_id": "NPC-MATH-000000097"
+    },
+    {
+      "id": "unit-sawtooth-cutoff",
+      "section": "arithmetic",
+      "status": "method",
+      "title": "A uniform cutoff for detecting asymmetry",
+      "claim": "Suppose the first periodic Bernoulli tests vanish at all unit multipliers. If the difference W(a)−W(−a) is supported at most at n units, then N > (4n)! ((2n+1)ⁿ−1) forces W to be even.",
+      "artifact": "findings/arithmetic.md#unit-sawtooth-cutoff",
+      "page": "findings/arithmetic.md#unit-sawtooth-cutoff",
+      "npc_id": "NPC-MATH-000000098"
+    },
+    {
+      "id": "primitive-kernel-support",
+      "section": "methods",
+      "status": "method",
+      "title": "A binary lower bound on the support of a rational kernel",
+      "claim": "Suppose the systematic nullspace basis of a rational matrix, built using free coordinates, is integral. The minimum nonzero Hamming weight in the binary span of that basis bounds the minimum support of a complex null vector from below.",
+      "artifact": "findings/methods.md#primitive-kernel-support",
+      "page": "findings/methods.md#primitive-kernel-support",
+      "npc_id": "NPC-MATH-000000099"
+    },
+    {
+      "id": "lean-elaboration-comparison",
+      "section": "methods",
+      "status": "method",
+      "title": "Why matching theorem headers can miss a Lean assembly change",
+      "claim": "Combining Lean modules can change the compiled constants used inside public definitions even when all theorem types match. Local notation can also introduce module-specific private declarations.",
+      "artifact": "findings/methods.md#lean-elaboration-comparison",
+      "page": "findings/methods.md#lean-elaboration-comparison",
+      "npc_id": "NPC-CS-000000009"
+    },
+    {
+      "id": "intrinsic-curl-graph",
+      "section": "spectra",
+      "status": "reported",
+      "title": "From a quaternion frame to the closed Hodge curl operator",
+      "claim": "Reading a smooth one-form on the three descended axes sends its Hodge curl to the frame curl. The resulting isometry identifies the full closed graphs, including their operator domains.",
+      "artifact": "findings/spectra.md#intrinsic-curl-graph",
+      "page": "findings/spectra.md#intrinsic-curl-graph",
+      "npc_id": "NPC-PHYS-000000062"
+    },
+    {
+      "id": "weak-laplacian-domain",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Recovering the domain of the curl square from weak tests",
+      "claim": "On the coexact subspace the positive weak coderivative applied to the exterior derivative has the same graph as the square of closed curl. Smooth coexact fields form a core for the square.",
+      "artifact": "findings/spectra.md#weak-laplacian-domain",
+      "page": "findings/spectra.md#weak-laplacian-domain",
+      "npc_id": "NPC-PHYS-000000063"
+    },
+    {
+      "id": "unsigned-ranks-mod-five",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Five is the smallest modulus that identifies every encoded left action",
+      "claim": "For the encoded left actions, unsigned curl multiplicities reduced modulo five distinguish all group parameters. Every smaller positive modulus admits a collision.",
+      "artifact": "findings/spectra.md#unsigned-ranks-mod-five",
+      "page": "findings/spectra.md#unsigned-ranks-mod-five",
+      "npc_id": "NPC-PHYS-000000064"
+    },
+    {
+      "id": "two-weight-energy-cone",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "Two signed weights give an exact energy interval",
+      "claim": "For real r < 0 < s, nonnegative x and y can satisfy x+y = E and x/r + y/s = H exactly when E ≥ max(rH,sH).",
+      "artifact": "additions/two-weight-energy-cone/SignedWeights.lean",
+      "page": "findings/arithmetic.md#two-weight-energy-cone",
+      "npc_id": "NPC-MATH-000000100"
+    },
+    {
+      "id": "maxwell-fixed-helicity",
+      "section": "spectra",
+      "status": "reported",
+      "title": "A discrete Maxwell spectrum allows continuously variable energy",
+      "claim": "On the unit round Poincaré quotient the exact energy range of strong source-free solutions at inverse-curl helicity H is E ≥ max(−2H,12H). The least positive common period is π at unit speed.",
+      "artifact": "findings/spectra.md#maxwell-fixed-helicity",
+      "page": "findings/spectra.md#maxwell-fixed-helicity",
+      "npc_id": "NPC-PHYS-000000065"
+    },
+    {
+      "id": "maxwell-unseen-energy",
+      "section": "spectra",
+      "status": "reported",
+      "title": "What a finite linear instrument can miss for all time",
+      "claim": "For m channels, let r < 0 < s be the nearest frequencies to zero on each side whose multiplicity exceeds m. Every such instrument misses some strong solution of energy E and helicity H throughout its evolution exactly when E ≥ max(rH,sH).",
+      "artifact": "findings/spectra.md#maxwell-unseen-energy",
+      "page": "findings/spectra.md#maxwell-unseen-energy",
+      "npc_id": "NPC-PHYS-000000066"
+    },
+    {
+      "id": "maxwell-first-band-readout",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Exactly 23 complex channels recover the first five signed frequencies",
+      "claim": "Continuous observation through a fixed complex linear map over one period determines every state supported on the five specified frequencies exactly when one can choose at least 23 complex output channels.",
+      "artifact": "findings/spectra.md#maxwell-first-band-readout",
+      "page": "findings/spectra.md#maxwell-first-band-readout",
+      "npc_id": "NPC-PHYS-000000067"
+    },
+    {
+      "id": "maxwell-four-snapshots",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "Four snapshots suffice with 23 complex channels on the first band",
+      "claim": "For the same five frequencies, recovery by some fixed linear map with m complex outputs at n prescribed equally spaced times kπ/23, 0 ≤ k < n, is possible exactly when m ≥ 23 and mn ≥ 71. In particular the minimum at 23 outputs is four snapshots.",
+      "artifact": "additions/maxwell-four-snapshots/BandRouting.lean",
+      "page": "findings/spectra.md#maxwell-four-snapshots",
+      "npc_id": "NPC-PHYS-000000068"
+    },
+    {
+      "id": "klein-threshold-readout",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Thirty ideal threshold values recover the Klein coefficients",
+      "claim": "Let Lₘ be the least energy at helicity −1 that every m-channel real linear instrument can miss, allowing a different solution for each instrument. For t = j modulo 30, the degree-2j invariant dimension equals floor(j/30) plus one if L at budget 2t+1 equals 2t+2, and equals floor(j/30) otherwise.",
+      "artifact": "findings/spectra.md#klein-threshold-readout",
+      "page": "findings/spectra.md#klein-threshold-readout",
+      "npc_id": "NPC-PHYS-000000069"
+    },
+    {
+      "id": "threshold-bias-blocks",
+      "section": "spectra",
+      "status": "reported",
+      "title": "A six-value distribution for the difference of observation thresholds",
+      "claim": "Subtract the least invisible energy at helicity −1 from the corresponding energy at +1. As the number of channels varies, this difference takes only −2, 0, 2, 4, 6 and 10. Its sum on the first block is 110 and on every subsequent block is 122.",
+      "artifact": "additions/threshold-bias-blocks/Counting.md",
+      "page": "findings/spectra.md#threshold-bias-blocks",
+      "npc_id": "NPC-PHYS-000000070"
+    },
+    {
+      "id": "even-frequency-time-filter",
+      "section": "spectra",
+      "status": "method",
+      "title": "Exact time filters on an even frequency lattice",
+      "claim": "For a self-adjoint operator C supported on nonzero even integer frequencies, averaging cos(t(C+2I)) over the interval [−π/2,π/2] projects onto frequency −2. Integrating sin(tC) against sign(t)/2−t/π on that interval gives the inverse of C.",
+      "artifact": "findings/spectra.md#even-frequency-time-filter",
+      "page": "findings/spectra.md#even-frequency-time-filter",
+      "npc_id": "NPC-PHYS-000000071"
+    },
+    {
+      "id": "cayley-scalar-optimum",
+      "section": "arithmetic",
+      "status": "formal",
+      "title": "An exact scalar optimum in a fermion correlation bound",
+      "claim": "For 0 ≤ y ≤ 1 the maximum over real k of ((1+yk)²−k²(1−y)²)/(1+k²) is y+√((1−y)²+y²). It lies between 1+y²/2 and 1+y.",
+      "artifact": "additions/cayley-scalar-optimum/Witness.lean",
+      "page": "findings/arithmetic.md#cayley-scalar-optimum",
+      "npc_id": "NPC-MATH-000000101"
+    },
+    {
+      "id": "fermion-cross-block-interval",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A proposed sharp interval for fermionic logarithmic negativity",
+      "claim": "For fixed yⱼ equal to twice the singular values of the cross block of the one-particle correlation matrix, the proposed lower bound is Σ log(yⱼ+√((1−yⱼ)²+yⱼ²)) and the proposed upper bound is Σ log(1+yⱼ). Both bounds have explicit equality families.",
+      "artifact": "findings/spectra.md#fermion-cross-block-interval",
+      "page": "findings/spectra.md#fermion-cross-block-interval",
+      "npc_id": "NPC-PHYS-000000072"
+    },
+    {
+      "id": "biased-damping-coefficient",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A proposed contraction formula for a biased qubit bath",
+      "claim": "Write a = 1−γ and t = |2ν−1| for damping γ and equilibrium population ν. For an extreme Petz metric indexed by 0 ≤ s ≤ 1, put u = (1−s)/(1+s). The proposed squared contraction coefficient is 1−2γ/(γ+√(γ²+4a/(1−u²t²))).",
+      "artifact": "findings/spectra.md#biased-damping-coefficient",
+      "page": "findings/spectra.md#biased-damping-coefficient",
+      "npc_id": "NPC-PHYS-000000073"
+    },
+    {
+      "id": "axis-restriction-fails",
+      "section": "spectra",
+      "status": "negative",
+      "title": "An off-axis tangent beats every axial test",
+      "claim": "In the specified qubit model every axial input gives a squared tangent ratio at most 1/2. The input (1/10,0,39/40) with tangent (3,0,−1) gives a ratio above 0.51206.",
+      "artifact": "additions/axis-restriction-fails/Axial.lean",
+      "page": "findings/spectra.md#axis-restriction-fails",
+      "npc_id": "NPC-PHYS-000000074"
+    },
+    {
+      "id": "flagged-mode-information",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "Remembering erasure flags changes local contraction",
+      "claim": "For a single refreshed excitation with random cumulative survival fraction Z, write q = E[Z] and w = E[√Z]. The proposed right logarithmic derivative contraction is w²/q after averaging histories and Pr(Z>0) when the history is retained.",
+      "artifact": "findings/spectra.md#flagged-mode-information",
+      "page": "findings/spectra.md#flagged-mode-information",
+      "npc_id": "NPC-PHYS-000000075"
+    },
+    {
+      "id": "passive-erasure-width",
+      "section": "spectra",
+      "status": "conjecture",
+      "title": "A passive three-round memory needs between 11 and 13 carriers under proposed bounds",
+      "claim": "For one qubit held through three independent half-erasure rounds with no intermediate recovery, the proposed minimum width for full diamond distance strictly below one lies between 11 and 13.",
+      "artifact": "findings/spectra.md#passive-erasure-width",
+      "page": "findings/spectra.md#passive-erasure-width",
+      "npc_id": "NPC-PHYS-000000076"
+    },
+    {
+      "id": "kagome-coordinate-screen",
+      "section": "spectra",
+      "status": "observation",
+      "title": "A network signature can outlive a whole-cell comparison",
+      "claim": "Of 128 additional structural candidates with the selected kagome signature, 57 had a verified whole-cell counterpart across the two structure collections. One of these was the CoSn control, leaving 56 pilot inputs.",
+      "artifact": "findings/spectra.md#kagome-coordinate-screen",
+      "page": "findings/spectra.md#kagome-coordinate-screen",
+      "npc_id": "NPC-PHYS-000000077"
+    },
+    {
+      "id": "rigid-band-window",
+      "section": "spectra",
+      "status": "negative",
+      "title": "A rigid reference shift still leaves seven pilot spectra outside the target window",
+      "claim": "Even allowing a rigid chemical potential shift up to 0.02 Ry in either direction, the smallest feasible enclosing interval in seven frozen spinor pilots was 142.32 meV. The target was at most 50 meV wide.",
+      "artifact": "additions/rigid-band-window/BandWindows.lean",
+      "page": "findings/spectra.md#rigid-band-window",
+      "npc_id": "NPC-PHYS-000000078"
+    },
+    {
+      "id": "odd-filling-screen",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "An odd filling flags a gap claim for a second look",
+      "claim": "The neutral primitive cell of ordered Mg₂Ni₃P has odd electron count. In ordinary time-reversal-symmetric spinful band theory with the same translations, it cannot support a fully filled isolated group of occupied bands at that filling.",
+      "artifact": "findings/spectra.md#odd-filling-screen",
+      "page": "findings/spectra.md#odd-filling-screen",
+      "npc_id": "NPC-PHYS-000000079"
+    },
+    {
+      "id": "rh-ge-neighbor-shells",
+      "section": "spectra",
+      "status": "observation",
+      "title": "A shorter Rh–Ge contact than Rh–Rh in an ordered rhombohedral model",
+      "claim": "The relaxed Y₂Rh₃Ge cell has nearest Rh–Ge and Rh–Rh distances of approximately 2.52376 Å and 2.75626 Å respectively.",
+      "artifact": "findings/spectra.md#rh-ge-neighbor-shells",
+      "page": "findings/spectra.md#rh-ge-neighbor-shells",
+      "npc_id": "NPC-CHEM-000000004"
+    },
+    {
+      "id": "nernst-cubic-degeneracy",
+      "section": "spectra",
+      "status": "method",
+      "title": "Two transverse-response shapes agree through cubic order",
+      "claim": "For a response a x/(1+r x²) + b tanh(x), the linear and cubic coefficients cannot distinguish a from b when r = 1/3. The fifth coefficient is then (5a+6b)/45.",
+      "artifact": "additions/nernst-cubic-degeneracy/Transverse.lean",
+      "page": "findings/spectra.md#nernst-cubic-degeneracy",
+      "npc_id": "NPC-PHYS-000000080"
+    },
+    {
+      "id": "sheet-determinant-control",
+      "section": "spectra",
+      "status": "method",
+      "title": "Two thicknesses test a common-scale transport explanation",
+      "claim": "Let G(t) = tB+S be the vector of longitudinal and Hall sheet conductances. Then det(G(u),G(v)) = (u−v)det(B,S). A common multiplicative scale on a single vector gives zero determinant.",
+      "artifact": "findings/spectra.md#sheet-determinant-control",
+      "page": "findings/spectra.md#sheet-determinant-control",
+      "npc_id": "NPC-PHYS-000000081"
+    },
+    {
+      "id": "correlated-path-control",
+      "section": "methods",
+      "status": "method",
+      "title": "Identical bond marginals can give three different spanning probabilities",
+      "claim": "Two parallel paths of two series edges each have spanning probability 7/16, 3/4 or zero with exactly the same one-edge opening probabilities.",
+      "artifact": "findings/methods.md#correlated-path-control",
+      "page": "findings/methods.md#correlated-path-control",
+      "npc_id": "NPC-ENG-000000004"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 23842
+  "display_nonce": 67119
 }

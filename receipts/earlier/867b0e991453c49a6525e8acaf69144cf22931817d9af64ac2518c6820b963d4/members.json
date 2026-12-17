@@ -1,0 +1,25 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "a84baaa2d9381f7d027f46b5d5510c753b21de23c28200f2b379152fbaccd1bb",
+        "event.json": "86e9955aa44d780353b3483caf033c782fe69d85fa4df1136c6227340fae66b3"
+      },
+      "id": "86e9955aa44d780353b3483caf033c782fe69d85fa4df1136c6227340fae66b3",
+      "index": 2,
+      "salt": "e43319e2640a80c91622e73337256c3042f0401b8737f375710fcce964d03e81",
+      "size": 16,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "8ca48adccca216898bceea19719ec0681006f356b300e8f0d23991645b883c19",
+      "d91459804485ff5f79a08d4ac8d919f99a6476fce36d255c17a5b66bc7c17b58",
+      "e77f67a775349f767966450922213ab6e83a76f6485ac1598cf37efb75ae318f",
+      "a539a56b5862af4427cb7fede11242b07a32c1e063fb071ce97d75500b544d81"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/unit-sawtooth-support/EM003g_Proof.lean"
+    }
+  }
+]

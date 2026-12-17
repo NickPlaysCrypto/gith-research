@@ -91,6 +91,10 @@
     "root": "ce7b6334251d455b513a6893e224fccb007a0e18fba14c7eb7108a2999e0db7d",
     "existed_by_utc": "2026-12-14T19:20:30+00:00"
   },
+  "additions/unit-sawtooth-support/EM003g_Proof.lean": {
+    "root": "867b0e991453c49a6525e8acaf69144cf22931817d9af64ac2518c6820b963d4",
+    "existed_by_utc": "2026-12-16T20:22:23+00:00"
+  },
   "additions/ward-zero-crossing/Ward.lean": {
     "root": "2686c94d3ff1abd8d9dee411156ed5b45617392ef59d7ccbe59c0b861afe952c",
     "existed_by_utc": "2026-12-15T23:37:25+00:00"
