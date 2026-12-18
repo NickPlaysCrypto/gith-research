@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.17",
+  "edition": "2026.12.18",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -2311,8 +2311,168 @@
       "artifact": "findings/methods.md#correlated-path-control",
       "page": "findings/methods.md#correlated-path-control",
       "npc_id": "NPC-ENG-000000004"
+    },
+    {
+      "id": "eight-block-limit",
+      "section": "testing",
+      "status": "negative",
+      "title": "Eight short signed blocks cannot reach degree 83 in the search",
+      "claim": "The greatest flat degree found was 82 when at least eight rows repeat or alternate blocks of total length at most 34. The ninth row may have arbitrary signs.",
+      "artifact": "additions/eight-block-limit/Enumeration.md",
+      "page": "findings/testing.md#eight-block-limit",
+      "npc_id": "NPC-MATH-000000102"
+    },
+    {
+      "id": "fixed-sixty-tail",
+      "section": "testing",
+      "status": "negative",
+      "title": "The degree-112 witness cannot be extended by changing only later signs",
+      "claim": "Keeping all nine signed rows from NPC-MATH-000000072 fixed through degree 60 gives 8,241 flat prefixes at degree 112 and none at 113 in the enumeration.",
+      "artifact": "findings/testing.md#fixed-sixty-tail",
+      "page": "findings/testing.md#fixed-sixty-tail",
+      "npc_id": "NPC-MATH-000000103"
+    },
+    {
+      "id": "tail-degree-budget",
+      "section": "methods",
+      "status": "method",
+      "title": "A degree bound reduces a continuation search to pairs of tails",
+      "claim": "If every unknown tail starts after degree d, terms involving three or more tails vanish through any horizon h below 3(d+1).",
+      "artifact": "additions/tail-degree-budget/SignedTail.lean",
+      "page": "findings/methods.md#tail-degree-budget",
+      "npc_id": "NPC-MATH-000000104"
+    },
+    {
+      "id": "spin-overlap-triples",
+      "section": "methods",
+      "status": "formal",
+      "title": "Identical pair histograms allow three distinct triple scores",
+      "claim": "The same row sums, site populations and pairwise overlap histogram permit mean triple scores 0, 1 and 3/2. These are the only possibilities under the stated constraints.",
+      "artifact": "additions/spin-overlap-triples/SpinWitnesses.lean",
+      "page": "findings/methods.md#spin-overlap-triples",
+      "npc_id": "NPC-MATH-000000105"
+    },
+    {
+      "id": "spin-overlap-census",
+      "section": "methods",
+      "status": "observation",
+      "title": "How often the zero triple score occurs under fixed margins",
+      "claim": "Among 96,163,200 labelled arrays meeting the specified constraints, 14,152,320 have zero mean triple score. The conditional fraction is 39/265.",
+      "artifact": "additions/spin-overlap-census/Census.md",
+      "page": "findings/methods.md#spin-overlap-census",
+      "npc_id": "NPC-MATH-000000106"
+    },
+    {
+      "id": "cubic-drive-alias",
+      "section": "spectra",
+      "status": "method",
+      "title": "One complex third harmonic can hide two different instantaneous terms",
+      "claim": "The two parameter triples (a,b,x) = (2,1,1) and (5/2,3/2,2) both give the normalized response 2−i at the base drive. At twice the drive they give 7/5−4i/5 and 28/17−10i/17.",
+      "artifact": "findings/spectra.md#cubic-drive-alias",
+      "page": "findings/spectra.md#cubic-drive-alias",
+      "npc_id": "NPC-PHYS-000000082"
+    },
+    {
+      "id": "two-drive-consistency",
+      "section": "methods",
+      "status": "formal",
+      "title": "An exact consistency test for a real offset and one relaxation pole",
+      "claim": "Two complex readings u+i v and w+i k z fit Z(n) = b+a/(1+i n x) at n = 1 and k, with real a,b and x > 0, exactly when (z−v)/(u−w) > 0 and (u−w)² = (z−v)(v−k²z).",
+      "artifact": "additions/two-drive-consistency/TwoDrive.lean",
+      "page": "findings/methods.md#two-drive-consistency",
+      "npc_id": "NPC-MATH-000000107"
+    },
+    {
+      "id": "grid-contact-counts",
+      "section": "methods",
+      "status": "observation",
+      "title": "Equal site counts can hide different contact paths",
+      "claim": "On a 3 × 3 square grid, only 3 of 84 placements with three occupied sites connect the left and right edges. With six occupied sites, 67 of 84 connect.",
+      "artifact": "findings/methods.md#grid-contact-counts",
+      "page": "findings/methods.md#grid-contact-counts",
+      "npc_id": "NPC-ENG-000000005"
+    },
+    {
+      "id": "pressure-gap-comparison",
+      "section": "spectra",
+      "status": "reported",
+      "title": "Two pressure maxima in Y₅Rh₆Sn₁₈ leave the gap question open",
+      "claim": "Two transport studies place a maximum near 7–8 GPa. Their reported peak coordinates differ by 0.49 GPa and 0.24 K. That comparison cannot determine the superconducting gap symmetry.",
+      "artifact": "findings/spectra.md#pressure-gap-comparison",
+      "page": "findings/spectra.md#pressure-gap-comparison",
+      "npc_id": "NPC-PHYS-000000083"
+    },
+    {
+      "id": "yttrium-rhodium-window",
+      "section": "spectra",
+      "status": "negative",
+      "title": "Two sampled momenta exclude a 50 meV window in the Y₂Rh₃Ge pilot",
+      "claim": "The minimum enclosing width across ten sampled basal entries is 958.10793 meV, even allowing a different state at every point. The Γ and M spectra alone impose this width to the displayed precision.",
+      "artifact": "additions/yttrium-rhodium-window/BandShift.lean",
+      "page": "findings/spectra.md#yttrium-rhodium-window",
+      "npc_id": "NPC-PHYS-000000084"
+    },
+    {
+      "id": "rhodium-doublet-projections",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Only one of three near-reference doublets has majority Rh weight",
+      "claim": "Three of ten sampled basal entries have states within 75 meV of the reference in the Y₂Rh₃Ge pilot. Each contains one doublet. Only the doublet near +33.30 meV permits more than half the norm on Rh in the chosen projection basis.",
+      "artifact": "findings/spectra.md#rhodium-doublet-projections",
+      "page": "findings/spectra.md#rhodium-doublet-projections",
+      "npc_id": "NPC-PHYS-000000085"
+    },
+    {
+      "id": "seeded-moment-sensitivity",
+      "section": "spectra",
+      "status": "observation",
+      "title": "A uniform magnetic seed leaves a small moment in Y₂Rh₃Ge",
+      "claim": "The seeded calculation ended at 0.00627 μB per primitive cell and 0.146 meV per cell above the unseeded energy.",
+      "artifact": "findings/spectra.md#seeded-moment-sensitivity",
+      "page": "findings/spectra.md#seeded-moment-sensitivity",
+      "npc_id": "NPC-PHYS-000000086"
+    },
+    {
+      "id": "coupled-block-zero",
+      "section": "spectra",
+      "status": "negative",
+      "title": "Dropping an interband term hides two zero levels",
+      "claim": "At (x,m,d) = (3,5,4), the coupled four-level model has two zero eigenvalues. Removing the off-diagonal coupling leaves every level at least two units from zero.",
+      "artifact": "additions/coupled-block-zero/BlockDeterminant.lean",
+      "page": "findings/spectra.md#coupled-block-zero",
+      "npc_id": "NPC-PHYS-000000087"
+    },
+    {
+      "id": "balanced-port-control",
+      "section": "spectra",
+      "status": "method",
+      "title": "An unchanged total can conceal complete redistribution between ports",
+      "claim": "A balanced two-port combiner sends equal input intensities to opposite output ports when the relative phase changes from zero to π. An equal mixture of those inputs gives half the intensity at each port. The total is one in all three cases.",
+      "artifact": "findings/spectra.md#balanced-port-control",
+      "page": "findings/spectra.md#balanced-port-control",
+      "npc_id": "NPC-PHYS-000000088"
+    },
+    {
+      "id": "integer-vacancy-cell",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "Exact decimal occupancies force a large integer cell",
+      "claim": "If the ratios GdGa₀.₃₂Ge₁.₃₉ are taken as exact counts per Gd, the smallest positive integer realization has 100 Gd, 32 Ga and 139 Ge atoms. Assuming two framework sites per Gd leaves 29 vacancies.",
+      "artifact": "additions/integer-vacancy-cell/CellSize.lean",
+      "page": "findings/spectra.md#integer-vacancy-cell",
+      "npc_id": "NPC-CHEM-000000005"
+    },
+    {
+      "id": "palladium-contact-order",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Two choices of lattice axes preserve the shorter Pd–Ge contact",
+      "claim": "In the ordered Ca₂Pd₃Ge model the closest Pd–Ge distance is shorter than the closest Pd–Pd distance with either the relaxed or the reported experimental lattice axes.",
+      "artifact": "findings/spectra.md#palladium-contact-order",
+      "page": "findings/spectra.md#palladium-contact-order",
+      "npc_id": "NPC-CHEM-000000006"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 67119
+  "display_nonce": 4405
 }

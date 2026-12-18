@@ -22,6 +22,11 @@
 - [A binary lower bound on the support of a rational kernel](#primitive-kernel-support)
 - [Why matching theorem headers can miss a Lean assembly change](#lean-elaboration-comparison)
 - [Identical bond marginals can give three different spanning probabilities](#correlated-path-control)
+- [A degree bound reduces a continuation search to pairs of tails](#tail-degree-budget)
+- [Identical pair histograms allow three distinct triple scores](#spin-overlap-triples)
+- [How often the zero triple score occurs under fixed margins](#spin-overlap-census)
+- [An exact consistency test for a real offset and one relaxation pole](#two-drive-consistency)
+- [Equal site counts can hide different contact paths](#grid-contact-counts)
 
 <a id="reflection"></a>
 
@@ -274,3 +279,91 @@ Two parallel paths of two series edges each have spanning probability 7/16, 3/4 
 **Limits.** The network is synthetic. No numerical critical threshold transfers from this example to a material.
 
 **Reuse.** Compare joint edge frequencies and path connectivity even when all marginal availability estimates agree.
+
+<a id="tail-degree-budget"></a>
+
+## A degree bound reduces a continuation search to pairs of tails
+
+**Reusable method** · `tail-degree-budget` · [`NPC-MATH-000000104`](../DISCOVERIES.md#npc-math-000000104)
+
+If every unknown tail starts after degree d, terms involving three or more tails vanish through any horizon h below 3(d+1).
+
+**Assumptions.** Use ordinary formal power series in nonnegative powers. Decompose each factor into its known polynomial through d and a tail. No analytic convergence is required.
+
+**Evidence.** Every term containing three tail factors has degree at least 3(d+1). For d = 60 the first possible such degree is 183. The nine-factor replay through 126 used the fixed product, nine single-tail terms and 36 pairs. SignedTail.three_fresh and two arithmetic lemmas for the block-cost bound passed kernel and axiom checks.
+
+**Limits.** The formal statements cover natural-number inequalities. Power-series bookkeeping and search completeness are separate. At the endpoint 3(d+1) a third-order term can contribute.
+
+**Reuse.** Precompute each fixed product with one or two factors omitted. For unequal cutoffs, compare the sum of the three earliest possible fresh degrees with the horizon.
+
+[SignedTail.lean](../additions/tail-degree-budget/SignedTail.lean)
+
+<a id="spin-overlap-triples"></a>
+
+## Identical pair histograms allow three distinct triple scores
+
+**Lean source** · `spin-overlap-triples` · [`NPC-MATH-000000105`](../DISCOVERIES.md#npc-math-000000105)
+
+The same row sums, site populations and pairwise overlap histogram permit mean triple scores 0, 1 and 3/2. These are the only possibilities under the stated constraints.
+
+**Assumptions.** Use four labelled rows of 15 bits, eight ones per row and column sums 1 twice, 2 nine times and 3 four times in that order. Of the six Hamming distances h, three are 8 and three are 10. Define distance as 1−|15−2h|/15. For each triple divide the largest minus middle distance by the population standard deviation across all six pairs. Average over the four triples.
+
+**Evidence.** Distances are 10/15 and 14/15 with standard deviation 2/15. A triple scores two precisely when two of its three pairs are short. The three short edges form a triangle, a path or a star. The Lean witnesses check all row, column and Hamming constraints and scaled gap sums 0, 8 and 12. ShortPairs.three_short limits the number of contributing triples to 0, 2 or 3. All four theorems passed kernel and axiom checks.
+
+**Limits.** The normalization step is written arithmetic. These synthetic witnesses do not estimate any experimental score. The motivation is the labelled triple analysis of [Atri Schuller et al.](https://arxiv.org/abs/2612.29433v1).
+
+**Reuse.** Keep replica identifiers when storing overlaps. Repeating every column equally often preserves normalized distances and produces examples at larger sizes.
+
+[SpinWitnesses.lean](../additions/spin-overlap-triples/SpinWitnesses.lean) · [ShortPairs.lean](../additions/spin-overlap-triples/ShortPairs.lean)
+
+<a id="spin-overlap-census"></a>
+
+## How often the zero triple score occurs under fixed margins
+
+**Observation** · `spin-overlap-census` · [`NPC-MATH-000000106`](../DISCOVERIES.md#npc-math-000000106)
+
+Among 96,163,200 labelled arrays meeting the specified constraints, 14,152,320 have zero mean triple score. The conditional fraction is 39/265.
+
+**Assumptions.** Use four labelled rows of 15 bits, eight ones per row and column sums 1 twice, 2 nine times and 3 four times in that order. Of the six Hamming distances h, three are 8 and three are 10. Choose uniformly over these arrays. With distance 1−|15−2h|/15, give a triple two points for a unique longest edge and zero otherwise. Average across the four triples.
+
+**Evidence.** The other bins contain 63,141,120 arrays with mean 1 and 18,869,760 with mean 3/2. A multiset enumeration and a reconstruction from pair intersections agreed bin by bin. Replaying both and independently summing multinomial weights reproduced all three counts.
+
+**Limits.** This probability depends on the chosen conditioning and uniform sampling. It is not a significance level for data from a spin experiment. The finite witness proofs do not certify the census.
+
+**Reuse.** To preserve site biases in a small reference ensemble, condition on column sums. Recover the numbers of each column type from the prescribed row intersections before assigning site labels.
+
+[Census.md](../additions/spin-overlap-census/Census.md)
+
+<a id="two-drive-consistency"></a>
+
+## An exact consistency test for a real offset and one relaxation pole
+
+**Lean source** · `two-drive-consistency` · [`NPC-MATH-000000107`](../DISCOVERIES.md#npc-math-000000107)
+
+Two complex readings u+i v and w+i k z fit Z(n) = b+a/(1+i n x) at n = 1 and k, with real a,b and x > 0, exactly when (z−v)/(u−w) > 0 and (u−w)² = (z−v)(v−k²z).
+
+**Assumptions.** Assume k > 1, u ≠ w and v ≠ z. Divide the second imaginary part by k to obtain z. All inputs are exact real numbers.
+
+**Evidence.** Clearing the denominators gives v = −x(u−b), z = −x(w−b) and a = u−b−xv = w−b−k²xz. Subtraction gives x = (z−v)/(u−w), then b = (vw−zu)/(v−z). Conversely the residual equality makes both expressions for a agree. Five theorems, including TwoDrive.consistent and TwoDrive.recover, passed kernel and axiom checks on Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Exact tests recovered 1,080 triples across three frequency ratios and predicted the response at ratio five.
+
+**Limits.** Lean proves the real equations after clearing denominators. The complex interpretation is algebraic. The exact test does not address noise, small denominators or the degenerate zero-amplitude case. Agreement at two drives cannot exclude every more complicated model.
+
+**Reuse.** Check the sign and residual before computing the coefficients. Retain the unscaled imaginary readings alongside the frequency ratios.
+
+[TwoDrive.lean](../additions/two-drive-consistency/TwoDrive.lean)
+
+<a id="grid-contact-counts"></a>
+
+## Equal site counts can hide different contact paths
+
+**Observation** · `grid-contact-counts` · [`NPC-ENG-000000005`](../DISCOVERIES.md#npc-eng-000000005)
+
+On a 3 × 3 square grid, only 3 of 84 placements with three occupied sites connect the left and right edges. With six occupied sites, 67 of 84 connect.
+
+**Assumptions.** Use open boundaries, horizontal and vertical bonds between occupied neighbors and contacts covering both opposite sides. Count labelled subsets once each.
+
+**Evidence.** Direct enumeration and an independent flood fill reproduced spanning counts 3, 22, 59 and 67 at occupancies 3, 4, 5 and 6. The corresponding denominators are 84, 126, 126 and 84. At three sites the only paths are the three complete rows.
+
+**Limits.** The counts concern a finite synthetic network. A spanning path by itself does not identify a bulk superconducting fraction. The physical motivation is the distinction between onset and coherence in [Ślebarski and Maśka](https://arxiv.org/abs/2602.22448v1).
+
+**Reuse.** Condition on site count before randomizing spatial placement. Compare contact-to-contact connectivity separately from the amount of active material.

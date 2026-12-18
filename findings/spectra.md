@@ -89,6 +89,15 @@
 - [A shorter Rh–Ge contact than Rh–Rh in an ordered rhombohedral model](#rh-ge-neighbor-shells)
 - [Two transverse-response shapes agree through cubic order](#nernst-cubic-degeneracy)
 - [Two thicknesses test a common-scale transport explanation](#sheet-determinant-control)
+- [One complex third harmonic can hide two different instantaneous terms](#cubic-drive-alias)
+- [Two pressure maxima in Y₅Rh₆Sn₁₈ leave the gap question open](#pressure-gap-comparison)
+- [Two sampled momenta exclude a 50 meV window in the Y₂Rh₃Ge pilot](#yttrium-rhodium-window)
+- [Only one of three near-reference doublets has majority Rh weight](#rhodium-doublet-projections)
+- [A uniform magnetic seed leaves a small moment in Y₂Rh₃Ge](#seeded-moment-sensitivity)
+- [Dropping an interband term hides two zero levels](#coupled-block-zero)
+- [An unchanged total can conceal complete redistribution between ports](#balanced-port-control)
+- [Exact decimal occupancies force a large integer cell](#integer-vacancy-cell)
+- [Two choices of lattice axes preserve the shorter Pd–Ge contact](#palladium-contact-order)
 
 <a id="nested"></a>
 
@@ -1451,3 +1460,153 @@ Let G(t) = tB+S be the vector of longitudinal and Hall sheet conductances. Then 
 **Limits.** A collinear extra channel is invisible to this test. A nonzero determinant alone cannot identify a surface state, and common-reference errors can distort slope uncertainty.
 
 **Reuse.** Check the determinant before fitting a decomposition. Carry the shared reference through the full covariance matrix.
+
+<a id="cubic-drive-alias"></a>
+
+## One complex third harmonic can hide two different instantaneous terms
+
+**Reusable method** · `cubic-drive-alias` · [`NPC-PHYS-000000082`](../DISCOVERIES.md#npc-phys-000000082)
+
+The two parameter triples (a,b,x) = (2,1,1) and (5/2,3/2,2) both give the normalized response 2−i at the base drive. At twice the drive they give 7/5−4i/5 and 28/17−10i/17.
+
+**Assumptions.** Use Z(n) = b+a/(1+i n x) with real instantaneous coefficient b, real thermal amplitude a and x = 2ωτ for a single thermal relaxation time. Normalize the complex third harmonic by I₀³/4 for a current I₀ cos(nωt).
+
+**Evidence.** Direct rational substitution distinguishes the two responses. For v = Im Z(1) and z = Im Z(2)/2, the size of v−z per unit thermal amplitude is 3x³/[(1+x²)(1+4x²)]. This is about 0.000003 at x = 0.01 and 0.3 at x = 1. This extends NPC-PHYS-000000060. The motivating experiment is [Liu et al.](https://arxiv.org/abs/2607.27641v1).
+
+**Limits.** This is a synthetic identifiability check. No experimental response was fitted. An instrumental phase lag, intrinsic dispersion or extra thermal times can change the model.
+
+**Reuse.** Collect both quadratures with a calibrated phase reference. Reserve another frequency for checking predictions and vary the thermal anchoring before interpreting a residual.
+
+<a id="pressure-gap-comparison"></a>
+
+## Two pressure maxima in Y₅Rh₆Sn₁₈ leave the gap question open
+
+**Reported result** · `pressure-gap-comparison` · [`NPC-PHYS-000000083`](../DISCOVERIES.md#npc-phys-000000083)
+
+Two transport studies place a maximum near 7–8 GPa. Their reported peak coordinates differ by 0.49 GPa and 0.24 K. That comparison cannot determine the superconducting gap symmetry.
+
+**Assumptions.** Compare the nominal parent material. Treat the reported points as observations under each study’s transition definition. Keep substituted samples and ambient-pressure gap measurements separate.
+
+**Evidence.** [Xiong et al.](https://doi.org/10.1016/j.jallcom.2024.177846) give 3.70 K at 7.4 GPa. [Lingannan et al.](https://doi.org/10.1038/s41598-026-40887-8) report 3.94 K at 7.89 GPa. At ambient pressure [Bhattacharyya et al.](https://doi.org/10.1038/srep12926) discuss evidence for point nodes, while [Zhang et al.](https://doi.org/10.1088/0953-2048/28/10/105008) infer a nodeless gap from thermal transport down to 80 mK.
+
+**Limits.** This comparison uses reported values. It does not refit raw measurements or establish a statistically significant shift. Transport onset, bulk coherence and spontaneous fields probe different properties.
+
+**Reuse.** Compare onset, midpoint and zero resistance separately under matched pressure calibration. Use specimens from the same batch for heat capacity, thermal conductivity and local magnetic tests.
+
+<a id="yttrium-rhodium-window"></a>
+
+## Two sampled momenta exclude a 50 meV window in the Y₂Rh₃Ge pilot
+
+**Negative result** · `yttrium-rhodium-window` · [`NPC-PHYS-000000084`](../DISCOVERIES.md#npc-phys-000000084)
+
+The minimum enclosing width across ten sampled basal entries is 958.10793 meV, even allowing a different state at every point. The Γ and M spectra alone impose this width to the displayed precision.
+
+**Assumptions.** Use the nonmagnetic spinor calculation for ordered Y₂Rh₃Ge, [MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 17523. It used fixed PBEsol geometry, relativistic PBE potentials, 60/240 Ry cutoffs, a 2 × 2 × 2 charge mesh and 0.02 Ry smearing. Allow a center within 50 meV of the reference, with an optional rigid shift up to 0.02 Ry in either direction.
+
+**Evidence.** The bounding levels in meV relative to the reference are −478.081 and 905.543 at Γ, and −803.516 and 480.027 at M = (−1/6,1/3,−1/6). Two numerical procedures gave the same minimum at center +0.97333 meV. The two Lean checks use integer gaps obtained by flooring to microelectronvolts. They require radius at least 479054 in those units. Allowing for rounding, any real width at most 958.106 meV fails.
+
+**Limits.** This extends NPC-PHYS-000000078. The Lean checks assume the supplied gaps. Both charge and band runs raised floating-point warnings. No claim follows about a converged spectrum, an insulating state or superconductivity.
+
+**Reuse.** Use a pair of momentum gaps to test sensitivity. With the same center range and no new levels, some level must move by more than 454.052 meV to permit a 50 meV window.
+
+[BandShift.lean](../additions/yttrium-rhodium-window/BandShift.lean)
+
+<a id="rhodium-doublet-projections"></a>
+
+## Only one of three near-reference doublets has majority Rh weight
+
+**Observation** · `rhodium-doublet-projections` · [`NPC-PHYS-000000085`](../DISCOVERIES.md#npc-phys-000000085)
+
+Three of ten sampled basal entries have states within 75 meV of the reference in the Y₂Rh₃Ge pilot. Each contains one doublet. Only the doublet near +33.30 meV permits more than half the norm on Rh in the chosen projection basis.
+
+**Assumptions.** Use the nonmagnetic spinor calculation for ordered Y₂Rh₃Ge, [MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 17523. It used fixed PBEsol geometry, relativistic PBE potentials, 60/240 Ry cutoffs, a 2 × 2 × 2 charge mesh and 0.02 Ry smearing. Compute species weights from the atomic projections. The basal path indices start at zero and include a repeated Γ.
+
+**Evidence.** At indices 1, 7 and 8 the energies in meV were −27.17, +33.30 and −49.34. The mean Rh shares were 24.97%, 55.29% and 30.03%. The extreme eigenvalues of the projection on each doublet verified the classification. Rotating the basis within each doublet and normalizing by total projected weight preserved it. At index 7 Rh d and Ge p account for about 53.22% and 26.02% of the state norm.
+
+**Limits.** The decomposition depends on the atomic basis and the solver raised floating-point flags. The points do not establish a connected band or chemical bond. The shorter contacts in NPC-CHEM-000000004 do not settle orbital character.
+
+**Reuse.** Compress the species projector to the whole degenerate subspace. Its largest eigenvalue tests whether any normalized superposition can reach a chosen weight.
+
+<a id="seeded-moment-sensitivity"></a>
+
+## A uniform magnetic seed leaves a small moment in Y₂Rh₃Ge
+
+**Observation** · `seeded-moment-sensitivity` · [`NPC-PHYS-000000086`](../DISCOVERIES.md#npc-phys-000000086)
+
+The seeded calculation ended at 0.00627 μB per primitive cell and 0.146 meV per cell above the unseeded energy.
+
+**Assumptions.** Compare one uniform magnetic initialization with the unseeded run on the same ordered Y₂Rh₃Ge cell from [MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 17523. Both branches use the same geometry.
+
+**Evidence.** An input and output audit across eight pairs compared stored energies and moments with all 16 solver outputs. The new run used nine density iterations and 87 valence electrons. Recomputing the difference gave +0.145605 meV per cell.
+
+**Limits.** Both branches raised floating-point flags. This small difference is not a resolved ordering energy. A uniform seed cannot exclude compensated order. The separate two-momentum window calculation concerns the nonmagnetic spectrum.
+
+**Reuse.** Vary symmetry-breaking seeds and convergence parameters before assigning magnetic order. Preserve the sign and cell normalization when comparing branches.
+
+<a id="coupled-block-zero"></a>
+
+## Dropping an interband term hides two zero levels
+
+**Negative result** · `coupled-block-zero` · [`NPC-PHYS-000000087`](../DISCOVERIES.md#npc-phys-000000087)
+
+At (x,m,d) = (3,5,4), the coupled four-level model has two zero eigenvalues. Removing the off-diagonal coupling leaves every level at least two units from zero.
+
+**Assumptions.** Take two real symmetric blocks with diagonal entries (m+x,m−x) and (−m+x,−m−x) and off-diagonal entry −d. This checks the M-point model of [Sinner, Stephanovich and Lewenstein, Eqs. 37–40](https://arxiv.org/html/2612.18186v1).
+
+**Evidence.** Both determinants equal m²−x²−d². The levels are ±m ± √(x²+d²), with all sign choices. Numerical diagonalization matched these values within 10⁻¹² at 2,352 parameter triples. The attached Lean lemmas check the determinant product and the integer example.
+
+**Limits.** This is a check on a specified matrix. It gives no stiffness estimate, thermodynamic transition or universal failure of band projection.
+
+**Reuse.** Before eliminating a band, test whether the coupled determinant vanishes where the diagonal blocks appear separated from zero.
+
+[BlockDeterminant.lean](../additions/coupled-block-zero/BlockDeterminant.lean)
+
+<a id="balanced-port-control"></a>
+
+## An unchanged total can conceal complete redistribution between ports
+
+**Reusable method** · `balanced-port-control` · [`NPC-PHYS-000000088`](../DISCOVERIES.md#npc-phys-000000088)
+
+A balanced two-port combiner sends equal input intensities to opposite output ports when the relative phase changes from zero to π. An equal mixture of those inputs gives half the intensity at each port. The total is one in all three cases.
+
+**Assumptions.** Use normalized input vectors (1,±1)/√2 and a lossless Hadamard combiner. Take the mixture at the density-matrix level. The motivation is the distinction between spatial coherence and an integrated signal in [Tang and Hu](https://arxiv.org/abs/2612.22539v2).
+
+**Evidence.** The two pure inputs are the rows of the combiner. Their outputs are the two coordinate vectors. Direct matrix multiplication for the two projectors and their equal mixture reproduced (1,0), (0,1) and (1/2,1/2) up to roundoff.
+
+**Limits.** This elementary control does not reproduce the phonon simulation. An integrated reading alone cannot diagnose the phase, dephasing or a disconnected path.
+
+**Reuse.** Record a resolved difference alongside the conserved sum. Include a known phase reversal and an incoherent mixture to check which change the detectors can see.
+
+<a id="integer-vacancy-cell"></a>
+
+## Exact decimal occupancies force a large integer cell
+
+**Conditional result** · `integer-vacancy-cell` · [`NPC-CHEM-000000005`](../DISCOVERIES.md#npc-chem-000000005)
+
+If the ratios GdGa₀.₃₂Ge₁.₃₉ are taken as exact counts per Gd, the smallest positive integer realization has 100 Gd, 32 Ga and 139 Ge atoms. Assuming two framework sites per Gd leaves 29 vacancies.
+
+**Assumptions.** Use the reported composition in [Han et al.](https://arxiv.org/abs/2612.20545v1) as an arithmetic input. Assume fully occupied Gd sites and integral occupancy in the model cell.
+
+**Evidence.** The relation 100t = 139n for Ge count t and Gd count n forces 100 to divide n. The attached integer checks give the lower bound and a feasible example. The implied vacancy fraction is 14.5%. A Ga₀.₂₅Ge₁.₅₀ proxy gives 12.5% under the same convention.
+
+**Limits.** Experimental composition estimates have uncertainty. The count gives no lower bound on a physical supercell and does not prove any vacancy ordering.
+
+**Reuse.** Specify a measurement tolerance before enumerating small integer cells. Compare the attainable compositions and vacancy fractions against that tolerance.
+
+[CellSize.lean](../additions/integer-vacancy-cell/CellSize.lean)
+
+<a id="palladium-contact-order"></a>
+
+## Two choices of lattice axes preserve the shorter Pd–Ge contact
+
+**Observation** · `palladium-contact-order` · [`NPC-CHEM-000000006`](../DISCOVERIES.md#npc-chem-000000006)
+
+In the ordered Ca₂Pd₃Ge model the closest Pd–Ge distance is shorter than the closest Pd–Pd distance with either the relaxed or the reported experimental lattice axes.
+
+**Assumptions.** Use the ideal ordered positions in the rhombohedral structure. The relaxed hexagonal parameters a and c are 5.55863 and 12.21469 Å from [MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 79414. [Doverbratt, Ponou and Lidin](https://doi.org/10.1016/j.jssc.2012.09.003) report 5.6191(5) and 12.1674(7) Å.
+
+**Evidence.** The two distances are √(3a²+c²)/6 and a/2. The first is smaller exactly when c² < 6a². Image enumeration at all three Pd sites gave 2.59216 and 2.77932 Å for the relaxed cell. Substituting the measured axes gives 2.59684 and 2.80955 Å. CellSize.contact_order checks the scaled squared comparison.
+
+**Limits.** The second pair is derived from the axes. Shared crystallographic provenance is possible. No electronic character or pairing mechanism follows from the distance ordering.
+
+**Reuse.** Check the inequality before comparing close structural models. Inspect ligand projections as well as metal projections when evaluating a proposed metal network.

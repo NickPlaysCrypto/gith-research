@@ -1,14 +1,14 @@
 # NPC discovery index
 
-[Research archive](README.md) · 230 records · Curated by NickPlaysCrypto
+[Research archive](README.md) · 246 records · Curated by NickPlaysCrypto
 
 Public discovery catalog of Ghost in the Harness, a digital science lab with mathematical foundations. Choose a field or search for an ID. Each title opens the claim and its evidence. Numbers stay with the record across editions. The evidence label describes its status. An ID alone makes no claim of novelty or priority.
 
-[Mathematics (101)](#math) · [Physics (81)](#phys) · [Astronomy (25)](#astro) · [Computer science (9)](#cs) · [Biology (3)](#bio) · [Chemistry (4)](#chem) · [Earth science (2)](#earth) · [Engineering (4)](#eng) · [Political science (1)](#polsci)
+[Mathematics (107)](#math) · [Physics (88)](#phys) · [Astronomy (25)](#astro) · [Computer science (9)](#cs) · [Biology (3)](#bio) · [Chemistry (6)](#chem) · [Earth science (2)](#earth) · [Engineering (5)](#eng) · [Political science (1)](#polsci)
 
 [Catalog](catalog.json) SHA-256 in unpadded Base32
 
-`NPCLFZMGDK426WDQR2VMOTOOAX5F27A2BX4LFXA55EI33F3ZZFJQ`
+`NPCQE7VNGLBOK5AFBAPVBKJ473GUDYYRAWMGX47CAXGZKWY3PU4A`
 
 The catalog includes a number chosen for the NPC prefix. Use the full digest for [verification](VERIFY.md).
 
@@ -119,6 +119,12 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-math-000000099"></a>`NPC-MATH-000000099` | [A binary lower bound on the support of a rational kernel](findings/methods.md#primitive-kernel-support) | Reusable method |
 | <a id="npc-math-000000100"></a>`NPC-MATH-000000100` | [Two signed weights give an exact energy interval](findings/arithmetic.md#two-weight-energy-cone) | Lean source |
 | <a id="npc-math-000000101"></a>`NPC-MATH-000000101` | [An exact scalar optimum in a fermion correlation bound](findings/arithmetic.md#cayley-scalar-optimum) | Lean source |
+| <a id="npc-math-000000102"></a>`NPC-MATH-000000102` | [Eight short signed blocks cannot reach degree 83 in the search](findings/testing.md#eight-block-limit) | Negative result |
+| <a id="npc-math-000000103"></a>`NPC-MATH-000000103` | [The degree-112 witness cannot be extended by changing only later signs](findings/testing.md#fixed-sixty-tail) | Negative result |
+| <a id="npc-math-000000104"></a>`NPC-MATH-000000104` | [A degree bound reduces a continuation search to pairs of tails](findings/methods.md#tail-degree-budget) | Reusable method |
+| <a id="npc-math-000000105"></a>`NPC-MATH-000000105` | [Identical pair histograms allow three distinct triple scores](findings/methods.md#spin-overlap-triples) | Lean source |
+| <a id="npc-math-000000106"></a>`NPC-MATH-000000106` | [How often the zero triple score occurs under fixed margins](findings/methods.md#spin-overlap-census) | Observation |
+| <a id="npc-math-000000107"></a>`NPC-MATH-000000107` | [An exact consistency test for a real offset and one relaxation pole](findings/methods.md#two-drive-consistency) | Lean source |
 
 <a id="phys"></a>
 
@@ -207,6 +213,13 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-phys-000000079"></a>`NPC-PHYS-000000079` | [An odd filling flags a gap claim for a second look](findings/spectra.md#odd-filling-screen) | Conditional result |
 | <a id="npc-phys-000000080"></a>`NPC-PHYS-000000080` | [Two transverse-response shapes agree through cubic order](findings/spectra.md#nernst-cubic-degeneracy) | Reusable method |
 | <a id="npc-phys-000000081"></a>`NPC-PHYS-000000081` | [Two thicknesses test a common-scale transport explanation](findings/spectra.md#sheet-determinant-control) | Reusable method |
+| <a id="npc-phys-000000082"></a>`NPC-PHYS-000000082` | [One complex third harmonic can hide two different instantaneous terms](findings/spectra.md#cubic-drive-alias) | Reusable method |
+| <a id="npc-phys-000000083"></a>`NPC-PHYS-000000083` | [Two pressure maxima in Y₅Rh₆Sn₁₈ leave the gap question open](findings/spectra.md#pressure-gap-comparison) | Reported result |
+| <a id="npc-phys-000000084"></a>`NPC-PHYS-000000084` | [Two sampled momenta exclude a 50 meV window in the Y₂Rh₃Ge pilot](findings/spectra.md#yttrium-rhodium-window) | Negative result |
+| <a id="npc-phys-000000085"></a>`NPC-PHYS-000000085` | [Only one of three near-reference doublets has majority Rh weight](findings/spectra.md#rhodium-doublet-projections) | Observation |
+| <a id="npc-phys-000000086"></a>`NPC-PHYS-000000086` | [A uniform magnetic seed leaves a small moment in Y₂Rh₃Ge](findings/spectra.md#seeded-moment-sensitivity) | Observation |
+| <a id="npc-phys-000000087"></a>`NPC-PHYS-000000087` | [Dropping an interband term hides two zero levels](findings/spectra.md#coupled-block-zero) | Negative result |
+| <a id="npc-phys-000000088"></a>`NPC-PHYS-000000088` | [An unchanged total can conceal complete redistribution between ports](findings/spectra.md#balanced-port-control) | Reusable method |
 
 <a id="astro"></a>
 
@@ -276,6 +289,8 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-chem-000000002"></a>`NPC-CHEM-000000002` | [MassBank peak 18.010565 Da below precursor, oxygen vs none](findings/studies.md#oxygen) | Observation |
 | <a id="npc-chem-000000003"></a>`NPC-CHEM-000000003` | [Charge balance leaves 62 of 106 site assignments ambiguous](findings/spectra.md#apatite-family-counts) | Observation |
 | <a id="npc-chem-000000004"></a>`NPC-CHEM-000000004` | [A shorter Rh–Ge contact than Rh–Rh in an ordered rhombohedral model](findings/spectra.md#rh-ge-neighbor-shells) | Observation |
+| <a id="npc-chem-000000005"></a>`NPC-CHEM-000000005` | [Exact decimal occupancies force a large integer cell](findings/spectra.md#integer-vacancy-cell) | Conditional result |
+| <a id="npc-chem-000000006"></a>`NPC-CHEM-000000006` | [Two choices of lattice axes preserve the shorter Pd–Ge contact](findings/spectra.md#palladium-contact-order) | Observation |
 
 <a id="earth"></a>
 
@@ -296,6 +311,7 @@ The catalog includes a number chosen for the NPC prefix. Use the full digest for
 | <a id="npc-eng-000000002"></a>`NPC-ENG-000000002` | [An exact conductance penalty for splitting two equal pairs](findings/methods.md#series-pair-ratio) | Lean source |
 | <a id="npc-eng-000000003"></a>`NPC-ENG-000000003` | [A compression rule for one calibrated Fourier measurement](findings/methods.md#preserve-filtered-statistic) | Reusable method |
 | <a id="npc-eng-000000004"></a>`NPC-ENG-000000004` | [Identical bond marginals can give three different spanning probabilities](findings/methods.md#correlated-path-control) | Reusable method |
+| <a id="npc-eng-000000005"></a>`NPC-ENG-000000005` | [Equal site counts can hide different contact paths](findings/methods.md#grid-contact-counts) | Observation |
 
 <a id="polsci"></a>
 

@@ -25,6 +25,8 @@
 - [A mixed pair after four fresh triples](#mixed-tests)
 - [Nine marks on 27 sites need exactly 25 tests](#nine-on-27)
 - [A compact certificate for adaptive group testing](#disjoint-tree-certificate)
+- [Eight short signed blocks cannot reach degree 83 in the search](#eight-block-limit)
+- [The degree-112 witness cannot be extended by changing only later signs](#fixed-sixty-tail)
 
 <a id="cutoff"></a>
 
@@ -283,3 +285,37 @@ Nine marked items among 27 can be located in at most 25 adaptive tests. The cert
 **Reuse.** Allow an incomplete family at each intermediate node. Certify disjoint injections locally and require exhaustive coverage only at the root.
 
 [HHW.lean](../additions/disjoint-tree-certificate/HHW.lean)
+
+<a id="eight-block-limit"></a>
+
+## Eight short signed blocks cannot reach degree 83 in the search
+
+**Negative result** · `eight-block-limit` · [`NPC-MATH-000000102`](../DISCOVERIES.md#npc-math-000000102)
+
+The greatest flat degree found was 82 when at least eight rows repeat or alternate blocks of total length at most 34. The ninth row may have arbitrary signs.
+
+**Assumptions.** Use the nine rows in [David S. Newman’s question](https://mathoverflow.net/questions/151173) with constant signs +1. Remove the initial X⁹. Flat means each product coefficient has absolute value at most one. A length t permits e(j+t) = σe(j) with a fixed σ equal to +1 or −1 for that row.
+
+**Evidence.** Two enumerations agreed on 1,525,220,966 visited prefixes and no survivor at degree 126. Recompiling the single-pass enumerator reproduced the count and maximum. It normalizes the first linear coefficient by substituting −X for X and tests the eight smallest feasible block lengths after each choice. The attachment gives the recurrence and both search specifications.
+
+**Limits.** This is a finite computational exclusion. The implementations share the argument about block lengths. Longer blocks or more unrestricted rows remain possible.
+
+**Reuse.** When the exceptional row is unknown, subtract the largest row minimum from the total. This tests the cheapest choice of eight without guessing which row to exempt.
+
+[Enumeration.md](../additions/eight-block-limit/Enumeration.md)
+
+<a id="fixed-sixty-tail"></a>
+
+## The degree-112 witness cannot be extended by changing only later signs
+
+**Negative result** · `fixed-sixty-tail` · [`NPC-MATH-000000103`](../DISCOVERIES.md#npc-math-000000103)
+
+Keeping all nine signed rows from NPC-MATH-000000072 fixed through degree 60 gives 8,241 flat prefixes at degree 112 and none at 113 in the enumeration.
+
+**Assumptions.** Use the nine rows in [David S. Newman’s question](https://mathoverflow.net/questions/151173) with constant signs +1. Remove the initial X⁹. Flat means each product coefficient has absolute value at most one. Fix signs by monomial degree, so row k keeps the first floor(60/k) nonconstant terms. Every later sign is free.
+
+**Evidence.** The 113 coefficients of the public witness were multiplied again. The frozen signs agree with its nine bit masks. A second enumeration using products of at most two fresh tails reproduced 479,899,828 visits through the horizon 126 and the same maximum 112. The search starts with one visit at depth 60. The fixed signs appear in the eight-block record’s enumeration note.
+
+**Limits.** The obstruction applies to this specific prefix. Searches fixing more of the same prefix overlap and their visit counts cannot be added. The unrestricted question remains unresolved here.
+
+**Reuse.** Change at least one sign at degree 60 or earlier before trying to improve this witness. Recheck the full product after each proposed improvement.
