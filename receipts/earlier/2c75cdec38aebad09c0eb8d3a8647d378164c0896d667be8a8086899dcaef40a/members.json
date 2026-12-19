@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "4a44a935064a06e40d643247f41cdc8d74a80d01a0209f8087b2baa7e469d5b2",
+        "event.json": "33ad2ad1efba15147681ed89c7b902eb67623493074d664d07fbdb998385806d"
+      },
+      "id": "33ad2ad1efba15147681ed89c7b902eb67623493074d664d07fbdb998385806d",
+      "index": 1,
+      "salt": "c4836dc6b55e1a0b22a1ef7b99b6fd17c6136b988da41fcae353cb272adbc8d7",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "c5712c4b60809e00af7f231a2369784943d868c75cd79ee4ca35859398799bbc",
+      "cb7a1ec585437929ea7850307d46ea37ede764a25f3d232fb3dcba5c74605385"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-two-rows/Carry69.lean"
+    }
+  }
+]

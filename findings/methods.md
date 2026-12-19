@@ -27,6 +27,10 @@
 - [How often the zero triple score occurs under fixed margins](#spin-overlap-census)
 - [An exact consistency test for a real offset and one relaxation pole](#two-drive-consistency)
 - [Equal site counts can hide different contact paths](#grid-contact-counts)
+- [Check the remaining signs in a finite partition product](#signed-certificate-rule)
+- [Four bins with equal Fourier power can have different reflection symmetries](#four-bin-reflection)
+- [A reference amplitude makes a site exchange visible at 003](#shandite-site-exchange)
+- [Two calibrated sites identify a shared response only under offset control](#two-site-shared-offset)
 
 <a id="reflection"></a>
 
@@ -367,3 +371,75 @@ On a 3 × 3 square grid, only 3 of 84 placements with three occupied sites conne
 **Limits.** The counts concern a finite synthetic network. A spanning path by itself does not identify a bulk superconducting fraction. The physical motivation is the distinction between onset and coherence in [Ślebarski and Maśka](https://arxiv.org/abs/2602.22448v1).
 
 **Reuse.** Condition on site count before randomizing spatial placement. Compare contact-to-contact connectivity separately from the amount of active material.
+
+<a id="signed-certificate-rule"></a>
+
+## Check the remaining signs in a finite partition product
+
+**Reusable method** · `signed-certificate-rule` · [`NPC-MATH-000000111`](../DISCOVERIES.md#npc-math-000000111)
+
+For the degree-83 test, two terms of degree at least 53 cannot interact. The remaining coefficients therefore reduce to linear choices of signs, and a finite tree of inequalities certifies exclusion.
+
+**Assumptions.** Use the signed partition model of NPC-MATH-000000109. The initial cases must cover every possible prefix. Even flat coefficients vanish and odd ones must have magnitude one.
+
+**Evidence.** The checked reduction leaves 86 input signs and 17 output signs. The 12 covering cases close with 74 terminal inequalities. ModCut.sound justifies the certificate check and ModCut.run_eq connects its two implementations. [Replay and credits](https://github.com/NickPlaysCrypto/gith-research/blob/v2026.12.19/additions/signed-horizon-83/Replay.md).
+
+**Limits.** The checker establishes an implication for supplied certificates. An unsuccessful search would give no conclusion.
+
+**Reuse.** Verify prefix coverage separately, then check the exclusion for every covered case. Recheck the noninteraction inequality whenever the horizon changes.
+
+[ModCut.lean](../additions/signed-certificate-rule/ModCut.lean)
+
+<a id="four-bin-reflection"></a>
+
+## Four bins with equal Fourier power can have different reflection symmetries
+
+**Lean source** · `four-bin-reflection` · [`NPC-MATH-000000112`](../DISCOVERIES.md#npc-math-000000112)
+
+For integer bins (a,b,c,d), W = 2(a−c)(d−b)(a−b+c−d) is invariant under cyclic shifts and changes sign under reversal. A nonzero W rules out every reflection of the four positions. Zero is inconclusive.
+
+**Assumptions.** Use periodic indexing and the unnormalized negative-exponent Fourier transform. W is the imaginary part of the square of the first Fourier coefficient times the conjugate of the second. The idea follows [Bendory et al. on the bispectrum](https://arxiv.org/abs/1705.00641).
+
+**Evidence.** The profiles (16,6,6,6), (14,2,8,10) and (14,10,8,2) have sum 34 and powers 100 at frequencies 1 and 2. Their W values are 0, 960 and −960. Lean checked the identities and the asymmetric zero (4,3,0,1). Separate enumeration and FFT replay over 7,770 nonnegative profiles of sum 34 found 24 such power matches, eight per W value, counting translates.
+
+**Limits.** The eight zero matches at these powers are symmetric. Other powers admit asymmetric zeros. A one-dimensional diagnostic cannot establish a material’s two-dimensional symmetry.
+
+**Reuse.** Use shifted and reversed copies as controls. Check for vanishing Fourier factors before interpreting a null result.
+
+[FourBin.lean](../additions/four-bin-reflection/FourBin.lean)
+
+<a id="shandite-site-exchange"></a>
+
+## A reference amplitude makes a site exchange visible at 003
+
+**Reusable method** · `shandite-site-exchange` · [`NPC-ENG-000000006`](../DISCOVERIES.md#npc-eng-000000006)
+
+Swapping two real site amplitudes x and y changes the 003 intensity by 4B(x−y) in the original-minus-swapped convention. It leaves 006 unchanged. A zero background B or equal site amplitudes remove this contrast.
+
+**Assumptions.** Use kinematic scattering in the four structures of NPC-CHEM-000000007. Divide allowed 00ℓ amplitudes by three for centering. The two sites on 3a and 3b contribute x−y at 003 and x+y at 006. B is the remaining real amplitude for the reflection.
+
+**Evidence.** Lean checked the integer identities. A separate replay of phase sums over the four cells, with x = 2, y = 1 and unit Rh and S weights, gave 003 differences from −7.48 to −6.68 in arbitrary units. Equal weights and zero reference gave null controls.
+
+**Limits.** The amplitudes are illustrative. No intensities were measured and identical atoms with equal scattering factors cannot be distinguished this way.
+
+**Reuse.** Pair a reflection sensitive to site exchange with an insensitive reflection. Calibrate the reference and form factors before fitting occupancies.
+
+[SiteExchange.lean](../additions/shandite-site-exchange/SiteExchange.lean)
+
+<a id="two-site-shared-offset"></a>
+
+## Two calibrated sites identify a shared response only under offset control
+
+**Lean source** · `two-site-shared-offset` · [`NPC-PHYS-000000098`](../DISCOVERIES.md#npc-phys-000000098)
+
+In readings us+h and vs+h, unequal known couplings determine s even when the common offset h is unknown. Independent offsets can hide any change in s.
+
+**Assumptions.** The Lean model uses integers and a common linear response. [Matsumura et al.](https://arxiv.org/abs/2505.19615) motivate the two-site comparison with measurements at distinct tellurium sites.
+
+**Evidence.** Subtracting cancels h. With free offsets, increasing s by e and changing the two offsets by −ue and −ve leaves both readings unchanged. All three identities or implications passed the kernel and axiom checks.
+
+**Limits.** The algebra supplies no calibration or evidence of an exactly common offset in a specimen. Nearly equal couplings amplify measurement errors.
+
+**Reuse.** Estimate systematic site differences before dividing by the coupling contrast. A null difference alone does not identify the cause.
+
+[TwoOffsets.lean](../additions/two-site-shared-offset/TwoOffsets.lean)

@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "654d68275fa5433c77435eb778e91adaf1f75cf63dbae5e8c996a399016c158d",
+        "event.json": "5e3d98011dd0f106c80e2e09667a2191caf6693b655c1763fb3c5b908706d6f4"
+      },
+      "id": "5e3d98011dd0f106c80e2e09667a2191caf6693b655c1763fb3c5b908706d6f4",
+      "index": 1,
+      "salt": "4b579cf7b30d98aebf59553639b2346d3a4a9cc60f13700ac02e04bcfecdd970",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "12c9cfe2367774a931060fc96445e0d63b11997cdbcadd783780a0ece418c042",
+      "8d84e4630c1026c82eb3890c43c5e7b2ccfa3f274e1630a81e2d961adf799ed4"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-two-rows/Witness68.lean"
+    }
+  }
+]

@@ -1,4 +1,8 @@
 {
+  "additions/additive-reference-test/NH059_Proof.lean": {
+    "root": "e08c3dcd0b1c1ce7a860e6b63da9b901fad3a87b5615f7ce45c10d0d9ea66989",
+    "existed_by_utc": "2026-12-18T18:31:46+00:00"
+  },
   "additions/binding-window/NH027_Proof.lean": {
     "root": "9c545cb0325647dab6d5dfc9e613ee937656209b708acf681db7b14e885f1404",
     "existed_by_utc": "2026-12-14T22:33:14+00:00"
@@ -43,6 +47,10 @@
     "root": "6d0a8a0c49c5b60ee37f87ec6690a79d560221a2f7a148a8905eea3b7a52f8ac",
     "existed_by_utc": "2026-12-15T15:09:08+00:00"
   },
+  "additions/mixed-reference-rigidity/NH058_Proof.lean": {
+    "root": "c7a397cbc70f934f7221361091ab34eba70089406b337c246658d3d513800061",
+    "existed_by_utc": "2026-12-18T18:00:41+00:00"
+  },
   "additions/nested-clock-inverse/NH013_Proof.lean": {
     "root": "75c250e2a89f0cba521b227dc3dff8311927695f3921c7fd3a312825657c09ea",
     "existed_by_utc": "2026-12-14T18:45:16+00:00"
@@ -54,6 +62,14 @@
   "additions/periodic-inverse/NH006_Proof.lean": {
     "root": "1a9d1d96809955439d656a27f323ec49af3f0287d6643eabcee3024cb52fe1ae",
     "existed_by_utc": "2026-12-14T17:32:50+00:00"
+  },
+  "additions/radial-gain-order/NH055_Proof.lean": {
+    "root": "ceb8992a5d771ea40b2c17a5758c58239aaa9eb8fbe5e8aa55db52b34fba2571",
+    "existed_by_utc": "2026-12-18T15:42:51+00:00"
+  },
+  "additions/response-window-bound/NH057_Proof.lean": {
+    "root": "b6a29640b5b5a28d94969515366d37fcf5f4686f83ce1c5408f3959569bff317",
+    "existed_by_utc": "2026-12-18T16:18:44+00:00"
   },
   "additions/richness-roots/Richness.lean": {
     "root": "2a90f1751671cb0dc477d907c372931097bd4336ab428420394e4bd21780710c",
@@ -71,6 +87,138 @@
     "root": "dae5d3392776111f3d742a7a348e351b30173fba61eeecf17658c40bf94795cb",
     "existed_by_utc": "2026-12-14T21:58:23+00:00"
   },
+  "additions/signed-certificate-rule/ModCut.lean": {
+    "root": "fa887039dbad65a0ce697bd00ba15b3028472354a5a974ab6dc2c68237fc5b1d",
+    "existed_by_utc": "2026-12-18T21:45:49+00:00"
+  },
+  "additions/signed-horizon-83/Cases.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/CheckEdge.lean": {
+    "root": "438eb8090bc00e1ef7f35ac086d9f1e8ba8fa1e74894c0ec6a809a39569245fd",
+    "existed_by_utc": "2026-12-18T21:51:56+00:00"
+  },
+  "additions/signed-horizon-83/CheckParity.lean": {
+    "root": "b280f8230257f605371f53e245ea5e6703a7b8735767d679fb23091c0061b004",
+    "existed_by_utc": "2026-12-18T21:34:57+00:00"
+  },
+  "additions/signed-horizon-83/CheckWitness.lean": {
+    "root": "438eb8090bc00e1ef7f35ac086d9f1e8ba8fa1e74894c0ec6a809a39569245fd",
+    "existed_by_utc": "2026-12-18T21:51:56+00:00"
+  },
+  "additions/signed-horizon-83/Controls.lean": {
+    "root": "517c0ef5298c3921c4d9dd2029feb24aec9df5a06c756065abadf3a7040d3bcc",
+    "existed_by_utc": "2026-12-18T21:48:53+00:00"
+  },
+  "additions/signed-horizon-83/CoverSound.lean": {
+    "root": "74d4771935558abb5e14c246bd219795f844b73d2ac6264955d3e249c9902f02",
+    "existed_by_utc": "2026-12-18T21:47:22+00:00"
+  },
+  "additions/signed-horizon-83/Coverage.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/Exclude.lean": {
+    "root": "c11c3cb28feb9d5310a0656ad6acd67097542b795b5b2058243a807db89641cd",
+    "existed_by_utc": "2026-12-18T21:36:28+00:00"
+  },
+  "additions/signed-horizon-83/Horizon.lean": {
+    "root": "77c6e7319a654ef3a2878eb21a87a14a155891db8f265c9a317c6a0877f145c2",
+    "existed_by_utc": "2026-12-18T21:52:26+00:00"
+  },
+  "additions/signed-horizon-83/Linear.lean": {
+    "root": "78d52c519a53bd6ca3aeeae3d8a801ca8587257f38dfbfdc22ae53cb6786bea7",
+    "existed_by_utc": "2026-12-18T21:35:58+00:00"
+  },
+  "additions/signed-horizon-83/Parity.lean": {
+    "root": "b280f8230257f605371f53e245ea5e6703a7b8735767d679fb23091c0061b004",
+    "existed_by_utc": "2026-12-18T21:34:57+00:00"
+  },
+  "additions/signed-horizon-83/ParitySound.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/Prefix.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/Quick.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/SeedLink.lean": {
+    "root": "7e201d86e50beb5e51b95ae012d210c15d1ff28cf14a1cda99d13a034795d7fe",
+    "existed_by_utc": "2026-12-18T21:40:12+00:00"
+  },
+  "additions/signed-horizon-83/Series.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/Sharp.lean": {
+    "root": "62ac39564b389edaa1d1ccc53b6b35e50234f84455d76507a70fb089f3a5c31a",
+    "existed_by_utc": "2026-12-18T21:36:58+00:00"
+  },
+  "additions/signed-horizon-83/Sharpness.lean": {
+    "root": "5a1ff5dea201b12148d7a2f1077833cee5723ac4083e2a9950a19afeb61eea3e",
+    "existed_by_utc": "2026-12-18T21:48:23+00:00"
+  },
+  "additions/signed-horizon-83/Window.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-horizon-83/Witness.lean": {
+    "root": "438eb8090bc00e1ef7f35ac086d9f1e8ba8fa1e74894c0ec6a809a39569245fd",
+    "existed_by_utc": "2026-12-18T21:51:56+00:00"
+  },
+  "additions/signed-seed-121/Fixed60.lean": {
+    "root": "ab65af6a822dcf6c5880aae9efec717f9ca73b0abb0ed4fc729f92bfd0e1f201",
+    "existed_by_utc": "2026-12-18T21:42:45+00:00"
+  },
+  "additions/signed-seed-121/Fixed66.lean": {
+    "root": "c74dcbdea22ac3600e99954a685ddad9dce634807c1b1c171b9d097894809c27",
+    "existed_by_utc": "2026-12-18T21:46:21+00:00"
+  },
+  "additions/signed-seed-121/FixedLink.lean": {
+    "root": "6cc7341a65aad32cbd8fc2304796f0c21e12995bbfc9c499d2d5c1a932c98af5",
+    "existed_by_utc": "2026-12-18T21:41:13+00:00"
+  },
+  "additions/signed-seed-121/FixedParity.lean": {
+    "root": "e72f792448dde8b152633f6d40c4d882e5db9f9b650bc6c8661fbe6a5ebce4e9",
+    "existed_by_utc": "2026-12-18T21:39:42+00:00"
+  },
+  "additions/signed-seed-121/Question.lean": {
+    "root": "78031da012b159dad17442e4a8430d3006005cc494c74aa7485113ea8899d448",
+    "existed_by_utc": "2026-12-18T21:49:23+00:00"
+  },
+  "additions/signed-seed-121/Transfer.lean": {
+    "root": "caeba787962403f8c7e5ee3cdad3ed6d159c66309d1a99eb28bf203761b84a8d",
+    "existed_by_utc": "2026-12-18T21:43:15+00:00"
+  },
+  "additions/signed-two-rows/Carry69.lean": {
+    "root": "2c75cdec38aebad09c0eb8d3a8647d378164c0896d667be8a8086899dcaef40a",
+    "existed_by_utc": "2026-12-18T21:32:55+00:00"
+  },
+  "additions/signed-two-rows/Cover.lean": {
+    "root": "170cf0ef9c710405524e01e615b674f0f7cf069910a027defdc67b6d9b81abd6",
+    "existed_by_utc": "2026-12-18T21:30:22+00:00"
+  },
+  "additions/signed-two-rows/Packing69.lean": {
+    "root": "b8c0f4d1c4de20b958c18cfd2acf35cecbb3e17e9dcc2188ee96da99670aa6d4",
+    "existed_by_utc": "2026-12-18T21:31:54+00:00"
+  },
+  "additions/signed-two-rows/Sharp69.lean": {
+    "root": "78d52c519a53bd6ca3aeeae3d8a801ca8587257f38dfbfdc22ae53cb6786bea7",
+    "existed_by_utc": "2026-12-18T21:35:58+00:00"
+  },
+  "additions/signed-two-rows/TwoRows69.lean": {
+    "root": "bb5003b989004f85401a3ff5d237ffad0abd71390ce786e0ff151832dadae24e",
+    "existed_by_utc": "2026-12-18T21:33:56+00:00"
+  },
+  "additions/signed-two-rows/Witness68.lean": {
+    "root": "005b03428c5ea203e9bd9fd0ab4ca1a1ff66f2dd1af505ba07b73cf3c8c2502a",
+    "existed_by_utc": "2026-12-18T21:35:28+00:00"
+  },
   "additions/strip-balance-rigidity/NH036_Proof.lean": {
     "root": "4beff6aa3a8797ae2104cc9884288fc709828ca269edfbadc8bc6c0db6b7c049",
     "existed_by_utc": "2026-12-15T15:38:37+00:00"
@@ -78,6 +226,10 @@
   "additions/strip-defect-budget/NH038_Proof.lean": {
     "root": "4beff6aa3a8797ae2104cc9884288fc709828ca269edfbadc8bc6c0db6b7c049",
     "existed_by_utc": "2026-12-15T15:38:37+00:00"
+  },
+  "additions/terminal-row-recovery/NH056_Proof.lean": {
+    "root": "d8930fd190cc798512702bbb4c3c62dbcffb4393acd5e34b13c174b1faccd39b",
+    "existed_by_utc": "2026-12-18T16:13:39+00:00"
   },
   "additions/two-center-mixing/NH010_Proof.lean": {
     "root": "5f3b5e09c7f7874c127e47f76b4415e44c0ce48ad79a9b0ed297ece003fc311c",

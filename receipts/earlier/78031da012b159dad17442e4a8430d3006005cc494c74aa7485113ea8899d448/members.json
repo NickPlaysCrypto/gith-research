@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "43e13944766a405d8a1d0f5615926fb10e07da800af4ede62fd170b78dc0c077",
+        "event.json": "1f1770c5e83686fd5e5449dd7abd9d9d28afa7889077fbb2efa583eab4e72572"
+      },
+      "id": "1f1770c5e83686fd5e5449dd7abd9d9d28afa7889077fbb2efa583eab4e72572",
+      "index": 0,
+      "salt": "a05bae6b3ddb837cec42d18fc57515881f3fda40201ed85c5b211e72f560088f",
+      "size": 2,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "8f374211ccb6e5ca21ed39d96fc38f46d377abd516a99c3c532713575eaf7ac1"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-seed-121/Question.lean"
+    }
+  }
+]

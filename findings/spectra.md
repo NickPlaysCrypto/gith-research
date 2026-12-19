@@ -98,6 +98,16 @@
 - [An unchanged total can conceal complete redistribution between ports](#balanced-port-control)
 - [Exact decimal occupancies force a large integer cell](#integer-vacancy-cell)
 - [Two choices of lattice axes preserve the shorter Pd–Ge contact](#palladium-contact-order)
+- [An exact calibration threshold for two inverse-radius readings](#radial-gain-order)
+- [Identical radial geometry can hide opposite area changes](#radial-angular-pair)
+- [When a final row determines every earlier multiplier](#terminal-row-recovery)
+- [A square-root error bound needs room for the optimal window](#response-window-bound)
+- [Two mixed readings fix an inverse-square profile](#mixed-reference-rigidity)
+- [Two conditions that separate observable and hidden inputs](#additive-reference-test)
+- [Three sampled gaps exclude the proposed Ca₂Pd₃Ge energy window](#ca-pd-gap)
+- [Neither near-reference doublet permits majority palladium weight](#ca-pd-doublets)
+- [The aligned Ca₂Pd₃Ge moment was still falling at the solver stop](#ca-pd-seed)
+- [Four relaxed rhodium shandites contract along the hexagonal c axis](#rh-shandite-axes)
 
 <a id="nested"></a>
 
@@ -1610,3 +1620,175 @@ In the ordered Ca₂Pd₃Ge model the closest Pd–Ge distance is shorter than t
 **Limits.** The second pair is derived from the axes. Shared crystallographic provenance is possible. No electronic character or pairing mechanism follows from the distance ordering.
 
 **Reuse.** Check the inequality before comparing close structural models. Inspect ligand projections as well as metal projections when evaluating a proposed metal network.
+
+<a id="radial-gain-order"></a>
+
+## An exact calibration threshold for two inverse-radius readings
+
+**Lean source** · `radial-gain-order` · [`NPC-PHYS-000000089`](../DISCOVERIES.md#npc-phys-000000089)
+
+Two readings (1+x)/(b+d) and (1+y)/(b−d) stay strictly ordered for every allowed gain error exactly when eb < d.
+
+**Assumptions.** Take 0 < d < b and independent relative errors of magnitude at most e ≥ 0. For the separate transport statement assume differentiable R and C on a connected open interval with R′C + RC′ = 0.
+
+**Evidence.** The worst pair x = e and y = −e gives equality at the threshold. The same source proves that RC stays constant and 2R′/R = −2C′/C wherever R is positive and C is nonzero. The proof, statement and fidelity files matched the verification receipt. Fresh Lean replay and the archived independent kernel checks cover the abstract statements.
+
+**Limits.** A local transport equation and access to a calibrated response are assumptions. This gives no reconstruction from a distant observation.
+
+**Reuse.** Report the ratio d/b before interpreting the ordering. At equality, a tie can already destroy the strict comparison.
+
+[NH055_Proof.lean](../additions/radial-gain-order/NH055_Proof.lean)
+
+<a id="radial-angular-pair"></a>
+
+## Identical radial geometry can hide opposite area changes
+
+**Conditional result** · `radial-angular-pair` · [`NPC-PHYS-000000090`](../DISCOVERIES.md#npc-phys-000000090)
+
+Two spherical metrics have the same radial quotient and opposite outgoing area expansions at the central cut. A prepared dipole separates them where the rescaled monopole agrees.
+
+**Assumptions.** Use ds² = −du dv + R² dΩ² on 0 ≤ u ≤ 1 and −1 ≤ v ≤ 1. Set B = 3 − u/2 − v²/4, f = v(1−v²)³ and R = B ± f/32. Take increasing v as outgoing and use a minimally coupled massless test field.
+
+**Evidence.** At u = v = 0, 2Rᵥ/R is ±1/48. For a mode of angular degree ℓ, the rescaled field ψ satisfies ψᵤᵥ = −ℓ(ℓ+1)ψ/(4R²) since Rᵤᵥ vanishes. With ψ(0,v) = f(v) and ψ(u,−1) = 0, the difference of ψᵤ at (0,1) vanishes for ℓ = 0. For ℓ = 1 it is the integral of B f² / (16(B²−f²/1024)²) at u = 0 over the full v interval. Symbolic replay and three midpoint grids gave a positive difference near 0.0001101023.
+
+**Limits.** This is a local calculation with chosen inputs. The full angular metrics differ. The construction supplies neither a global collapse model nor evidence of a quantum effect.
+
+**Reuse.** Compare a direction-sensitive mode with a mode that must vanish in the difference. Specify whether the prepared field is ψ or ψ/R.
+
+<a id="terminal-row-recovery"></a>
+
+## When a final row determines every earlier multiplier
+
+**Lean source** · `terminal-row-recovery` · [`NPC-PHYS-000000091`](../DISCOVERIES.md#npc-phys-000000091)
+
+For the specified triangular recurrence, equality of all positive-index entries of the final row forces equality of every step multiplier before it.
+
+**Assumptions.** Both arrays vanish above the diagonal. For row j, add a unit at column j+1, multiply by the row factor, then subtract a unit at column j. Every factor of the first array before row n must be nonzero.
+
+**Evidence.** For a nonempty history the proof reads the last factor from the diagonal and works back through the rows. A separate continuous lemma proves zero response from zero initial discrepancy under the stated norm and derivative bounds. The proof, statement and fidelity files matched the verification receipt. Fresh Lean replay and the archived independent kernel checks cover the abstract statements.
+
+**Limits.** Neither a few sampled columns nor a noisy final row satisfies the exact data assumption. The continuous lemma requires its own observation inequality.
+
+**Reuse.** Check the diagonal and the range of observed columns before attempting backward recovery. A zero factor can erase a preceding row.
+
+[NH056_Proof.lean](../additions/terminal-row-recovery/NH056_Proof.lean)
+
+<a id="response-window-bound"></a>
+
+## A square-root error bound needs room for the optimal window
+
+**Lean source** · `response-window-bound` · [`NPC-PHYS-000000092`](../DISCOVERIES.md#npc-phys-000000092)
+
+If d ≤ Lh + D/h for every aperture 0 < h ≤ H, then d ≤ 2√(LD) whenever H ≥ √(D/L).
+
+**Assumptions.** Both L and D are positive. The separate obstruction assumes a monotone error function ω, a gap at most Cw² for small positive w, and ω(Cw²)/w tending to zero.
+
+**Evidence.** The admissible choice h = √(D/L) balances the two errors. The companion theorem shows ω(gap(w)) is then eventually smaller than cw for any fixed c > 0 under the obstruction hypotheses. A third lemma bounds propagation of an observed error under explicit derivative and norm assumptions. The proof, statement and fidelity files matched the verification receipt. Fresh Lean replay and the archived independent kernel checks cover the abstract statements.
+
+**Limits.** The Lean results do not establish those hypotheses for a particular wave equation or instrument. A discrete menu of apertures can miss the optimum.
+
+**Reuse.** Report the admissible interval as well as the formal optimum. If it falls outside the interval, evaluate the available windows directly.
+
+[NH057_Proof.lean](../additions/response-window-bound/NH057_Proof.lean)
+
+<a id="mixed-reference-rigidity"></a>
+
+## Two mixed readings fix an inverse-square profile
+
+**Lean source** · `mixed-reference-rigidity` · [`NPC-PHYS-000000093`](../DISCOVERIES.md#npc-phys-000000093)
+
+If a/(w−x)² and b/(w−y)² agree at two distinct readings u and v to the right of both centers, then x = y and a = b.
+
+**Assumptions.** Take real x,y < u < v and a > 0. The equalities force b > 0. All denominators on this branch have fixed sign before squaring.
+
+**Evidence.** The proof compares the two ratios on the common branch. A companion identity shows that scaling both coordinates and both numerator factors together leaves a product divided by squared separation unchanged. The proof, statement and fidelity files matched the verification receipt. Fresh Lean replay and the archived independent kernel checks cover the abstract statements.
+
+**Limits.** These algebraic controls do not establish which clock, incoming state or response law describes a physical system. No observational data enter this result.
+
+**Reuse.** Pair measurements with a common reference. With only one point, changing the center can be offset by changing the amplitude.
+
+[NH058_Proof.lean](../additions/mixed-reference-rigidity/NH058_Proof.lean)
+
+<a id="additive-reference-test"></a>
+
+## Two conditions that separate observable and hidden inputs
+
+**Lean source** · `additive-reference-test` · [`NPC-PHYS-000000094`](../DISCOVERIES.md#npc-phys-000000094)
+
+Two additive responses agreeing on a surjective family of probes with the same additive background must agree everywhere. With a freely adjustable input and an additive right inverse, different responses can instead match every output.
+
+**Assumptions.** For the second assertion take additive maps f,g from X to Y and A,B from Y to itself. Assume an additive J with B composed with J equal to the identity on Y.
+
+**Evidence.** Choose h = J composed with (f−g). Then g(x) + B(h(x)+J(A(y))) = f(x) + A(y). Companion lemmas handle reversal through nonzero factors and the exact overlap test for two equal-radius norm balls. The proof, statement and fidelity files matched the verification receipt. Fresh Lean replay and the archived independent kernel checks cover the abstract statements.
+
+**Limits.** Surjectivity, a common background and freedom to alter inputs are distinct assumptions. The constructed adjustment has no guaranteed energy, noise or physical feasibility bound.
+
+**Reuse.** State which inputs can vary and check whether the reference probes span all accessible inputs before inferring a unique response.
+
+[NH059_Proof.lean](../additions/additive-reference-test/NH059_Proof.lean)
+
+<a id="ca-pd-gap"></a>
+
+## Three sampled gaps exclude the proposed Ca₂Pd₃Ge energy window
+
+**Negative result** · `ca-pd-gap` · [`NPC-PHYS-000000095`](../DISCOVERIES.md#npc-phys-000000095)
+
+The proposed 50 meV band with midpoint within 50 meV of the Fermi reference fails at the sampled points. Even after a rigid reference shift up to ±272.114 meV, no common interval of width 861.402 meV or less reaches a level at every point.
+
+**Assumptions.** Use the ordered Ca₂Pd₃Ge phase of [Doverbratt, Ponou and Lidin](https://doi.org/10.1016/j.jssc.2012.09.003) and the relaxed six-atom cell [Materials Cloud MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 79414. The Quantum ESPRESSO pilot used spin–orbit PBE, a 2 × 2 × 2 mesh, 60/240 Ry cutoffs and 0.02 Ry smearing. Time reversal was imposed. Count both endpoints of the ten-entry basal path.
+
+**Evidence.** Eight entries lack any level within ±75 meV. Replaying the interval search allowed arbitrary band switching and gave minimum widths of 1085.840 meV before and 861.403 meV after the shift allowance. The attached Lean proof checks a weaker integer contradiction from three extracted gaps.
+
+**Limits.** The calculation raised floating-point warnings. Replay checked the saved output. Mesh and smearing convergence remain untested. An interval width is neither a measured bandwidth nor a test of superconductivity.
+
+**Reuse.** Use the three-gap test as a necessary condition before tracking band connectivity. Repeat at tighter settings before making a material claim.
+
+[EnergyGap.lean](../additions/ca-pd-gap/EnergyGap.lean) · [Interval.md](../additions/ca-pd-gap/Interval.md)
+
+<a id="ca-pd-doublets"></a>
+
+## Neither near-reference doublet permits majority palladium weight
+
+**Negative result** · `ca-pd-doublets` · [`NPC-PHYS-000000096`](../DISCOVERIES.md#npc-phys-000000096)
+
+At the only two basal entries with levels within ±75 meV, every normalized mixture within the respective doublet has Pd weight at most 0.457697 or 0.373843, even assigning all residual weight to Pd.
+
+**Assumptions.** Use the ordered Ca₂Pd₃Ge phase of [Doverbratt, Ponou and Lidin](https://doi.org/10.1016/j.jssc.2012.09.003) and the relaxed six-atom cell [Materials Cloud MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 79414. The Quantum ESPRESSO pilot used spin–orbit PBE, a 2 × 2 × 2 mesh, 60/240 Ry cutoffs and 0.02 Ry smearing. Use the same time-reversal run and its orthogonal projection basis. The doublets at entries 5 and 6 lie near −37.522 and −5.698 meV.
+
+**Evidence.** For the Ca plus Ge Gram matrix with diagonal A,B and off-diagonal u+iv, every unit vector has weight at least min(A,B)−|u|−|v| by the bound 2|xy| ≤ |x|²+|y|². Replayed exact decimal bounds on the stored projections agree conservatively with the lower eigenvalues. Subtracting from one gives the stated upward-rounded limits.
+
+**Limits.** The calculation raised floating-point warnings. Replay checked the saved output. Mesh and smearing convergence remain untested. The bounds depend on the projected subspaces and exclude neither other energies nor a different basis.
+
+**Reuse.** Bound the entire near-degenerate subspace before assigning orbital character to an individual vector.
+
+<a id="ca-pd-seed"></a>
+
+## The aligned Ca₂Pd₃Ge moment was still falling at the solver stop
+
+**Observation** · `ca-pd-seed` · [`NPC-PHYS-000000097`](../DISCOVERIES.md#npc-phys-000000097)
+
+The aligned start ended at 0.066656 μB per cell, 0.250966 meV per cell above the time-reversal calculation. The final change in moment was comparable to the remaining signal.
+
+**Assumptions.** Use the ordered Ca₂Pd₃Ge phase of [Doverbratt, Ponou and Lidin](https://doi.org/10.1016/j.jssc.2012.09.003) and the relaxed six-atom cell [Materials Cloud MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) 79414. The Quantum ESPRESSO pilot used spin–orbit PBE, a 2 × 2 × 2 mesh, 60/240 Ry cutoffs and 0.02 Ry smearing. The inputs agree after removing the three initial spin fractions of 0.1. The reference run constrains the moment to zero.
+
+**Evidence.** Input and output checks reproduced the 10 and 13 iteration stops and the last five printed z moments of the seeded run, 0.24, 0.20, 0.15, 0.13 and 0.07 μB per cell. The integrated site sum was only 0.030261 μB along z.
+
+**Limits.** Both runs raised floating-point warnings. This pair establishes neither magnetic order nor complete collapse. The residual cannot be assigned to a single species.
+
+**Reuse.** Compare opposite and inequivalent seeds at tighter tolerances. Check the moment history along with the charge convergence test.
+
+<a id="rh-shandite-axes"></a>
+
+## Four relaxed rhodium shandites contract along the hexagonal c axis
+
+**Observation** · `rh-shandite-axes` · [`NPC-CHEM-000000007`](../DISCOVERIES.md#npc-chem-000000007)
+
+Relative to the tabulated crystal structures, the relaxed c axes of Rh₃M₂S₂ are shorter by 0.654%, 0.456%, 0.327% and 0.140% for M = In, Tl, Sn and Pb respectively. The a-axis differences have both signs.
+
+**Assumptions.** Compare the same hexagonal setting of space group 166. Use [Irina Anusca, chapter 5, tables 5.2, 5.3 and 5.5a](https://epub.uni-regensburg.de/12108/1/tezameafinala.pdf#page=76) and [Materials Cloud MC3D](https://archive.materialscloud.org/records/szjaf-cfv74) entries 79679, 51486, 77454 and 57586 in that order.
+
+**Evidence.** Replaying the four comparisons gave c in ångströms of 13.581 to 13.49218, 13.9471 to 13.88347, 13.2978 to 13.25429 and 13.7836 to 13.76427. Each percentage uses the measured value as denominator.
+
+**Limits.** These differences compare calculations with room-temperature measurements. The structures may share provenance. This is neither a thermal expansion measurement nor evidence of pairing.
+
+**Reuse.** Keep the compound-specific sulfur coordinate when comparing measured and relaxed cells. Change the geometry before attributing a band shift to site chemistry.

@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "8021a00884f9648fe6a1e7356b251a2bce11b9f2464eb6a5037d7bc48c921036",
+        "event.json": "bf5c8bbb9d0ce6f08034c2ec2dae7e92739ce6f6e4b10354233292a84a13d1ed"
+      },
+      "id": "bf5c8bbb9d0ce6f08034c2ec2dae7e92739ce6f6e4b10354233292a84a13d1ed",
+      "index": 1,
+      "salt": "8df64fb2514d128a7d4ac3ead9a03c2c4b2e3544e4cf1bf11418cce7d74b5c59",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "271ad3e54154d02f8403da6b593148a07d6e96c5ada39d636163e3cf6d4e41bd",
+      "c06c7bc4cbc544de55de685d79c98dc9a0c354b87edefe35313a18f8c6432fe0"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-seed-121/FixedParity.lean"
+    }
+  }
+]

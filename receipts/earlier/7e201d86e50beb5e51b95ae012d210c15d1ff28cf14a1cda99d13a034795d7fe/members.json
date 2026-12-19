@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "8140a48fbb1afca0cbf771ae258a6550503f8e7d9e4ede9df196a1a174e9733f",
+        "event.json": "7d4359612499ff46f7c1b781f5edc2c8fc3a93cea76e039a4b5d22f0e2d1bd02"
+      },
+      "id": "7d4359612499ff46f7c1b781f5edc2c8fc3a93cea76e039a4b5d22f0e2d1bd02",
+      "index": 1,
+      "salt": "cb8dcaea8d04903573063d3d4a55d9f0f9972a6c26036d19b219f3d0e1941668",
+      "size": 4,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "fe26dd0614035cc5f82d083ec907d8bdbb981096d94b51367158a1b7ed4895a3",
+      "04251dad7b13f29ca375e2e9be3659e5e3b4f2f85c103258534a725c69221714"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/SeedLink.lean"
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "53cd3c362042c1161702d4982afd2da7a04a2b783eb8e6900625bd61991e0bee",
+        "event.json": "f3dcad60cc58f28d9d40070f9cccaca9b6165b3e950554f364092de82b11d157"
+      },
+      "id": "f3dcad60cc58f28d9d40070f9cccaca9b6165b3e950554f364092de82b11d157",
+      "index": 0,
+      "salt": "3b0b2055144769d0aacfcb5e37de5513aa47c2cbed78978e88449248d854eed3",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "b76ffe81ef6728b693bd17f29d3f9a8c7443b96bb7969713578bcd5f32b8d3f0",
+      "8ddc9fb791d1d630e4de60041f4fff3ef3ab068ac0b99a66ff193ece25733ea9",
+      "4e06151d8ef641bca2482c4fbd42b71d0d2a3659e1ef8e69fc58c7ef35c77daa"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/CheckParity.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "813f4d5a9924071cdcc1a4ae87dbe16fb05d852ce209752bedf3b0400aa7c9ff",
+        "event.json": "4adcc8ceb7026c08b0f68aee66175564bdca02687df22747ddab90592a184fc8"
+      },
+      "id": "4adcc8ceb7026c08b0f68aee66175564bdca02687df22747ddab90592a184fc8",
+      "index": 1,
+      "salt": "03c0b442594ed9d3427ee758f10c99ce7f0822009232b640c3561227b9bd3a8c",
+      "size": 5,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "eb2a322b42a76333ee010380794ea5ebb57cdd6a77c1e3c7578f174470c00ebc",
+      "8ddc9fb791d1d630e4de60041f4fff3ef3ab068ac0b99a66ff193ece25733ea9",
+      "4e06151d8ef641bca2482c4fbd42b71d0d2a3659e1ef8e69fc58c7ef35c77daa"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Parity.lean"
+    }
+  }
+]

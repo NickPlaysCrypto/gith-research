@@ -1,0 +1,27 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "2d96e0a7f1978e8bab0728119e726033932c26eb259662deae985f8a6040eff9",
+        "event.json": "3d51324c69aeb7a11c2a60cc628daeef9110b836aa45e3c9f8350d6f6bf703c0"
+      },
+      "id": "3d51324c69aeb7a11c2a60cc628daeef9110b836aa45e3c9f8350d6f6bf703c0",
+      "index": 0,
+      "salt": "3d110cb22e850c345a55d2f44e05aaa23368a95fd6276392204eb1d25640bd4b",
+      "size": 34,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "df1b8831aacc2fdd321d9638f8a55008c0786663af12121e6faa51f5bc475f97",
+      "dc4f306b47ced365458165e2ebd672a3078e23ce708b29e923487c0d8bbabb01",
+      "d0d7968aa75edd7b10738fc2553c443c1a242a49850d5ac773711ab42ab3f051",
+      "486c0c25a3bdbc556fd0185cc938e3dc460e66046dacf265781321b9123e6100",
+      "69ff6e4a7bec673ce26382a1e97f67969f026a56071b2db7d7e3bfc54bf7737c",
+      "5d842ddc6c3cef777525445e3f5d116fad75eec702e4100a469175afa55b7d3f"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-certificate-rule/ModCut.lean"
+    }
+  }
+]

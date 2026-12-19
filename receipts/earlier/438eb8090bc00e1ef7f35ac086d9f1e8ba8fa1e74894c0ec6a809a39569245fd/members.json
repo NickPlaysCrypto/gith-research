@@ -1,0 +1,68 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "97cd7af3e5ab1a19af0e42e34562e50ee37a5f85257db6045c62b4cce1564499",
+        "event.json": "d8f71315ab7307ae33ec7e4d7e547e9c7253266ca49e7d061c88b0cc47ff2eb4"
+      },
+      "id": "d8f71315ab7307ae33ec7e4d7e547e9c7253266ca49e7d061c88b0cc47ff2eb4",
+      "index": 0,
+      "salt": "ceac98ed9b0ce8eb63b83144f12ebfe65eb2826668dfbb82b1c4be73b4f34d3c",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "c1837a1e56a3ef00be41f7499c5f655d3f36db593114fed00f1e2ab4fc396113",
+      "8427939202cfd8a5ab26b940b0c98281e06825301bc929fabb83eb25edf1bcd5",
+      "18249501e85ab275b54bae0e1203d8fe4ff7eb145240cbe7d75979592a01eb2c"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/CheckEdge.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "d403d319f1746751b97d24274a1ebda06020628516e2d7fa7874a04777262150",
+        "event.json": "4db53994f8f89799dd78339bed727d4b318f7727b6d244fd63622b907a0aa22f"
+      },
+      "id": "4db53994f8f89799dd78339bed727d4b318f7727b6d244fd63622b907a0aa22f",
+      "index": 1,
+      "salt": "a80331308e4138b583d6eb55c01c9fb5c7e0f7c76710af0f15caf63f50a9ead4",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "50c23baa45daa6028c363cb5b1af88772301196e989b8fd8c35359a545779277",
+      "8427939202cfd8a5ab26b940b0c98281e06825301bc929fabb83eb25edf1bcd5",
+      "18249501e85ab275b54bae0e1203d8fe4ff7eb145240cbe7d75979592a01eb2c"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/CheckWitness.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "3e5c7d1a8cf3914f99ac9f424bad2d0748c3316b3daae2d4a697611fd205e3bd",
+        "event.json": "eeb7ca438cefff64bdc3786ad6c060a6abf4507eba6063de491bb4889bc3d511"
+      },
+      "id": "eeb7ca438cefff64bdc3786ad6c060a6abf4507eba6063de491bb4889bc3d511",
+      "index": 2,
+      "salt": "8469734319bb68781e1077a0f82474d9a2c6985b612f429e15e7c2df52c9877b",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "1a8047a425bba0d34202964cc14714cfd5fe4f885c9f0a72277b647077654e3b",
+      "2ef42dcc01028c6eef509facae5cd20cd99dc777dbb6ca0cb70fb8766dca56a8",
+      "18249501e85ab275b54bae0e1203d8fe4ff7eb145240cbe7d75979592a01eb2c"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Witness.lean"
+    }
+  }
+]

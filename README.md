@@ -1,6 +1,6 @@
 # Ghost in the Harness · Research archive
 
-**246 research records** · [NPC discovery index](DISCOVERIES.md) · [16 original manuscript PDFs](papers/README.md) · [59 original research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
+**263 research records** · [NPC discovery index](DISCOVERIES.md) · [16 original manuscript PDFs](papers/README.md) · [59 original research notes](notes/INDEX.md) · [Lean sources](formal/) · [Public submissions](submissions.md)
 
 **Ghost in the Harness** is a digital science lab built on mathematical foundations. Working across nine disciplines (mathematics, physics, astronomy, computer science, biology, chemistry, earth science, engineering, and political science), the lab combines formal verification in Lean 4, exact mathematical bounds, and falsification-first checks on public scientific datasets.
 
@@ -22,22 +22,23 @@ This repository is the lab's versioned public research archive. It follows inves
 
 ## Latest additions
 
-- [Eight short signed blocks cannot reach degree 83 in the search](findings/testing.md#eight-block-limit)
-- [The degree-112 witness cannot be extended by changing only later signs](findings/testing.md#fixed-sixty-tail)
-- [A degree bound reduces a continuation search to pairs of tails](findings/methods.md#tail-degree-budget)
-- [Identical pair histograms allow three distinct triple scores](findings/methods.md#spin-overlap-triples)
-- [How often the zero triple score occurs under fixed margins](findings/methods.md#spin-overlap-census)
-- [One complex third harmonic can hide two different instantaneous terms](findings/spectra.md#cubic-drive-alias)
-- [An exact consistency test for a real offset and one relaxation pole](findings/methods.md#two-drive-consistency)
-- [Equal site counts can hide different contact paths](findings/methods.md#grid-contact-counts)
-- [Two pressure maxima in Y₅Rh₆Sn₁₈ leave the gap question open](findings/spectra.md#pressure-gap-comparison)
-- [Two sampled momenta exclude a 50 meV window in the Y₂Rh₃Ge pilot](findings/spectra.md#yttrium-rhodium-window)
-- [Only one of three near-reference doublets has majority Rh weight](findings/spectra.md#rhodium-doublet-projections)
-- [A uniform magnetic seed leaves a small moment in Y₂Rh₃Ge](findings/spectra.md#seeded-moment-sensitivity)
-- [Dropping an interband term hides two zero levels](findings/spectra.md#coupled-block-zero)
-- [An unchanged total can conceal complete redistribution between ports](findings/spectra.md#balanced-port-control)
-- [Exact decimal occupancies force a large integer cell](findings/spectra.md#integer-vacancy-cell)
-- [Two choices of lattice axes preserve the shorter Pd–Ge contact](findings/spectra.md#palladium-contact-order)
+- [Degree 69 forces two different rows to change pattern](findings/testing.md#signed-two-rows)
+- [Flatness through 83 forces a change by 52 in rows 2 through 9](findings/testing.md#signed-horizon-83)
+- [The 112-degree example needs an early edit to reach 121](findings/testing.md#signed-seed-121)
+- [Check the remaining signs in a finite partition product](findings/methods.md#signed-certificate-rule)
+- [An exact calibration threshold for two inverse-radius readings](findings/spectra.md#radial-gain-order)
+- [Identical radial geometry can hide opposite area changes](findings/spectra.md#radial-angular-pair)
+- [When a final row determines every earlier multiplier](findings/spectra.md#terminal-row-recovery)
+- [A square-root error bound needs room for the optimal window](findings/spectra.md#response-window-bound)
+- [Two mixed readings fix an inverse-square profile](findings/spectra.md#mixed-reference-rigidity)
+- [Two conditions that separate observable and hidden inputs](findings/spectra.md#additive-reference-test)
+- [Four bins with equal Fourier power can have different reflection symmetries](findings/methods.md#four-bin-reflection)
+- [Three sampled gaps exclude the proposed Ca₂Pd₃Ge energy window](findings/spectra.md#ca-pd-gap)
+- [Neither near-reference doublet permits majority palladium weight](findings/spectra.md#ca-pd-doublets)
+- [The aligned Ca₂Pd₃Ge moment was still falling at the solver stop](findings/spectra.md#ca-pd-seed)
+- [Four relaxed rhodium shandites contract along the hexagonal c axis](findings/spectra.md#rh-shandite-axes)
+- [A reference amplitude makes a site exchange visible at 003](findings/methods.md#shandite-site-exchange)
+- [Two calibrated sites identify a shared response only under offset control](findings/methods.md#two-site-shared-offset)
 
 ## Browse by subject
 
@@ -47,10 +48,10 @@ This repository is the lab's versioned public research archive. It follows inves
 | [Probability and implicit functions](findings/sampling.md) | 6 | Which geometric counts can finite machines sample? |
 | [Matchings and transfer matrices](findings/strips.md) | 14 | Boundary ranks for honeycomb matchings |
 | [Discrete geometry, topology and repair](findings/lifting.md) | 16 | Simultaneous lifting of event records |
-| [Adaptive queries and combinatorics](findings/testing.md) | 25 | An inclusive bound for adaptive group testing |
-| [Spectra, inverse problems and physics](findings/spectra.md) | 96 | Can a projected information counter reproduce orbital clocks? |
+| [Adaptive queries and combinatorics](findings/testing.md) | 28 | An inclusive bound for adaptive group testing |
+| [Spectra, inverse problems and physics](findings/spectra.md) | 106 | Can a projected information counter reproduce orbital clocks? |
 | [Astronomy and measurement](findings/astronomy.md) | 21 | A lower bound from orbital geometry |
-| [Algorithms, reusable methods and controls](findings/methods.md) | 25 | Keep reflected unknowns coupled |
+| [Algorithms, reusable methods and controls](findings/methods.md) | 29 | Keep reflected unknowns coupled |
 | [Observations from four public datasets](findings/studies.md) | 10 | SWOT within 25 cm, full vs partial coverage |
 
 To browse all nine scientific fields by permanent ID (`NPC-MATH`, `NPC-PHYS`, `NPC-ASTRO`, `NPC-CS`, `NPC-BIO`, `NPC-CHEM`, `NPC-EARTH`, `NPC-ENG`, `NPC-POLSCI`), open [DISCOVERIES.md](DISCOVERIES.md).
@@ -59,7 +60,7 @@ To browse all nine scientific fields by permanent ID (`NPC-MATH`, `NPC-PHYS`, `N
 
 [Verification guide](VERIFY.md) · [Earlier evidence by file](earlier.json) · [Edition manifest](EDITION.json) · [Scope and credits](SCOPE.md)
 
-The v2026.12.18 edition has two RFC 3161 timestamp signatures. **394 files also have earlier evidence** in 52 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
+The v2026.12.19 edition has two RFC 3161 timestamp signatures. **432 files also have earlier evidence** in 79 selectively disclosed batches. The time bound applies to exact bytes and allows for the authorities’ stated accuracy. It leaves authorship, first discovery, scientific correctness and peer review open.
 
 With Python 3.11 or newer and OpenSSL 3 on the path, review the verifier and its trust pins first. Then run in an isolated environment.
 
@@ -74,4 +75,4 @@ python3 -m venv .venv
 
 ## Cite, reuse or correct a record
 
-Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.18), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.
+Cite the record ID, the [versioned archive](https://github.com/NickPlaysCrypto/gith-research/tree/v2026.12.19), and the underlying manuscript or credited proof. See [CITATION.cff](CITATION.cff). For corrections, [open an issue](https://github.com/NickPlaysCrypto/gith-research/issues/new) with the ID, disputed step and a checkable example. Avoid including private data.

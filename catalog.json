@@ -1,5 +1,5 @@
 {
-  "edition": "2026.12.18",
+  "edition": "2026.12.19",
   "status_labels": {
     "formal": "Lean source",
     "paper": "Working paper",
@@ -2471,8 +2471,178 @@
       "artifact": "findings/spectra.md#palladium-contact-order",
       "page": "findings/spectra.md#palladium-contact-order",
       "npc_id": "NPC-CHEM-000000006"
+    },
+    {
+      "id": "signed-two-rows",
+      "section": "testing",
+      "status": "formal",
+      "title": "Degree 69 forces two different rows to change pattern",
+      "claim": "Flatness through h forces departures by h in at least two distinct rows exactly when h ≥ 69. At 68 only row 1 need depart.",
+      "artifact": "additions/signed-two-rows/Sharp69.lean",
+      "page": "findings/testing.md#signed-two-rows",
+      "npc_id": "NPC-MATH-000000108"
+    },
+    {
+      "id": "signed-horizon-83",
+      "section": "testing",
+      "status": "formal",
+      "title": "Flatness through 83 forces a change by 52 in rows 2 through 9",
+      "claim": "The first horizon forcing a departure by degree 52 outside row 1 is 83. For every horizon from 83 through 112, the latest attainable first departure in those eight rows is exactly 52.",
+      "artifact": "additions/signed-horizon-83/Horizon.lean",
+      "page": "findings/testing.md#signed-horizon-83",
+      "npc_id": "NPC-MATH-000000109"
+    },
+    {
+      "id": "signed-seed-121",
+      "section": "testing",
+      "status": "formal",
+      "title": "The 112-degree example needs an early edit to reach 121",
+      "claim": "Every signing flat through 121 differs from the example in NPC-MATH-000000072 at some position of degree at most 60.",
+      "artifact": "additions/signed-seed-121/Transfer.lean",
+      "page": "findings/testing.md#signed-seed-121",
+      "npc_id": "NPC-MATH-000000110"
+    },
+    {
+      "id": "signed-certificate-rule",
+      "section": "methods",
+      "status": "method",
+      "title": "Check the remaining signs in a finite partition product",
+      "claim": "For the degree-83 test, two terms of degree at least 53 cannot interact. The remaining coefficients therefore reduce to linear choices of signs, and a finite tree of inequalities certifies exclusion.",
+      "artifact": "additions/signed-certificate-rule/ModCut.lean",
+      "page": "findings/methods.md#signed-certificate-rule",
+      "npc_id": "NPC-MATH-000000111"
+    },
+    {
+      "id": "radial-gain-order",
+      "section": "spectra",
+      "status": "formal",
+      "title": "An exact calibration threshold for two inverse-radius readings",
+      "claim": "Two readings (1+x)/(b+d) and (1+y)/(b−d) stay strictly ordered for every allowed gain error exactly when eb < d.",
+      "artifact": "additions/radial-gain-order/NH055_Proof.lean",
+      "page": "findings/spectra.md#radial-gain-order",
+      "npc_id": "NPC-PHYS-000000089"
+    },
+    {
+      "id": "radial-angular-pair",
+      "section": "spectra",
+      "status": "conditional",
+      "title": "Identical radial geometry can hide opposite area changes",
+      "claim": "Two spherical metrics have the same radial quotient and opposite outgoing area expansions at the central cut. A prepared dipole separates them where the rescaled monopole agrees.",
+      "artifact": "findings/spectra.md#radial-angular-pair",
+      "page": "findings/spectra.md#radial-angular-pair",
+      "npc_id": "NPC-PHYS-000000090"
+    },
+    {
+      "id": "terminal-row-recovery",
+      "section": "spectra",
+      "status": "formal",
+      "title": "When a final row determines every earlier multiplier",
+      "claim": "For the specified triangular recurrence, equality of all positive-index entries of the final row forces equality of every step multiplier before it.",
+      "artifact": "additions/terminal-row-recovery/NH056_Proof.lean",
+      "page": "findings/spectra.md#terminal-row-recovery",
+      "npc_id": "NPC-PHYS-000000091"
+    },
+    {
+      "id": "response-window-bound",
+      "section": "spectra",
+      "status": "formal",
+      "title": "A square-root error bound needs room for the optimal window",
+      "claim": "If d ≤ Lh + D/h for every aperture 0 < h ≤ H, then d ≤ 2√(LD) whenever H ≥ √(D/L).",
+      "artifact": "additions/response-window-bound/NH057_Proof.lean",
+      "page": "findings/spectra.md#response-window-bound",
+      "npc_id": "NPC-PHYS-000000092"
+    },
+    {
+      "id": "mixed-reference-rigidity",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Two mixed readings fix an inverse-square profile",
+      "claim": "If a/(w−x)² and b/(w−y)² agree at two distinct readings u and v to the right of both centers, then x = y and a = b.",
+      "artifact": "additions/mixed-reference-rigidity/NH058_Proof.lean",
+      "page": "findings/spectra.md#mixed-reference-rigidity",
+      "npc_id": "NPC-PHYS-000000093"
+    },
+    {
+      "id": "additive-reference-test",
+      "section": "spectra",
+      "status": "formal",
+      "title": "Two conditions that separate observable and hidden inputs",
+      "claim": "Two additive responses agreeing on a surjective family of probes with the same additive background must agree everywhere. With a freely adjustable input and an additive right inverse, different responses can instead match every output.",
+      "artifact": "additions/additive-reference-test/NH059_Proof.lean",
+      "page": "findings/spectra.md#additive-reference-test",
+      "npc_id": "NPC-PHYS-000000094"
+    },
+    {
+      "id": "four-bin-reflection",
+      "section": "methods",
+      "status": "formal",
+      "title": "Four bins with equal Fourier power can have different reflection symmetries",
+      "claim": "For integer bins (a,b,c,d), W = 2(a−c)(d−b)(a−b+c−d) is invariant under cyclic shifts and changes sign under reversal. A nonzero W rules out every reflection of the four positions. Zero is inconclusive.",
+      "artifact": "additions/four-bin-reflection/FourBin.lean",
+      "page": "findings/methods.md#four-bin-reflection",
+      "npc_id": "NPC-MATH-000000112"
+    },
+    {
+      "id": "ca-pd-gap",
+      "section": "spectra",
+      "status": "negative",
+      "title": "Three sampled gaps exclude the proposed Ca₂Pd₃Ge energy window",
+      "claim": "The proposed 50 meV band with midpoint within 50 meV of the Fermi reference fails at the sampled points. Even after a rigid reference shift up to ±272.114 meV, no common interval of width 861.402 meV or less reaches a level at every point.",
+      "artifact": "additions/ca-pd-gap/EnergyGap.lean",
+      "page": "findings/spectra.md#ca-pd-gap",
+      "npc_id": "NPC-PHYS-000000095"
+    },
+    {
+      "id": "ca-pd-doublets",
+      "section": "spectra",
+      "status": "negative",
+      "title": "Neither near-reference doublet permits majority palladium weight",
+      "claim": "At the only two basal entries with levels within ±75 meV, every normalized mixture within the respective doublet has Pd weight at most 0.457697 or 0.373843, even assigning all residual weight to Pd.",
+      "artifact": "findings/spectra.md#ca-pd-doublets",
+      "page": "findings/spectra.md#ca-pd-doublets",
+      "npc_id": "NPC-PHYS-000000096"
+    },
+    {
+      "id": "ca-pd-seed",
+      "section": "spectra",
+      "status": "observation",
+      "title": "The aligned Ca₂Pd₃Ge moment was still falling at the solver stop",
+      "claim": "The aligned start ended at 0.066656 μB per cell, 0.250966 meV per cell above the time-reversal calculation. The final change in moment was comparable to the remaining signal.",
+      "artifact": "findings/spectra.md#ca-pd-seed",
+      "page": "findings/spectra.md#ca-pd-seed",
+      "npc_id": "NPC-PHYS-000000097"
+    },
+    {
+      "id": "rh-shandite-axes",
+      "section": "spectra",
+      "status": "observation",
+      "title": "Four relaxed rhodium shandites contract along the hexagonal c axis",
+      "claim": "Relative to the tabulated crystal structures, the relaxed c axes of Rh₃M₂S₂ are shorter by 0.654%, 0.456%, 0.327% and 0.140% for M = In, Tl, Sn and Pb respectively. The a-axis differences have both signs.",
+      "artifact": "findings/spectra.md#rh-shandite-axes",
+      "page": "findings/spectra.md#rh-shandite-axes",
+      "npc_id": "NPC-CHEM-000000007"
+    },
+    {
+      "id": "shandite-site-exchange",
+      "section": "methods",
+      "status": "method",
+      "title": "A reference amplitude makes a site exchange visible at 003",
+      "claim": "Swapping two real site amplitudes x and y changes the 003 intensity by 4B(x−y) in the original-minus-swapped convention. It leaves 006 unchanged. A zero background B or equal site amplitudes remove this contrast.",
+      "artifact": "additions/shandite-site-exchange/SiteExchange.lean",
+      "page": "findings/methods.md#shandite-site-exchange",
+      "npc_id": "NPC-ENG-000000006"
+    },
+    {
+      "id": "two-site-shared-offset",
+      "section": "methods",
+      "status": "formal",
+      "title": "Two calibrated sites identify a shared response only under offset control",
+      "claim": "In readings us+h and vs+h, unequal known couplings determine s even when the common offset h is unknown. Independent offsets can hide any change in s.",
+      "artifact": "additions/two-site-shared-offset/TwoOffsets.lean",
+      "page": "findings/methods.md#two-site-shared-offset",
+      "npc_id": "NPC-PHYS-000000098"
     }
   ],
   "curator": "NickPlaysCrypto",
-  "display_nonce": 4405
+  "display_nonce": 38547
 }

@@ -1,0 +1,194 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "ea73c199201ddb82ad412e87344694ac4ef8d9981856f5df5368f5bab4a3b040",
+        "event.json": "7c1b9d98ee291a5d8790e6e0584a437fb12e102ab8c6090adf4c7693cde19d16"
+      },
+      "id": "7c1b9d98ee291a5d8790e6e0584a437fb12e102ab8c6090adf4c7693cde19d16",
+      "index": 0,
+      "salt": "b6d84ab4171ebaf30471fc31eec31ad391de8e200c0ff0187bca8b8c063a8631",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "6f48df6331cb78bcde273a30fccd88fd7229bf76076c70cfa5b3dd82e32c4ab3",
+      "96a2ad9e13382894bf95a94e5879aa6e822dc2795f63b32d0604fa78a678b63f",
+      "0b4849dfe56e36e09ee13e017a4dd8fd0033636d2ee8f0d1b9b4c1e88cfb64ad",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Cases.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b7ebc50621ee493376540f72cf576743c03e6fc4483a10536ce292104a9d9ffe",
+        "event.json": "23449781b06f843ad533f13a33bdfbfcd445335b24727fc3f71f545f7c7c9b95"
+      },
+      "id": "23449781b06f843ad533f13a33bdfbfcd445335b24727fc3f71f545f7c7c9b95",
+      "index": 2,
+      "salt": "749722cf8029bc8a88078c81a34c5b2fbee04f219cb8835e7fd2f742ad45cf47",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "8b7592ec2a5e8f52c72a3cafa9da9e4f9ff7f5ddb4380db02aace49472989cfe",
+      "ae059c3442ba0b772bdf2049cfdf3e207422cbba509a80a9a5d27389f574a544",
+      "0b4849dfe56e36e09ee13e017a4dd8fd0033636d2ee8f0d1b9b4c1e88cfb64ad",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Coverage.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "93558591140a3b33e4d6526864aa38a3414e8627b51c316bf95b873843932cc8",
+        "event.json": "89b9ff2188a1e72b95bf42307ce8bc1fed8a1069164bf5bea21c055534085fd1"
+      },
+      "id": "89b9ff2188a1e72b95bf42307ce8bc1fed8a1069164bf5bea21c055534085fd1",
+      "index": 3,
+      "salt": "66cec66312e831bb83e11485ca52d318c3537c95aefdfc6f77bfe55721d0c3e7",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "5554415285372e779b4496916998a92df1bd6a7e3c8ad10f8129a2c1402fce15",
+      "ae059c3442ba0b772bdf2049cfdf3e207422cbba509a80a9a5d27389f574a544",
+      "0b4849dfe56e36e09ee13e017a4dd8fd0033636d2ee8f0d1b9b4c1e88cfb64ad",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-seed-121/Fixed66.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b46e70b29787ac533001fded837aec61ffe9ae3fb206cfb1369c998c501fbee8",
+        "event.json": "e0d6f774c4c8e86f42eb121f060774206945cb4b1ec57dd2158032866b61d867"
+      },
+      "id": "e0d6f774c4c8e86f42eb121f060774206945cb4b1ec57dd2158032866b61d867",
+      "index": 4,
+      "salt": "921c87beb9eb55ce3fb2b8f0dee33a96c8fd35ec4e23613984b0e343693c74e7",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "4f27b003bb3e4f63138f4944aa421f7501e0e9879609c3ca229d06fcbd7814b9",
+      "acce4100322d6d03f810e26388b7376aa633d295981491f76e4df16f0e6ec5fd",
+      "9f0bef08ecba0c6669cbd2fe58f9c2d0f5af973227fcc3ce62f5eb277651ba63",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/ParitySound.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1ad482d05d6934e05215527f12bd603974fcfdc55159b472ceb9f99ba63eac2b",
+        "event.json": "2d1922b3151e4f65bb4ac6e07003aaf97577c9ca0738c321794a15905e979307"
+      },
+      "id": "2d1922b3151e4f65bb4ac6e07003aaf97577c9ca0738c321794a15905e979307",
+      "index": 5,
+      "salt": "c2d4efbb1c422ec593e6ac12b90d57e9891fd5d6134b1138ab9a0951695955a0",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "7761d574e175db194c90f2b060b107fb7bc8e87e61b918d9c84188ea42d14e08",
+      "acce4100322d6d03f810e26388b7376aa633d295981491f76e4df16f0e6ec5fd",
+      "9f0bef08ecba0c6669cbd2fe58f9c2d0f5af973227fcc3ce62f5eb277651ba63",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Prefix.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "1997fb9e236c9243b618a9cc1e43bde6d281e936f5870972eaf933c433db1f84",
+        "event.json": "9c5329bad86ca2b67b6791f4c5cbf365a9933ea247707ef5e0d61537171205c9"
+      },
+      "id": "9c5329bad86ca2b67b6791f4c5cbf365a9933ea247707ef5e0d61537171205c9",
+      "index": 6,
+      "salt": "9ca2426360b3a5316fbdc091f15f4cbd3d8bd9df515be0878674fc5b6b251803",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "57783c490205b63ab00bea3c6a3288a91e811e97868f6abefc5799b2b0eb98c1",
+      "c7f326537038bb912e6735093827a090568ad089d257e78ee16a786c27e690ef",
+      "9f0bef08ecba0c6669cbd2fe58f9c2d0f5af973227fcc3ce62f5eb277651ba63",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Quick.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "b6fa7281a6ccbbdb16f2e36f4922cf69e511b8b0b9960d872fa6e73717b84ab8",
+        "event.json": "11755ca5d60b5a52a8cf3b68a7b81e12eeaffe9cab3b8f0b56909b73bd0680ec"
+      },
+      "id": "11755ca5d60b5a52a8cf3b68a7b81e12eeaffe9cab3b8f0b56909b73bd0680ec",
+      "index": 7,
+      "salt": "a4e9657a667832fb35281e9538a52393aff3e5a83910ce7e5976f74bbfe1dc10",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "5c912a494ca8e3ae3eb7a6855d812850bd1c774095410f3cf7946af55c5da809",
+      "c7f326537038bb912e6735093827a090568ad089d257e78ee16a786c27e690ef",
+      "9f0bef08ecba0c6669cbd2fe58f9c2d0f5af973227fcc3ce62f5eb277651ba63",
+      "3efd19693195b648bc45322fff9cfd84d02f986396887c25ca52a5850e5b4a6b",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Series.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "df6359d9bd4ee36516504bd6007a0f625f710b111a52b7d08b695f2de91332df",
+        "event.json": "881ab467d96ac59003e47aed947d5a7e7197b9682887272c889b6c205e49fe62"
+      },
+      "id": "881ab467d96ac59003e47aed947d5a7e7197b9682887272c889b6c205e49fe62",
+      "index": 8,
+      "salt": "dab7755cdece7c2c7d97a9a4182fbfcfd1b2f025e74bd1a93d72548eb4bf1d8a",
+      "size": 22,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3f93f515ce91929f98562e1b5a120d3731d34e3da6ab3f77f6a251cfc973cddc",
+      "df7d0e9114f39367b58a3808b3bd39348b4246466b4565281e5f4e7e6ef5ffa1",
+      "53626b3a27eb0a5ed4a03a7f94efb358e66317180dd15838a0ccee2641fecede",
+      "e35a03f8b360a7328d265287031095c93f12f9c2a3ac8b60e61f7eb456cd367a",
+      "b9649098e0f2ce4ace93d7f4b6674aecd0b3e5eac44a6e72c496987a94826b76"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Window.lean"
+    }
+  }
+]

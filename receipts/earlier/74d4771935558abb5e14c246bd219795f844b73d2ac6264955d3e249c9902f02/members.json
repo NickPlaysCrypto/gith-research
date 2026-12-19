@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "14a566b38ba55cd9d30e64a1182e7d8417653c4ddf54d66209964d0374af54da",
+        "event.json": "b1a5b816842dc86d4aa31fc150dc3038c42f0d16cdaecd897f27fb61e60c38e8"
+      },
+      "id": "b1a5b816842dc86d4aa31fc150dc3038c42f0d16cdaecd897f27fb61e60c38e8",
+      "index": 0,
+      "salt": "952678ca9520babd3ab9263d19c069526e36f69cd32388bd51644c3909608acf",
+      "size": 2,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "e7431911ed4cc7193a061166ae7e1a5aa85b7291a28fed4f380101f4099284a6"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/CoverSound.lean"
+    }
+  }
+]

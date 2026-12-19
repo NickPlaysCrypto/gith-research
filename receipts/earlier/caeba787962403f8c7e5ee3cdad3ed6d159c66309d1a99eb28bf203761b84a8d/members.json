@@ -1,0 +1,23 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "184d4087d239bdabf597c8dc1d56f7acc7e614f427b1ff57337fdf834107949e",
+        "event.json": "067b41a14ebc9e439abdc25f8565bac001f649556cd39b1ffa94ae0374c72bb9"
+      },
+      "id": "067b41a14ebc9e439abdc25f8565bac001f649556cd39b1ffa94ae0374c72bb9",
+      "index": 0,
+      "salt": "069318741341ee99e644159a8fe07b815ab8bbbc60eb121cc9b2972598273a39",
+      "size": 3,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "3719225537376d56611a5e1c7bb1eb91445e8db95e1a37944385b3c453a9893f",
+      "59f4a70da9cc2e2ac06a1b35b9720062031a5535d719fe96e889103e9343c52a"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-seed-121/Transfer.lean"
+    }
+  }
+]

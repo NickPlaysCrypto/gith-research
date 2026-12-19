@@ -27,6 +27,9 @@
 - [A compact certificate for adaptive group testing](#disjoint-tree-certificate)
 - [Eight short signed blocks cannot reach degree 83 in the search](#eight-block-limit)
 - [The degree-112 witness cannot be extended by changing only later signs](#fixed-sixty-tail)
+- [Degree 69 forces two different rows to change pattern](#signed-two-rows)
+- [Flatness through 83 forces a change by 52 in rows 2 through 9](#signed-horizon-83)
+- [The 112-degree example needs an early edit to reach 121](#signed-seed-121)
 
 <a id="cutoff"></a>
 
@@ -319,3 +322,57 @@ Keeping all nine signed rows from NPC-MATH-000000072 fixed through degree 60 giv
 **Limits.** The obstruction applies to this specific prefix. Searches fixing more of the same prefix overlap and their visit counts cannot be added. The unrestricted question remains unresolved here.
 
 **Reuse.** Change at least one sign at degree 60 or earlier before trying to improve this witness. Recheck the full product after each proposed improvement.
+
+<a id="signed-two-rows"></a>
+
+## Degree 69 forces two different rows to change pattern
+
+**Lean source** · `signed-two-rows` · [`NPC-MATH-000000108`](../DISCOVERIES.md#npc-math-000000108)
+
+Flatness through h forces departures by h in at least two distinct rows exactly when h ≥ 69. At 68 only row 1 need depart.
+
+**Assumptions.** In [David S. Newman’s problem](https://mathoverflow.net/questions/151173), remove the leading X⁹. Row k from 1 to 9 has coefficient a(k,j) = ±1 at degree kj and a(k,0) = 1. Flatness through h means that every product coefficient through h has magnitude at most one. A departure means a(k,j) ≠ a(k,1)ʲ.
+
+**Evidence.** SignedCover.sharp_iff checks each possible exceptional row and all 256 initial sign choices for the other eight. Witness68 checks a counterexample at 68 by convolution. Six modules passed kernel replay and the combined axiom audit. [Replay and credits](https://github.com/NickPlaysCrypto/gith-research/blob/v2026.12.19/additions/signed-horizon-83/Replay.md).
+
+**Limits.** The two rows may first change at different degrees. The theorem gives a necessary condition for an infinite signing.
+
+**Reuse.** Before extending a candidate, count departures across all nine rows. A single exceptional row cannot carry the product beyond 68.
+
+[Sharp69.lean](../additions/signed-two-rows/Sharp69.lean) · [Cover.lean](../additions/signed-two-rows/Cover.lean) · [Packing69.lean](../additions/signed-two-rows/Packing69.lean) · [Carry69.lean](../additions/signed-two-rows/Carry69.lean) · [TwoRows69.lean](../additions/signed-two-rows/TwoRows69.lean) · [Witness68.lean](../additions/signed-two-rows/Witness68.lean)
+
+<a id="signed-horizon-83"></a>
+
+## Flatness through 83 forces a change by 52 in rows 2 through 9
+
+**Lean source** · `signed-horizon-83` · [`NPC-MATH-000000109`](../DISCOVERIES.md#npc-math-000000109)
+
+The first horizon forcing a departure by degree 52 outside row 1 is 83. For every horizon from 83 through 112, the latest attainable first departure in those eight rows is exactly 52.
+
+**Assumptions.** In [David S. Newman’s problem](https://mathoverflow.net/questions/151173), remove the leading X⁹. Row k from 1 to 9 has coefficient a(k,j) = ±1 at degree kj and a(k,0) = 1. Flatness through h means that every product coefficient through h has magnitude at most one. A departure means a(k,j) ≠ a(k,1)ʲ. Row 1 is free throughout.
+
+**Evidence.** Window.sharp_horizon combines a witness at 82 with an exhaustive implication at 83. Window.sharp_cutoff checks the degree-112 witness of NPC-MATH-000000072 again. Its first change outside row 1 is at j = 26 in row 2. [Replay and credits](https://github.com/NickPlaysCrypto/gith-research/blob/v2026.12.19/additions/signed-horizon-83/Replay.md).
+
+**Limits.** The earlier degree-56 condition in NPC-MATH-000000073 uses only 73 coefficients beyond the constant. No upper bound on the maximum attainable horizon follows here.
+
+**Reuse.** Keep the horizon and the deadline for a departure as separate parameters. The two examples show why both boundaries matter.
+
+[Horizon.lean](../additions/signed-horizon-83/Horizon.lean) · [Window.lean](../additions/signed-horizon-83/Window.lean) · [Quick.lean](../additions/signed-horizon-83/Quick.lean) · [Prefix.lean](../additions/signed-horizon-83/Prefix.lean) · [Series.lean](../additions/signed-horizon-83/Series.lean) · [CoverSound.lean](../additions/signed-horizon-83/CoverSound.lean) · [Cases.lean](../additions/signed-horizon-83/Cases.lean) · [Coverage.lean](../additions/signed-horizon-83/Coverage.lean) · [Parity.lean](../additions/signed-horizon-83/Parity.lean) · [CheckParity.lean](../additions/signed-horizon-83/CheckParity.lean) · [ParitySound.lean](../additions/signed-horizon-83/ParitySound.lean) · [Linear.lean](../additions/signed-horizon-83/Linear.lean) · [Exclude.lean](../additions/signed-horizon-83/Exclude.lean) · [Sharp.lean](../additions/signed-horizon-83/Sharp.lean) · [SeedLink.lean](../additions/signed-horizon-83/SeedLink.lean) · [Witness.lean](../additions/signed-horizon-83/Witness.lean) · [CheckWitness.lean](../additions/signed-horizon-83/CheckWitness.lean) · [Sharpness.lean](../additions/signed-horizon-83/Sharpness.lean) · [CheckEdge.lean](../additions/signed-horizon-83/CheckEdge.lean) · [Controls.lean](../additions/signed-horizon-83/Controls.lean) · [Replay.md](../additions/signed-horizon-83/Replay.md)
+
+<a id="signed-seed-121"></a>
+
+## The 112-degree example needs an early edit to reach 121
+
+**Lean source** · `signed-seed-121` · [`NPC-MATH-000000110`](../DISCOVERIES.md#npc-math-000000110)
+
+Every signing flat through 121 differs from the example in NPC-MATH-000000072 at some position of degree at most 60.
+
+**Assumptions.** In [David S. Newman’s problem](https://mathoverflow.net/questions/151173), remove the leading X⁹. Row k from 1 to 9 has coefficient a(k,j) = ±1 at degree kj and a(k,0) = 1. Flatness through h means that every product coefficient through h has magnitude at most one. A departure means a(k,j) ≠ a(k,1)ʲ. Compare exact entries of all nine rows to the specified seed.
+
+**Evidence.** Window.mustChange checks the fixed prefix through 60 with 194 terminal inequalities. A second proof rules out keeping 66 degrees through 131. Both were replayed from source. [Replay and credits](https://github.com/NickPlaysCrypto/gith-research/blob/v2026.12.19/additions/signed-horizon-83/Replay.md).
+
+**Limits.** NPC-MATH-000000103 reports a stronger computational exclusion at 113. The Lean result here covers 121. Other prefixes remain possible.
+
+**Reuse.** When extending this particular example, allow changes through degree 60. Searching only later positions cannot succeed at 121.
+
+[Transfer.lean](../additions/signed-seed-121/Transfer.lean) · [FixedParity.lean](../additions/signed-seed-121/FixedParity.lean) · [Fixed66.lean](../additions/signed-seed-121/Fixed66.lean) · [FixedLink.lean](../additions/signed-seed-121/FixedLink.lean) · [Fixed60.lean](../additions/signed-seed-121/Fixed60.lean) · [Question.lean](../additions/signed-seed-121/Question.lean)

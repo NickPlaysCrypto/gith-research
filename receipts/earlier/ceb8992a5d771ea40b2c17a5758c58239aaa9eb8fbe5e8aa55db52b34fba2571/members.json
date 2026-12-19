@@ -1,0 +1,24 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "725f1fa6b585fa6daf0835d0ddbd29527d4046f1d74065ee975aab0353063d05",
+        "event.json": "e2367de9cc0d3e0152eb892927c33361d1cc9de2b9a07f9c1f6948cbb9b5e5cd"
+      },
+      "id": "e2367de9cc0d3e0152eb892927c33361d1cc9de2b9a07f9c1f6948cbb9b5e5cd",
+      "index": 0,
+      "salt": "6a4bae0ceeb097a8984d12cb62228a152eabff4195731064d6cd7f3ec2a83003",
+      "size": 6,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "6bb71c839ece6ebc4b97fca52fd23e282a700747f56d9a9d76857c73a8e68544",
+      "df61e1c0b1d6df72f658ac8eec279e3d9a8c78b190564a4e4500b7e2f89ecd84",
+      "dc142991177ef0faedd0e036e031d30185f443c3a46376468e16a536d3c9b632"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/radial-gain-order/NH055_Proof.lean"
+    }
+  }
+]

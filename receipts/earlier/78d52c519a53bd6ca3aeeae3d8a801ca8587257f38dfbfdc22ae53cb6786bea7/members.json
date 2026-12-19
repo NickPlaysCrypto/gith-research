@@ -1,0 +1,48 @@
+[
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "6075815598ae1b0f3f784adea78c13f097c6f5e288964e2be01b6680dcf20d60",
+        "event.json": "607cdf46b2d3b9ef7880b4298467e09b343485d2351e3d43a3e5940db88ba290"
+      },
+      "id": "607cdf46b2d3b9ef7880b4298467e09b343485d2351e3d43a3e5940db88ba290",
+      "index": 8,
+      "salt": "0411b07183a16dca7ba6a3f986cee9c4eba26eec5f76d47515755809b3e54785",
+      "size": 14,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "5c9c65d76b9dbf89befb27bf64da9ea9bcca11f9fd1a1a8f4091e1bcbb2d05bc",
+      "96a6c95655a0534ab2928b162dfcb33420e31db052dc8abbdd39fe71243838f1",
+      "d0f9a725a475c092eb33a81adde4fe6da4ee7694eedf00c9ef65f62efb641039",
+      "f5c28a0238d578aa85916940df8d2ad67ee2b7bba6e5e21b4824270a0cea6206"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-horizon-83/Linear.lean"
+    }
+  },
+  {
+    "manifest": {
+      "files": {
+        "artifact.lean": "5b8a3069d106412cb2774853b9d1391e4fabc39d35a01b53cd2fc11daefe6394",
+        "event.json": "dbcfd618b58764b81cf8bcb3340b1fb628a8ff391aff9e61e41072e079ad5578"
+      },
+      "id": "dbcfd618b58764b81cf8bcb3340b1fb628a8ff391aff9e61e41072e079ad5578",
+      "index": 11,
+      "salt": "9d8a8ddd3be34872083d27c0ee2d71fc97cbf977672f73e10fe5c9b7f73c7d56",
+      "size": 14,
+      "stage": "formalization",
+      "version": "gith-evidence-v1"
+    },
+    "siblings": [
+      "438e5f585efe444be504c2c7feb03ab5d967b85a74ad5e44f9e030a53aa12d02",
+      "5dcb39df460b1fd7405f9d3c268ab8d71a97ed5382ad6fc6c4f3b386552800c9",
+      "d0f9a725a475c092eb33a81adde4fe6da4ee7694eedf00c9ef65f62efb641039",
+      "f5c28a0238d578aa85916940df8d2ad67ee2b7bba6e5e21b4824270a0cea6206"
+    ],
+    "disclosed": {
+      "artifact.lean": "additions/signed-two-rows/Sharp69.lean"
+    }
+  }
+]
